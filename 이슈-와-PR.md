@@ -22,7 +22,7 @@ Codex 잔여 `#113` `#115` `#118` `#124` `#128` `#144`는 `#168`에서 정리됨
 
 | PR | 내용 |
 | --- | --- |
-| [#180](https://github.com/taejunyun1/Tasted_it/pull/180) | 지역 상수 모듈. `7a10dd0`. 론칭은 광주전남. 배포 없음 |
+| [#180](https://github.com/taejunyun1/Tasted_it/pull/180) | 지역 상수 모듈. `7a10dd0`. 론칭은 광주전남. 2026-08-17 배포 version `099d8361-989b-488d-bd94-91163551bfb6` |
 | [#179](https://github.com/taejunyun1/Tasted_it/pull/179) | 지역 팩 제약 문서. `00dd40d`. 도시 구현 없음 |
 | [#177](https://github.com/taejunyun1/Tasted_it/pull/177) | `AGENTS.md` 위키 동기화 규칙. `9c8c7ee` |
 | [#176](https://github.com/taejunyun1/Tasted_it/pull/176) | 라이브 관리자 QA·NAVER 표본 검증 승인 |
