@@ -7,7 +7,8 @@
 > - 협업 규칙: [`COWORK.md`](https://github.com/taejunyun1/Tasted_it/blob/main/COWORK.md), [`AGENTS.md`](https://github.com/taejunyun1/Tasted_it/blob/main/AGENTS.md)
 
 **스냅샷 시각:** 2026-08-17  
-**`origin/main`:** [`62432dd`](https://github.com/taejunyun1/Tasted_it/commit/62432dd) (`#169` 관리자 감사 문서·후속 계획)  
+**`origin/main`:** [`5dab0d9`](https://github.com/taejunyun1/Tasted_it/commit/5dab0d9) (`#176` 라이브 관리자 QA·NAVER 표본)  
+**열린 PR:** [#177](https://github.com/taejunyun1/Tasted_it/pull/177) — `AGENTS.md`에 위키 동기화 규칙을 추가한다.  
 **저장소:** [taejunyun1/Tasted_it](https://github.com/taejunyun1/Tasted_it)  
 **라이브:** https://retaste-beta.retaste-beta.workers.dev
 

@@ -1,6 +1,6 @@
 # 이슈와 PR
 
-스냅샷: 2026-08-17. `main` = `62432dd`. 열린 PR 0개.
+스냅샷: 2026-08-17. `main` = `5dab0d9`. 열린 PR 1개 (`#177`).
 
 ## 지금 열린 이슈 (16)
 
@@ -41,10 +41,19 @@ Jay 이슈를 Codex 이슈에 재사용하지 않는다.
 
 49개. 제품 범위·버그·감사 후속이 대부분 여기로 들어갔다. 목록: [closed issues](https://github.com/taejunyun1/Tasted_it/issues?q=is%3Aissue+is%3Aclosed).
 
+## 열린 PR
+
+| PR | 내용 |
+| --- | --- |
+| [#177](https://github.com/taejunyun1/Tasted_it/pull/177) | `AGENTS.md` 위키 동기화 규칙. 문서만. |
+
 ## 최근 병합 PR
 
 | PR | 내용 |
 | --- | --- |
+| [#176](https://github.com/taejunyun1/Tasted_it/pull/176) | 라이브 관리자 QA·NAVER 표본 검증 승인 |
+| [#175](https://github.com/taejunyun1/Tasted_it/pull/175) | 영업 재검증·정정·병합 탭 복구 |
+| [#173](https://github.com/taejunyun1/Tasted_it/pull/173) | 장소 제안 승인 UI 복구 |
 | [#169](https://github.com/taejunyun1/Tasted_it/pull/169) | 관리자 감사 문서 + 후속 계획 |
 | [#159](https://github.com/taejunyun1/Tasted_it/pull/159) | 장소 검수 fetcher 상태 |
 | 그 이전 | 검색·상세·슬롯·시드·검수 큐 연속 튜닝. [[변경-이력]] |
