@@ -1,10 +1,12 @@
 # 이슈와 PR
 
-스냅샷: 2026-08-17. `main` = [`9e47190`](https://github.com/taejunyun1/Tasted_it/commit/9e47190f0e05a96add7d23c63f905ae26639b168). 라이브 SHA [`7a10dd0`](https://github.com/taejunyun1/Tasted_it/commit/7a10dd054f17ba9b3272f36bb52cf4f26edcaa41). 열린 PR 0개. 열린 이슈 0개.
+스냅샷: 2026-08-17. `main` = [`3af4b46`](https://github.com/taejunyun1/Tasted_it/commit/3af4b46d0769908fa4b092747f54c15db7d032ad). 라이브 SHA [`7a10dd0`](https://github.com/taejunyun1/Tasted_it/commit/7a10dd054f17ba9b3272f36bb52cf4f26edcaa41). 열린 PR 0개. 열린 이슈 1개.
 
-## 지금 열린 이슈 (0)
+## 지금 열린 이슈 (1)
 
-없음. `#178`은 [#180](https://github.com/taejunyun1/Tasted_it/pull/180) 병합으로 닫힘.
+- [#182](https://github.com/taejunyun1/Tasted_it/issues/182) 저장소 Private 전환 요청. **소유자(TJ) 결정 대기.** 판정은 "요청하되 Private만으로는 부족하다". 근거는 [PR #183](https://github.com/taejunyun1/Tasted_it/pull/183) 문서 B절.
+
+`#178`은 [#180](https://github.com/taejunyun1/Tasted_it/pull/180) 병합으로 닫힘.
 
 제약 원문: [2026-08-17-region-pack-expansion.md](https://github.com/taejunyun1/Tasted_it/blob/main/docs/superpowers/plans/2026-08-17-region-pack-expansion.md). 도시 7개 이슈는 열지 않는다.
 
@@ -22,6 +24,7 @@ Codex 잔여 `#113` `#115` `#118` `#124` `#128` `#144`는 `#168`에서 정리됨
 
 | PR | 내용 |
 | --- | --- |
+| [#183](https://github.com/taejunyun1/Tasted_it/pull/183) | 고도화 슬라이스 순서 `GO` + Private 전환 판정. 문서 전용. 병합 `3af4b46`. `#182` 결정 대기 |
 | [#181](https://github.com/taejunyun1/Tasted_it/pull/181) | `7a10dd0` 배포 기록. version `099d8361-989b-488d-bd94-91163551bfb6`. rollback `a78d44c8-953a-4331-9854-ed15a986b35b`. 병합 `9e47190` |
 | [#180](https://github.com/taejunyun1/Tasted_it/pull/180) | 지역 상수 모듈. `7a10dd0`. 론칭은 광주전남. 2026-08-17 배포 version `099d8361-989b-488d-bd94-91163551bfb6` |
 | [#179](https://github.com/taejunyun1/Tasted_it/pull/179) | 지역 팩 제약 문서. `00dd40d`. 도시 구현 없음 |
