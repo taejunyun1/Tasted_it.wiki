@@ -1,12 +1,10 @@
 # 이슈와 PR
 
-스냅샷: 2026-08-17. `main` = [`00dd40d`](https://github.com/taejunyun1/Tasted_it/commit/00dd40d416691c9f5873b1c9670f9f4d37c327ba). 열린 PR 0개.
+스냅샷: 2026-08-17. `main` = [`7a10dd0`](https://github.com/taejunyun1/Tasted_it/commit/7a10dd054f17ba9b3272f36bb52cf4f26edcaa41). 열린 PR 0개. 열린 이슈 0개.
 
-## 지금 열린 이슈 (1)
+## 지금 열린 이슈 (0)
 
-| 이슈 | 내용 | 누가 |
-| --- | --- | --- |
-| [#178](https://github.com/taejunyun1/Tasted_it/issues/178) | 지역 상수 단일 모듈 정리. 공개 론칭은 광주전남 유지. 두 번째 도시 없음 | Jay 코드 (별도 PR) |
+없음. `#178`은 [#180](https://github.com/taejunyun1/Tasted_it/pull/180) 병합으로 닫힘.
 
 제약 원문: [2026-08-17-region-pack-expansion.md](https://github.com/taejunyun1/Tasted_it/blob/main/docs/superpowers/plans/2026-08-17-region-pack-expansion.md). 도시 7개 이슈는 열지 않는다.
 
@@ -18,12 +16,13 @@ Codex 잔여 `#113` `#115` `#118` `#124` `#128` `#144`는 `#168`에서 정리됨
 
 ## 닫힌 이슈
 
-65개. 목록: [closed issues](https://github.com/taejunyun1/Tasted_it/issues?q=is%3Aissue+is%3Aclosed).
+66개. 목록: [closed issues](https://github.com/taejunyun1/Tasted_it/issues?q=is%3Aissue+is%3Aclosed). `#178` 닫힘.
 
 ## 최근 병합 PR
 
 | PR | 내용 |
 | --- | --- |
+| [#180](https://github.com/taejunyun1/Tasted_it/pull/180) | 지역 상수 모듈. `7a10dd0`. 론칭은 광주전남. 배포 없음 |
 | [#179](https://github.com/taejunyun1/Tasted_it/pull/179) | 지역 팩 제약 문서. `00dd40d`. 도시 구현 없음 |
 | [#177](https://github.com/taejunyun1/Tasted_it/pull/177) | `AGENTS.md` 위키 동기화 규칙. `9c8c7ee` |
 | [#176](https://github.com/taejunyun1/Tasted_it/pull/176) | 라이브 관리자 QA·NAVER 표본 검증 승인 |

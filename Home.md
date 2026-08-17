@@ -7,24 +7,24 @@
 > - 협업 규칙: [`COWORK.md`](https://github.com/taejunyun1/Tasted_it/blob/main/COWORK.md), [`AGENTS.md`](https://github.com/taejunyun1/Tasted_it/blob/main/AGENTS.md)
 
 **스냅샷 시각:** 2026-08-17  
-**`origin/main`:** [`00dd40d`](https://github.com/taejunyun1/Tasted_it/commit/00dd40d416691c9f5873b1c9670f9f4d37c327ba) (`#179` 지역 팩 제약)  
+**`origin/main`:** [`7a10dd0`](https://github.com/taejunyun1/Tasted_it/commit/7a10dd054f17ba9b3272f36bb52cf4f26edcaa41) (`#180` 지역 상수 모듈)  
 **저장소:** [taejunyun1/Tasted_it](https://github.com/taejunyun1/Tasted_it)
 
 ## 한 줄 상태
 
-전남-광주가 끝나기 전 공개·운영 시장은 광주전남만. 이후 도시는 같은 Worker·D1의 region pack으로만 추가한다. 제안/재검증 UI는 `#173`/`#175`로 복구됐다. 두 번째 도시와 공개 베타는 아직 게이트 전이다.
+지역 상수·주소·bbox·구집 키는 모듈 1개(`#180`). 공개·운영 시장은 광주전남만. 두 번째 도시와 공개 베타는 게이트 전.
 
 ## 숫자
 
 | 항목 | 값 |
 | --- | --- |
 | 저장소 시작 | 2026-08-05 |
-| `main` 커밋 | 180 |
-| 병합된 PR | 110 |
+| `main` 커밋 | 181 |
+| 병합된 PR | 111 |
 | 열린 PR | 0 |
-| 열린 이슈 | 1 (`#178`) |
-| 닫힌 이슈 | 65 |
-| 최신 제약 | [#179](https://github.com/taejunyun1/Tasted_it/pull/179) `GO`(제약, 도시 추가 아님) |
+| 열린 이슈 | 0 |
+| 닫힌 이슈 | 66 |
+| 최신 병합 | [#180](https://github.com/taejunyun1/Tasted_it/pull/180) 지역 상수 모듈. 론칭은 광주전남 |
 
 ## 지금 막힌 것 (P0)
 
@@ -33,7 +33,7 @@
 3. E2E 설정이 운영 D1 `database_id`를 공유한다. 도시 2 전 전용 수정. `#179`에서는 고치지 않음.
 4. 도시 2 전 지역별 NAVER 예산이 없다. `#163` 표본은 끝났고 전역 카운터만 있다.
 
-허용된 선행: 지역 상수 모듈 정리, 론칭은 광주전남. → [#178](https://github.com/taejunyun1/Tasted_it/issues/178)
+`#178` 상수 모듈은 `#180`/`7a10dd0`로 닫힘. 배포는 하지 않음.
 
 오딧 ADM-IA-01/02를 아직 UI 부재로 보지 않는다. `#164`/`#165`는 닫혔다.
 
