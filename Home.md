@@ -12,7 +12,7 @@
 
 ## 한 줄 상태
 
-**P0:** 검수 503. Paid 전환 보고됨, 검수 GET 재확인 전. [#184](https://github.com/taejunyun1/Tasted_it/issues/184). 지역 상수 모듈(`#180`)·`7a10dd0` 배포는 유지. Private 전환은 [#182](https://github.com/taejunyun1/Tasted_it/issues/182) 소유자 결정 대기.
+**P0:** 검수 503. Paid는 로그로 확인(홈 GET ok CPU 98–113ms). 로그인 검수 GET은 00:57 KST 이후 없음. [#184](https://github.com/taejunyun1/Tasted_it/issues/184). 지역 상수 모듈(`#180`)·`7a10dd0` 배포는 유지. Private 전환은 [#182](https://github.com/taejunyun1/Tasted_it/issues/182) 소유자 결정 대기.
 
 ## 숫자
 
