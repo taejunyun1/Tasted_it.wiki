@@ -1,9 +1,10 @@
 # 이슈와 PR
 
-스냅샷: 2026-08-17. `main` = [`3af4b46`](https://github.com/taejunyun1/Tasted_it/commit/3af4b46d0769908fa4b092747f54c15db7d032ad). 라이브 SHA [`7a10dd0`](https://github.com/taejunyun1/Tasted_it/commit/7a10dd054f17ba9b3272f36bb52cf4f26edcaa41). 열린 PR 0개. 열린 이슈 1개.
+스냅샷: 2026-08-18. `main` = [`3af4b46`](https://github.com/taejunyun1/Tasted_it/commit/3af4b46d0769908fa4b092747f54c15db7d032ad). 라이브 SHA [`7a10dd0`](https://github.com/taejunyun1/Tasted_it/commit/7a10dd054f17ba9b3272f36bb52cf4f26edcaa41). 열린 PR 0개. 열린 이슈 2개.
 
-## 지금 열린 이슈 (1)
+## 지금 열린 이슈 (2)
 
+- [#184](https://github.com/taejunyun1/Tasted_it/issues/184) **P0.** 검수 화면 503. Worker Free 10ms `exceededCpu`. `#166` `usage_model=standard` ≠ 계정 Paid.
 - [#182](https://github.com/taejunyun1/Tasted_it/issues/182) 저장소 Private 전환 요청. **소유자(TJ) 결정 대기.** 판정은 "요청하되 Private만으로는 부족하다". 근거는 [PR #183](https://github.com/taejunyun1/Tasted_it/pull/183) 문서 B절.
 
 `#178`은 [#180](https://github.com/taejunyun1/Tasted_it/pull/180) 병합으로 닫힘.
