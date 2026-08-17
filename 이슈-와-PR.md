@@ -1,6 +1,6 @@
 # 이슈와 PR
 
-스냅샷: 2026-08-17. `main` = [`7a10dd0`](https://github.com/taejunyun1/Tasted_it/commit/7a10dd054f17ba9b3272f36bb52cf4f26edcaa41). 열린 PR 1개([#181](https://github.com/taejunyun1/Tasted_it/pull/181) 배포 기록). 열린 이슈 0개.
+스냅샷: 2026-08-17. `main` = [`9e47190`](https://github.com/taejunyun1/Tasted_it/commit/9e47190f0e05a96add7d23c63f905ae26639b168). 라이브 SHA [`7a10dd0`](https://github.com/taejunyun1/Tasted_it/commit/7a10dd054f17ba9b3272f36bb52cf4f26edcaa41). 열린 PR 0개. 열린 이슈 0개.
 
 ## 지금 열린 이슈 (0)
 
@@ -22,7 +22,7 @@ Codex 잔여 `#113` `#115` `#118` `#124` `#128` `#144`는 `#168`에서 정리됨
 
 | PR | 내용 |
 | --- | --- |
-| [#181](https://github.com/taejunyun1/Tasted_it/pull/181) | `7a10dd0` 배포 기록. version `099d8361-989b-488d-bd94-91163551bfb6`. rollback `a78d44c8-953a-4331-9854-ed15a986b35b` |
+| [#181](https://github.com/taejunyun1/Tasted_it/pull/181) | `7a10dd0` 배포 기록. version `099d8361-989b-488d-bd94-91163551bfb6`. rollback `a78d44c8-953a-4331-9854-ed15a986b35b`. 병합 `9e47190` |
 | [#180](https://github.com/taejunyun1/Tasted_it/pull/180) | 지역 상수 모듈. `7a10dd0`. 론칭은 광주전남. 2026-08-17 배포 version `099d8361-989b-488d-bd94-91163551bfb6` |
 | [#179](https://github.com/taejunyun1/Tasted_it/pull/179) | 지역 팩 제약 문서. `00dd40d`. 도시 구현 없음 |
 | [#177](https://github.com/taejunyun1/Tasted_it/pull/177) | `AGENTS.md` 위키 동기화 규칙. `9c8c7ee` |

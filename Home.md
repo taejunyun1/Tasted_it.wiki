@@ -7,7 +7,7 @@
 > - 협업 규칙: [`COWORK.md`](https://github.com/taejunyun1/Tasted_it/blob/main/COWORK.md), [`AGENTS.md`](https://github.com/taejunyun1/Tasted_it/blob/main/AGENTS.md)
 
 **스냅샷 시각:** 2026-08-17  
-**`origin/main`:** [`7a10dd0`](https://github.com/taejunyun1/Tasted_it/commit/7a10dd054f17ba9b3272f36bb52cf4f26edcaa41) (`#180` 지역 상수 모듈)  
+**`origin/main`:** [`9e47190`](https://github.com/taejunyun1/Tasted_it/commit/9e47190f0e05a96add7d23c63f905ae26639b168) (`#181` 배포 기록). 라이브 SHA [`7a10dd0`](https://github.com/taejunyun1/Tasted_it/commit/7a10dd054f17ba9b3272f36bb52cf4f26edcaa41)  
 **저장소:** [taejunyun1/Tasted_it](https://github.com/taejunyun1/Tasted_it)
 
 ## 한 줄 상태
@@ -19,12 +19,12 @@
 | 항목 | 값 |
 | --- | --- |
 | 저장소 시작 | 2026-08-05 |
-| `main` 커밋 | 181 |
-| 병합된 PR | 111 |
+| `main` 커밋 | 182 |
+| 병합된 PR | 112 |
 | 열린 PR | 0 |
 | 열린 이슈 | 0 |
 | 닫힌 이슈 | 66 |
-| 최신 병합 | [#180](https://github.com/taejunyun1/Tasted_it/pull/180) 지역 상수 모듈. 론칭은 광주전남 |
+| 최신 병합 | [#181](https://github.com/taejunyun1/Tasted_it/pull/181) `7a10dd0` 배포 기록. version `099d8361-989b-488d-bd94-91163551bfb6` |
 
 ## 지금 막힌 것 (P0)
 
