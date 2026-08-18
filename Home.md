@@ -7,12 +7,12 @@
 > - 협업 규칙: [`COWORK.md`](https://github.com/taejunyun1/Tasted_it/blob/main/COWORK.md), [`AGENTS.md`](https://github.com/taejunyun1/Tasted_it/blob/main/AGENTS.md)
 
 **스냅샷 시각:** 2026-08-18  
-**`origin/main`:** [`81a73e8`](https://github.com/taejunyun1/Tasted_it/commit/81a73e8) (`#186`). 라이브 동일 SHA.  
+**`origin/main`:** [`fbf5ff3`](https://github.com/taejunyun1/Tasted_it/commit/fbf5ff3) (`#188`). 라이브는 직전 SHA.  
 **저장소:** [taejunyun1/Tasted_it](https://github.com/taejunyun1/Tasted_it)
 
 ## 한 줄 상태
 
-**공개 베타 HOLD / NO-GO.** 8각도 풀 오딧 [#187](https://github.com/taejunyun1/Tasted_it/issues/187) · [PR #188](https://github.com/taejunyun1/Tasted_it/pull/188) (`e537c9a` 재오픈 정정). 검수 2단계 이동은 됨. 공개 장소 2곳. Private은 [#182](https://github.com/taejunyun1/Tasted_it/issues/182) 소유자 결정 대기.
+**공개 베타 HOLD / NO-GO.** 오딧 [#188](https://github.com/taejunyun1/Tasted_it/pull/188) 병합 `fbf5ff3`. 1차 하드닝 [PR #190](https://github.com/taejunyun1/Tasted_it/pull/190). Private은 [#182](https://github.com/taejunyun1/Tasted_it/issues/182) 소유자 결정 대기.
 
 ## 숫자
 
@@ -21,14 +21,14 @@
 | 저장소 시작 | 2026-08-05 |
 | `main` 커밋 | 184 |
 | 병합된 PR | 114 |
-| 열린 PR | 0 (하드닝 PR 준비) |
-| 열린 이슈 | 1+ ([#182](https://github.com/taejunyun1/Tasted_it/issues/182) Private · 하드닝 이슈) |
+| 열린 PR | 1 ([#190](https://github.com/taejunyun1/Tasted_it/pull/190) 오딧 1차 하드닝) |
+| 열린 이슈 | 2 ([#182](https://github.com/taejunyun1/Tasted_it/issues/182) Private · [#189](https://github.com/taejunyun1/Tasted_it/issues/189) 하드닝) |
 | 닫힌 이슈 | 68 |
-| 최신 병합 | [#186](https://github.com/taejunyun1/Tasted_it/pull/186) 검수 큐 VERIFIED 이동·이동 가능 필터. `81a73e8` |
+| 최신 병합 | [#188](https://github.com/taejunyun1/Tasted_it/pull/188) 8각도 풀 오딧. `fbf5ff3` |
 
 ## 지금 막힌 것
 
-1. 공개 베타 P0: 공개 장소 2곳, 로그인 한도 없음, 탈퇴 없음, 토큰 URL, E2E가 운영 D1 id 공유. → [#187](https://github.com/taejunyun1/Tasted_it/issues/187)
+1. 공개 베타 P0: 공개 장소 2곳, 탈퇴 없음. 로그인 한도·토큰·E2E id는 [#190](https://github.com/taejunyun1/Tasted_it/pull/190)에서 코드 수정 중.
 2. 저장소 Private 전환은 소유자 결정. → [#182](https://github.com/taejunyun1/Tasted_it/issues/182)
 3. 두 번째 도시를 실어내지 않는다. → [#179](https://github.com/taejunyun1/Tasted_it/pull/179)
 4. 검수 처리량·큐레이션 기록이 없다. 대시보드 코드만으로는 게이트 통과가 아니다.
