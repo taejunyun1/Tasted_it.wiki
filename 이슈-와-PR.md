@@ -1,13 +1,13 @@
 # 이슈와 PR
 
-스냅샷: 2026-08-18. `main` = [`fbf5ff3`](https://github.com/taejunyun1/Tasted_it/commit/fbf5ff3). 열린 PR 1개. 열린 이슈 2개.
+스냅샷: 2026-08-18. `main` = [`6fa3eff`](https://github.com/taejunyun1/Tasted_it/commit/6fa3eff). 열린 PR 1개. 열린 이슈 2개.
 
 ## 지금 열린 이슈 (2)
 
-- [#189](https://github.com/taejunyun1/Tasted_it/issues/189) 오딧 1차 하드닝. PR [#190](https://github.com/taejunyun1/Tasted_it/pull/190).
+- [#191](https://github.com/taejunyun1/Tasted_it/issues/191) 오딧 2차 탈퇴+CI. PR [#192](https://github.com/taejunyun1/Tasted_it/pull/192).
 - [#182](https://github.com/taejunyun1/Tasted_it/issues/182) 저장소 Private 전환 요청. **소유자(TJ) 결정 대기.** 판정은 "요청하되 Private만으로는 부족하다". 근거는 [PR #183](https://github.com/taejunyun1/Tasted_it/pull/183) 문서 B절.
 
-`#178`은 [#180](https://github.com/taejunyun1/Tasted_it/pull/180) 병합으로 닫힘. `#184`는 로그인 검수 GET 200으로 닫힘. `#185`는 [#186](https://github.com/taejunyun1/Tasted_it/pull/186) 병합·라이브 2단계 이동으로 닫힘.
+`#178`은 [#180](https://github.com/taejunyun1/Tasted_it/pull/180) 병합으로 닫힘. `#184`는 로그인 검수 GET 200으로 닫힘. `#185`는 [#186](https://github.com/taejunyun1/Tasted_it/pull/186) 병합·라이브 2단계 이동으로 닫힘. `#187`은 [#188](https://github.com/taejunyun1/Tasted_it/pull/188)로 닫힘. `#189`는 [#190](https://github.com/taejunyun1/Tasted_it/pull/190)로 닫힘.
 
 제약 원문: [2026-08-17-region-pack-expansion.md](https://github.com/taejunyun1/Tasted_it/blob/main/docs/superpowers/plans/2026-08-17-region-pack-expansion.md). 도시 7개 이슈는 열지 않는다.
 
@@ -19,16 +19,17 @@ Codex 잔여 `#113` `#115` `#118` `#124` `#128` `#144`는 `#168`에서 정리됨
 
 ## 닫힌 이슈
 
-68개. 목록: [closed issues](https://github.com/taejunyun1/Tasted_it/issues?q=is%3Aissue+is%3Aclosed). `#178` `#184` `#185` 닫힘.
+70개. 목록: [closed issues](https://github.com/taejunyun1/Tasted_it/issues?q=is%3Aissue+is%3Aclosed). `#178` `#184` `#185` `#187` `#189` 닫힘.
 
 ## 지금 열린 PR
 
-- [#190](https://github.com/taejunyun1/Tasted_it/pull/190) 오딧 1차 하드닝. `#189`.
+- [#192](https://github.com/taejunyun1/Tasted_it/pull/192) 오딧 2차 탈퇴 익명화 + CI integration. `#191`.
 
 ## 최근 병합 PR
 
 | PR | 내용 |
 | --- | --- |
+| [#190](https://github.com/taejunyun1/Tasted_it/pull/190) | 오딧 1차 하드닝. 병합 `6fa3eff`. `#189` 닫힘 |
 | [#188](https://github.com/taejunyun1/Tasted_it/pull/188) | 8각도 풀 오딧 문서. 병합 `fbf5ff3`. `#187` 닫힘 |
 | [#186](https://github.com/taejunyun1/Tasted_it/pull/186) | 2단계 VERIFIED 잔여 이동 + 이동 가능 필터. 병합 `81a73e8` |
 | [#183](https://github.com/taejunyun1/Tasted_it/pull/183) | 고도화 슬라이스 순서 `GO` + Private 전환 판정. 문서 전용. 병합 `3af4b46`. `#182` 결정 대기 |
