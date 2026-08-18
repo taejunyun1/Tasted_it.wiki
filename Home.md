@@ -7,12 +7,12 @@
 > - 협업 규칙: [`COWORK.md`](https://github.com/taejunyun1/Tasted_it/blob/main/COWORK.md), [`AGENTS.md`](https://github.com/taejunyun1/Tasted_it/blob/main/AGENTS.md)
 
 **스냅샷 시각:** 2026-08-18  
-**`origin/main`:** [`81a73e8`](https://github.com/taejunyun1/Tasted_it/commit/81a73e8) (`#186` 검수 큐 이동). 라이브 동일 SHA. Worker version `5f031bd2-c34e-4191-8d1f-656fdc4d46a0`. rollback `099d8361-989b-488d-bd94-91163551bfb6`  
+**`origin/main`:** [`81a73e8`](https://github.com/taejunyun1/Tasted_it/commit/81a73e8) (`#186`). 라이브 동일 SHA.  
 **저장소:** [taejunyun1/Tasted_it](https://github.com/taejunyun1/Tasted_it)
 
 ## 한 줄 상태
 
-**검수 2단계 이동 가능.** `#184`/`#185` 닫힘. `#186` 라이브 배포 후 VERIFIED 잔여 8곳 이동·NAVER 표본 3곳 통과. Private 전환은 [#182](https://github.com/taejunyun1/Tasted_it/issues/182) 소유자 결정 대기.
+**공개 베타 HOLD / NO-GO.** 8각도 풀 오딧 [#187](https://github.com/taejunyun1/Tasted_it/issues/187) · [PR #188](https://github.com/taejunyun1/Tasted_it/pull/188). 검수 2단계 이동은 됨. 공개 장소 2곳. Private은 [#182](https://github.com/taejunyun1/Tasted_it/issues/182) 소유자 결정 대기.
 
 ## 숫자
 
@@ -21,19 +21,19 @@
 | 저장소 시작 | 2026-08-05 |
 | `main` 커밋 | 184 |
 | 병합된 PR | 114 |
-| 열린 PR | 0 |
-| 열린 이슈 | 1 ([#182](https://github.com/taejunyun1/Tasted_it/issues/182) Private 결정) |
+| 열린 PR | 1 ([#188](https://github.com/taejunyun1/Tasted_it/pull/188) 8각도 오딧) |
+| 열린 이슈 | 2 ([#182](https://github.com/taejunyun1/Tasted_it/issues/182) Private · [#187](https://github.com/taejunyun1/Tasted_it/issues/187) 오딧) |
 | 닫힌 이슈 | 68 |
 | 최신 병합 | [#186](https://github.com/taejunyun1/Tasted_it/pull/186) 검수 큐 VERIFIED 이동·이동 가능 필터. `81a73e8` |
 
 ## 지금 막힌 것
 
-1. 저장소 Private 전환은 소유자 결정. → [#182](https://github.com/taejunyun1/Tasted_it/issues/182)
-2. 두 번째 도시(제주 포함)를 실어내지 않는다. 전남-광주 완료 게이트 전. → [#179](https://github.com/taejunyun1/Tasted_it/pull/179)
-3. 광주전남 검수 처리량·큐레이션 “이 정도면 된다” 기록이 없다. 대시보드 코드만으로는 게이트 통과가 아니다.
-4. E2E 설정이 운영 D1 `database_id`를 공유한다. 도시 2 전 전용 수정. `#183` 슬라이스 1이 최우선.
-5. 도시 2 전 지역별 NAVER 예산이 없다. `#163` 표본은 끝났고 전역 카운터만 있다.
-6. `main`에 branch protection·ruleset이 없다. 직접 push 금지가 기술적으로 강제되지 않는다. `#182`와 함께 결정. → [#183](https://github.com/taejunyun1/Tasted_it/pull/183)
+1. 공개 베타 P0: 공개 장소 2곳, 로그인 한도 없음, 탈퇴 없음, 토큰 URL, E2E가 운영 D1 id 공유. → [#187](https://github.com/taejunyun1/Tasted_it/issues/187)
+2. 저장소 Private 전환은 소유자 결정. → [#182](https://github.com/taejunyun1/Tasted_it/issues/182)
+3. 두 번째 도시를 실어내지 않는다. → [#179](https://github.com/taejunyun1/Tasted_it/pull/179)
+4. 검수 처리량·큐레이션 기록이 없다. 대시보드 코드만으로는 게이트 통과가 아니다.
+5. E2E 운영 D1 id 분리. `#183` 슬라이스 1이 최우선.
+6. `main` branch protection 0. `#182`와 함께 결정.
 
 오딧 ADM-IA-01/02를 아직 UI 부재로 보지 않는다. `#164`/`#165`는 닫혔다.
 
