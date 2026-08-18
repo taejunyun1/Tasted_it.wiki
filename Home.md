@@ -7,24 +7,24 @@
 > - 협업 규칙: [`COWORK.md`](https://github.com/taejunyun1/Tasted_it/blob/main/COWORK.md), [`AGENTS.md`](https://github.com/taejunyun1/Tasted_it/blob/main/AGENTS.md)
 
 **스냅샷 시각:** 2026-08-18  
-**`origin/main`:** [`f79d57b`](https://github.com/taejunyun1/Tasted_it/commit/f79d57b) (`#200`). 라이브는 `#186` SHA.  
+**`origin/main`:** [`57b7f1c`](https://github.com/taejunyun1/Tasted_it/commit/57b7f1c) (`#202`). 라이브는 `#186` SHA.  
 **저장소:** [taejunyun1/Tasted_it](https://github.com/taejunyun1/Tasted_it) — **Private**.
 
 ## 한 줄 상태
 
-**Private 기록 병합.** 슬라이스 3 NAVER 지역 예산 PR 열림. 라이브 `#186`. 공개 베타 NO-GO. [#200](https://github.com/taejunyun1/Tasted_it/pull/200) · [#202](https://github.com/taejunyun1/Tasted_it/pull/202).
+**슬라이스 3 병합.** NAVER 예산은 지역 팩 필드. 라이브 `#186`. 공개 베타 NO-GO. [#202](https://github.com/taejunyun1/Tasted_it/pull/202).
 
 ## 숫자
 
 | 항목 | 값 |
 | --- | --- |
 | 저장소 시작 | 2026-08-05 |
-| `main` 커밋 | 191 |
-| 병합된 PR | 121 |
-| 열린 PR | 1 ([#202](https://github.com/taejunyun1/Tasted_it/pull/202) 지역별 NAVER 예산) |
-| 열린 이슈 | 1 ([#201](https://github.com/taejunyun1/Tasted_it/issues/201)) |
-| 닫힌 이슈 | 76 (`#199` `#182` 포함) |
-| 최신 병합 | [#200](https://github.com/taejunyun1/Tasted_it/pull/200) Private 실측. `f79d57b` |
+| `main` 커밋 | 192 |
+| 병합된 PR | 122 |
+| 열린 PR | 0 |
+| 열린 이슈 | 0 |
+| 닫힌 이슈 | 77 (`#201` 포함) |
+| 최신 병합 | [#202](https://github.com/taejunyun1/Tasted_it/pull/202) 지역별 NAVER 예산. `57b7f1c` |
 | 가시성 | Private. 비로그인 404. Jay write 접속 가능 |
 | `main` 보호 | 없음. Free+Private에서 ruleset 403 |
 | 위키 Features | API `has_wiki: false`. wiki.git는 인증 clone 가능 |
