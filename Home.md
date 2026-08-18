@@ -7,24 +7,24 @@
 > - 협업 규칙: [`COWORK.md`](https://github.com/taejunyun1/Tasted_it/blob/main/COWORK.md), [`AGENTS.md`](https://github.com/taejunyun1/Tasted_it/blob/main/AGENTS.md)
 
 **스냅샷 시각:** 2026-08-18  
-**`origin/main`:** [`0cab447`](https://github.com/taejunyun1/Tasted_it/commit/0cab447) (`#194`). 라이브는 `#186` SHA.  
+**`origin/main`:** [`dcafa14`](https://github.com/taejunyun1/Tasted_it/commit/dcafa14) (`#196`). 라이브는 `#186` SHA.  
 **저장소:** [taejunyun1/Tasted_it](https://github.com/taejunyun1/Tasted_it)
 
 ## 한 줄 상태
 
-**공개 베타 NO-GO는 카탈로그 2곳으로 남는다.** 검수 처리량 측정은 [#196](https://github.com/taejunyun1/Tasted_it/pull/196)(#195). Private은 [#182](https://github.com/taejunyun1/Tasted_it/issues/182). 미배포.
+**공개 베타 NO-GO는 카탈로그 2곳으로 남는다.** 처리량 측정은 [#196](https://github.com/taejunyun1/Tasted_it/pull/196) 병합 `dcafa14`. Private은 [#182](https://github.com/taejunyun1/Tasted_it/issues/182). 미배포.
 
 ## 숫자
 
 | 항목 | 값 |
 | --- | --- |
 | 저장소 시작 | 2026-08-05 |
-| `main` 커밋 | 188 |
-| 병합된 PR | 118 |
-| 열린 PR | 1 ([#196](https://github.com/taejunyun1/Tasted_it/pull/196)) |
-| 열린 이슈 | 2 ([#182](https://github.com/taejunyun1/Tasted_it/issues/182) Private, [#195](https://github.com/taejunyun1/Tasted_it/issues/195) 처리량) |
-| 닫힌 이슈 | 72 |
-| 최신 병합 | [#194](https://github.com/taejunyun1/Tasted_it/pull/194) 블락커 해제. `0cab447` |
+| `main` 커밋 | 189 |
+| 병합된 PR | 119 |
+| 열린 PR | 0 |
+| 열린 이슈 | 1 ([#182](https://github.com/taejunyun1/Tasted_it/issues/182) Private) |
+| 닫힌 이슈 | 73 |
+| 최신 병합 | [#196](https://github.com/taejunyun1/Tasted_it/pull/196) 검수 처리량. `dcafa14` |
 
 ## 지금 막힌 것
 
