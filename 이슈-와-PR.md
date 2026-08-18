@@ -23,7 +23,7 @@ Codex 잔여 `#113` `#115` `#118` `#124` `#128` `#144`는 `#168`에서 정리됨
 
 ## 지금 열린 PR
 
-- [#188](https://github.com/taejunyun1/Tasted_it/pull/188) 8각도 풀 오딧 문서. `#187`. 제품 코드 없음.
+- [#188](https://github.com/taejunyun1/Tasted_it/pull/188) 8각도 풀 오딧 문서. `#187`. `e537c9a` 재오픈 정정. 제품 코드 없음.
 
 ## 최근 병합 PR
 

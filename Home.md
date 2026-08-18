@@ -12,7 +12,7 @@
 
 ## 한 줄 상태
 
-**공개 베타 HOLD / NO-GO.** 8각도 풀 오딧 [#187](https://github.com/taejunyun1/Tasted_it/issues/187) · [PR #188](https://github.com/taejunyun1/Tasted_it/pull/188). 검수 2단계 이동은 됨. 공개 장소 2곳. Private은 [#182](https://github.com/taejunyun1/Tasted_it/issues/182) 소유자 결정 대기.
+**공개 베타 HOLD / NO-GO.** 8각도 풀 오딧 [#187](https://github.com/taejunyun1/Tasted_it/issues/187) · [PR #188](https://github.com/taejunyun1/Tasted_it/pull/188) (`e537c9a` 재오픈 정정). 검수 2단계 이동은 됨. 공개 장소 2곳. Private은 [#182](https://github.com/taejunyun1/Tasted_it/issues/182) 소유자 결정 대기.
 
 ## 숫자
 
