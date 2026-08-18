@@ -7,24 +7,24 @@
 > - 협업 규칙: [`COWORK.md`](https://github.com/taejunyun1/Tasted_it/blob/main/COWORK.md), [`AGENTS.md`](https://github.com/taejunyun1/Tasted_it/blob/main/AGENTS.md)
 
 **스냅샷 시각:** 2026-08-18  
-**`origin/main`:** [`57b7f1c`](https://github.com/taejunyun1/Tasted_it/commit/57b7f1c) (`#202`). 라이브는 `#186` SHA.  
+**`origin/main`:** [`32c52cf`](https://github.com/taejunyun1/Tasted_it/commit/32c52cf) (`#205`). 라이브 코드 `57b7f1c` (`#202`).  
 **저장소:** [taejunyun1/Tasted_it](https://github.com/taejunyun1/Tasted_it) — **Private**.
 
 ## 한 줄 상태
 
-**배포 승인 PR 열림.** [#204](https://github.com/taejunyun1/Tasted_it/pull/204)가 `57b7f1c`의 `0035` apply와 운영 배포를 승인한다. 라이브는 아직 `#186`. 공개 베타 NO-GO.
+**라이브가 `#186`에서 `57b7f1c`로 올라갔다.** Worker `49064c1f-bd3f-4eec-a9e5-5985d384a0c1`. 공개 베타 NO-GO. [#204](https://github.com/taejunyun1/Tasted_it/pull/204) · [#205](https://github.com/taejunyun1/Tasted_it/pull/205).
 
 ## 숫자
 
 | 항목 | 값 |
 | --- | --- |
 | 저장소 시작 | 2026-08-05 |
-| `main` 커밋 | 192 |
-| 병합된 PR | 122 |
-| 열린 PR | 1 ([#204](https://github.com/taejunyun1/Tasted_it/pull/204)) |
-| 열린 이슈 | 1 ([#203](https://github.com/taejunyun1/Tasted_it/issues/203)) |
-| 닫힌 이슈 | 77 (`#201` 포함) |
-| 최신 병합 | [#202](https://github.com/taejunyun1/Tasted_it/pull/202) 지역별 NAVER 예산. `57b7f1c` |
+| `main` 커밋 | 194 |
+| 병합된 PR | 124 |
+| 열린 PR | 0 |
+| 열린 이슈 | 0 |
+| 닫힌 이슈 | 78 (`#203` 포함) |
+| 최신 병합 | [#205](https://github.com/taejunyun1/Tasted_it/pull/205) 배포 기록. `32c52cf` |
 | 가시성 | Private. 비로그인 404. Jay write 접속 가능 |
 | `main` 보호 | 없음. Free+Private에서 ruleset 403 |
 | 위키 Features | API `has_wiki: false`. wiki.git는 인증 clone 가능 |
@@ -34,7 +34,6 @@
 1. 공개 장소 2곳 — 카탈로그 운영. 일괄 공개 없음.
 2. 운영자 연락처 — 소유자.
 3. `main` 보호 / 위키 Features — 소유자.
-4. 배포 — [#204](https://github.com/taejunyun1/Tasted_it/pull/204) CI 후 실행. 라이브는 `#186`.
 
 ## 위키 목차
 
