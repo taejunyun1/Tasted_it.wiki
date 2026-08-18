@@ -12,7 +12,7 @@
 
 ## 한 줄 상태
 
-**슬라이스 3 병합.** NAVER 예산은 지역 팩 필드. 라이브 `#186`. 공개 베타 NO-GO. [#202](https://github.com/taejunyun1/Tasted_it/pull/202).
+**배포 승인 PR 열림.** [#204](https://github.com/taejunyun1/Tasted_it/pull/204)가 `57b7f1c`의 `0035` apply와 운영 배포를 승인한다. 라이브는 아직 `#186`. 공개 베타 NO-GO.
 
 ## 숫자
 
@@ -21,8 +21,8 @@
 | 저장소 시작 | 2026-08-05 |
 | `main` 커밋 | 192 |
 | 병합된 PR | 122 |
-| 열린 PR | 0 |
-| 열린 이슈 | 0 |
+| 열린 PR | 1 ([#204](https://github.com/taejunyun1/Tasted_it/pull/204)) |
+| 열린 이슈 | 1 ([#203](https://github.com/taejunyun1/Tasted_it/issues/203)) |
 | 닫힌 이슈 | 77 (`#201` 포함) |
 | 최신 병합 | [#202](https://github.com/taejunyun1/Tasted_it/pull/202) 지역별 NAVER 예산. `57b7f1c` |
 | 가시성 | Private. 비로그인 404. Jay write 접속 가능 |
@@ -34,7 +34,7 @@
 1. 공개 장소 2곳 — 카탈로그 운영. 일괄 공개 없음.
 2. 운영자 연락처 — 소유자.
 3. `main` 보호 / 위키 Features — 소유자.
-4. 배포 — `#190` 이후 미배포. 라이브는 `#186`.
+4. 배포 — [#204](https://github.com/taejunyun1/Tasted_it/pull/204) CI 후 실행. 라이브는 `#186`.
 
 ## 위키 목차
 

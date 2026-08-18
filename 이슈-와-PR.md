@@ -4,7 +4,7 @@
 
 ## 지금 열린 이슈
 
-없음.
+[#203](https://github.com/taejunyun1/Tasted_it/issues/203) — `57b7f1c` 원격 `0035` apply와 운영 배포. Jay.
 
 `#201`은 [#202](https://github.com/taejunyun1/Tasted_it/pull/202)로 닫힘.
 
@@ -16,7 +16,7 @@
 
 ## 지금 열린 PR
 
-없음.
+[#204](https://github.com/taejunyun1/Tasted_it/pull/204) — 배포 승인. CI 대기. 라이브 NAVER·일괄 공개 없음.
 
 ## 최근 병합 PR
 
