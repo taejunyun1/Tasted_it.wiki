@@ -4,7 +4,9 @@
 
 ## 지금 열린 이슈
 
-없음.
+| 이슈 | 내용 |
+| --- | --- |
+| [#206](https://github.com/taejunyun1/Tasted_it/issues/206) | 격리 합성 베타 200 테스터 + 100 뷰어. 담당 Jay. 라이브 무쓰기 |
 
 `#203`은 [#204](https://github.com/taejunyun1/Tasted_it/pull/204)로 닫힘.
 
@@ -16,7 +18,9 @@
 
 ## 지금 열린 PR
 
-없음.
+| PR | 내용 |
+| --- | --- |
+| [#207](https://github.com/taejunyun1/Tasted_it/pull/207) | 격리 합성 베타 플랜 `PROPOSED` + 격리 하네스. `jay_synthetic_beta_200_plan`. 라이브·원격 D1·NAVER·Resend 없음 |
 
 ## 최근 병합 PR
 

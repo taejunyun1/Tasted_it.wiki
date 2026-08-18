@@ -8,11 +8,12 @@
 
 **스냅샷 시각:** 2026-08-18  
 **`origin/main`:** [`32c52cf`](https://github.com/taejunyun1/Tasted_it/commit/32c52cf) (`#205`). 라이브 코드 `57b7f1c` (`#202`).  
+**열린 작업:** [#206](https://github.com/taejunyun1/Tasted_it/issues/206) · [PR #207](https://github.com/taejunyun1/Tasted_it/pull/207) 격리 합성 베타 200+100 `PROPOSED`.  
 **저장소:** [taejunyun1/Tasted_it](https://github.com/taejunyun1/Tasted_it) — **Private**.
 
 ## 한 줄 상태
 
-**라이브가 `#186`에서 `57b7f1c`로 올라갔다.** Worker `49064c1f-bd3f-4eec-a9e5-5985d384a0c1`. 공개 베타 NO-GO. [#204](https://github.com/taejunyun1/Tasted_it/pull/204) · [#205](https://github.com/taejunyun1/Tasted_it/pull/205).
+**라이브는 `57b7f1c` 유지.** Worker `49064c1f-bd3f-4eec-a9e5-5985d384a0c1`. 공개 베타 NO-GO. 격리 합성 베타 200 테스터+100 뷰어 플랜이 [#206](https://github.com/taejunyun1/Tasted_it/issues/206)·[#207](https://github.com/taejunyun1/Tasted_it/pull/207)로 열림. 라이브 무쓰기.
 
 ## 숫자
 
@@ -21,8 +22,8 @@
 | 저장소 시작 | 2026-08-05 |
 | `main` 커밋 | 194 |
 | 병합된 PR | 124 |
-| 열린 PR | 0 |
-| 열린 이슈 | 0 |
+| 열린 PR | 1 (`#207`) |
+| 열린 이슈 | 1 (`#206`) |
 | 닫힌 이슈 | 78 (`#203` 포함) |
 | 최신 병합 | [#205](https://github.com/taejunyun1/Tasted_it/pull/205) 배포 기록. `32c52cf` |
 | 가시성 | Private. 비로그인 404. Jay write 접속 가능 |
