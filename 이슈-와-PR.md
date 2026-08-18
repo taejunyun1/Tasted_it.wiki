@@ -4,7 +4,7 @@
 
 ## 지금 열린 이슈
 
-없음.
+[#208](https://github.com/taejunyun1/Tasted_it/issues/208) — 300명 합성 테스트 시나리오 카탈로그. 담당 Jay.
 
 `#206`은 [#207](https://github.com/taejunyun1/Tasted_it/pull/207)로 닫힘.
 
@@ -18,7 +18,7 @@
 
 ## 지금 열린 PR
 
-없음.
+[#209](https://github.com/taejunyun1/Tasted_it/pull/209) — 300명 시나리오 카탈로그. `#208`. 문서만. 미병합.
 
 ## 최근 병합 PR
 

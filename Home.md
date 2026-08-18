@@ -12,7 +12,7 @@
 
 ## 한 줄 상태
 
-**라이브는 `57b7f1c` 유지.** Worker `49064c1f-bd3f-4eec-a9e5-5985d384a0c1`. 공개 베타 NO-GO. 격리 합성 베타 200+100 플랜·하네스는 [#207](https://github.com/taejunyun1/Tasted_it/pull/207) 병합. 라이브 무쓰기.
+**라이브는 `57b7f1c` 유지.** Worker `49064c1f-bd3f-4eec-a9e5-5985d384a0c1`. 공개 베타 NO-GO. 300명 풀 여정 시나리오는 [#209](https://github.com/taejunyun1/Tasted_it/pull/209) 미병합. `#207` 슬라이스 하네스는 `main`. 라이브 무쓰기.
 
 ## 숫자
 
@@ -21,8 +21,8 @@
 | 저장소 시작 | 2026-08-05 |
 | `main` 커밋 | 194 |
 | 병합된 PR | 124 |
-| 열린 PR | 0 |
-| 열린 이슈 | 0 |
+| 열린 PR | 1 ([#209](https://github.com/taejunyun1/Tasted_it/pull/209)) |
+| 열린 이슈 | 1 ([#208](https://github.com/taejunyun1/Tasted_it/issues/208)) |
 | 닫힌 이슈 | 79 (`#206` 포함) |
 | 최신 병합 | [#207](https://github.com/taejunyun1/Tasted_it/pull/207) 격리 합성 베타 플랜. `9429683` |
 | 가시성 | Private. 비로그인 404. Jay write 접속 가능 |
