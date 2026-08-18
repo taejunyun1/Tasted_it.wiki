@@ -12,7 +12,7 @@
 
 ## 한 줄 상태
 
-**공개 베타 NO-GO는 카탈로그 2곳으로 남는다.** 코드·정책 블락커는 `#190`/`#192`/`#194`로 `main`에 들어갔다. Private은 [#182](https://github.com/taejunyun1/Tasted_it/issues/182). 미배포.
+**공개 베타 NO-GO는 카탈로그 2곳으로 남는다.** 검수 처리량 측정은 [#196](https://github.com/taejunyun1/Tasted_it/pull/196)(#195). Private은 [#182](https://github.com/taejunyun1/Tasted_it/issues/182). 미배포.
 
 ## 숫자
 
@@ -21,8 +21,8 @@
 | 저장소 시작 | 2026-08-05 |
 | `main` 커밋 | 188 |
 | 병합된 PR | 118 |
-| 열린 PR | 0 |
-| 열린 이슈 | 1 ([#182](https://github.com/taejunyun1/Tasted_it/issues/182) Private) |
+| 열린 PR | 1 ([#196](https://github.com/taejunyun1/Tasted_it/pull/196)) |
+| 열린 이슈 | 2 ([#182](https://github.com/taejunyun1/Tasted_it/issues/182) Private, [#195](https://github.com/taejunyun1/Tasted_it/issues/195) 처리량) |
 | 닫힌 이슈 | 72 |
 | 최신 병합 | [#194](https://github.com/taejunyun1/Tasted_it/pull/194) 블락커 해제. `0cab447` |
 

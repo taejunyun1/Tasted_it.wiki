@@ -1,10 +1,11 @@
 # 이슈와 PR
 
-스냅샷: 2026-08-18. `main` = [`0cab447`](https://github.com/taejunyun1/Tasted_it/commit/0cab447). 열린 PR 0. 열린 이슈 1개.
+스냅샷: 2026-08-18. `main` = [`0cab447`](https://github.com/taejunyun1/Tasted_it/commit/0cab447). 열린 PR 1. 열린 이슈 2개.
 
-## 지금 열린 이슈 (1)
+## 지금 열린 이슈 (2)
 
 - [#182](https://github.com/taejunyun1/Tasted_it/issues/182) 저장소 Private 전환. **소유자(TJ) 결정 대기.**
+- [#195](https://github.com/taejunyun1/Tasted_it/issues/195) 검수 처리량 숫자. [PR #196](https://github.com/taejunyun1/Tasted_it/pull/196)
 
 `#193`은 [#194](https://github.com/taejunyun1/Tasted_it/pull/194)로 닫힘.
 
@@ -14,7 +15,7 @@
 
 ## 지금 열린 PR
 
-없음.
+- [#196](https://github.com/taejunyun1/Tasted_it/pull/196) 검수 처리량. 배포·일괄 공개 없음.
 
 ## 최근 병합 PR
 
