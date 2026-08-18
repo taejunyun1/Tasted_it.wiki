@@ -12,7 +12,7 @@
 
 ## 한 줄 상태
 
-**공개 베타 NO-GO는 카탈로그 2곳으로 남는다.** 처리량 측정은 [#196](https://github.com/taejunyun1/Tasted_it/pull/196) 병합 `dcafa14`. Private은 [#182](https://github.com/taejunyun1/Tasted_it/issues/182). 미배포.
+**재오딧:** 코드는 초대 HOLD 근거를 해제, 라이브는 `#186`. 공개 베타 NO-GO. [#198](https://github.com/taejunyun1/Tasted_it/pull/198).
 
 ## 숫자
 
@@ -21,8 +21,8 @@
 | 저장소 시작 | 2026-08-05 |
 | `main` 커밋 | 189 |
 | 병합된 PR | 119 |
-| 열린 PR | 0 |
-| 열린 이슈 | 1 ([#182](https://github.com/taejunyun1/Tasted_it/issues/182) Private) |
+| 열린 PR | 1 ([#198](https://github.com/taejunyun1/Tasted_it/pull/198)) |
+| 열린 이슈 | 2 ([#182](https://github.com/taejunyun1/Tasted_it/issues/182) Private, [#197](https://github.com/taejunyun1/Tasted_it/issues/197) 재오딧) |
 | 닫힌 이슈 | 73 |
 | 최신 병합 | [#196](https://github.com/taejunyun1/Tasted_it/pull/196) 검수 처리량. `dcafa14` |
 
