@@ -7,13 +7,12 @@
 > - 협업 규칙: [`COWORK.md`](https://github.com/taejunyun1/Tasted_it/blob/main/COWORK.md), [`AGENTS.md`](https://github.com/taejunyun1/Tasted_it/blob/main/AGENTS.md)
 
 **스냅샷 시각:** 2026-08-18  
-**`origin/main`:** [`32c52cf`](https://github.com/taejunyun1/Tasted_it/commit/32c52cf) (`#205`). 라이브 코드 `57b7f1c` (`#202`).  
-**열린 작업:** [#206](https://github.com/taejunyun1/Tasted_it/issues/206) · [PR #207](https://github.com/taejunyun1/Tasted_it/pull/207) 격리 합성 베타 200+100 `PROPOSED`.  
+**`origin/main`:** [`9429683`](https://github.com/taejunyun1/Tasted_it/commit/9429683) (`#207`). 라이브 코드 `57b7f1c` (`#202`).  
 **저장소:** [taejunyun1/Tasted_it](https://github.com/taejunyun1/Tasted_it) — **Private**.
 
 ## 한 줄 상태
 
-**라이브는 `57b7f1c` 유지.** Worker `49064c1f-bd3f-4eec-a9e5-5985d384a0c1`. 공개 베타 NO-GO. 격리 합성 베타 200 테스터+100 뷰어 플랜이 [#206](https://github.com/taejunyun1/Tasted_it/issues/206)·[#207](https://github.com/taejunyun1/Tasted_it/pull/207)로 열림. 라이브 무쓰기.
+**라이브는 `57b7f1c` 유지.** Worker `49064c1f-bd3f-4eec-a9e5-5985d384a0c1`. 공개 베타 NO-GO. 격리 합성 베타 200+100 플랜·하네스는 [#207](https://github.com/taejunyun1/Tasted_it/pull/207) 병합. 라이브 무쓰기.
 
 ## 숫자
 
@@ -22,10 +21,10 @@
 | 저장소 시작 | 2026-08-05 |
 | `main` 커밋 | 194 |
 | 병합된 PR | 124 |
-| 열린 PR | 1 (`#207`) |
-| 열린 이슈 | 1 (`#206`) |
-| 닫힌 이슈 | 78 (`#203` 포함) |
-| 최신 병합 | [#205](https://github.com/taejunyun1/Tasted_it/pull/205) 배포 기록. `32c52cf` |
+| 열린 PR | 0 |
+| 열린 이슈 | 0 |
+| 닫힌 이슈 | 79 (`#206` 포함) |
+| 최신 병합 | [#207](https://github.com/taejunyun1/Tasted_it/pull/207) 격리 합성 베타 플랜. `9429683` |
 | 가시성 | Private. 비로그인 404. Jay write 접속 가능 |
 | `main` 보호 | 없음. Free+Private에서 ruleset 403 |
 | 위키 Features | API `has_wiki: false`. wiki.git는 인증 clone 가능 |
