@@ -7,41 +7,40 @@
 > - 협업 규칙: [`COWORK.md`](https://github.com/taejunyun1/Tasted_it/blob/main/COWORK.md), [`AGENTS.md`](https://github.com/taejunyun1/Tasted_it/blob/main/AGENTS.md)
 
 **스냅샷 시각:** 2026-08-18  
-**`origin/main`:** [`6fa3eff`](https://github.com/taejunyun1/Tasted_it/commit/6fa3eff) (`#190`). 라이브는 `#186` SHA.  
+**`origin/main`:** [`d40dd61`](https://github.com/taejunyun1/Tasted_it/commit/d40dd61) (`#192`). 라이브는 `#186` SHA.  
 **저장소:** [taejunyun1/Tasted_it](https://github.com/taejunyun1/Tasted_it)
 
 ## 한 줄 상태
 
-**공개 베타 HOLD / NO-GO.** 오딧 1차 하드닝 [#190](https://github.com/taejunyun1/Tasted_it/pull/190) 병합 `6fa3eff`. 2차 탈퇴+CI [PR #192](https://github.com/taejunyun1/Tasted_it/pull/192). Private은 [#182](https://github.com/taejunyun1/Tasted_it/issues/182) 소유자 결정 대기.
+**공개 베타 NO-GO는 카탈로그 2곳으로 남는다.** 코드·정책 블락커 해제 [PR #194](https://github.com/taejunyun1/Tasted_it/pull/194). Private은 [#182](https://github.com/taejunyun1/Tasted_it/issues/182) 소유자 대기.
 
 ## 숫자
 
 | 항목 | 값 |
 | --- | --- |
 | 저장소 시작 | 2026-08-05 |
-| `main` 커밋 | 186 |
-| 병합된 PR | 116 |
-| 열린 PR | 1 ([#192](https://github.com/taejunyun1/Tasted_it/pull/192) 오딧 2차) |
-| 열린 이슈 | 2 ([#182](https://github.com/taejunyun1/Tasted_it/issues/182) Private · [#191](https://github.com/taejunyun1/Tasted_it/issues/191) 탈퇴+CI) |
-| 닫힌 이슈 | 70 |
-| 최신 병합 | [#190](https://github.com/taejunyun1/Tasted_it/pull/190) 오딧 1차 하드닝. `6fa3eff` |
+| `main` 커밋 | 187 |
+| 병합된 PR | 117 |
+| 열린 PR | 1 ([#194](https://github.com/taejunyun1/Tasted_it/pull/194) 블락커 해제) |
+| 열린 이슈 | 2 ([#182](https://github.com/taejunyun1/Tasted_it/issues/182) Private · [#193](https://github.com/taejunyun1/Tasted_it/issues/193) 블락커) |
+| 닫힌 이슈 | 71 |
+| 최신 병합 | [#192](https://github.com/taejunyun1/Tasted_it/pull/192) 탈퇴+CI. `d40dd61` |
 
 ## 지금 막힌 것
 
-1. 공개 베타 P0: 공개 장소 2곳. 탈퇴는 [#192](https://github.com/taejunyun1/Tasted_it/pull/192)에서 익명화 구현 중.
-2. 저장소 Private 전환은 소유자 결정. → [#182](https://github.com/taejunyun1/Tasted_it/issues/182)
-3. 두 번째 도시를 실어내지 않는다. → [#179](https://github.com/taejunyun1/Tasted_it/pull/179)
-4. 검수 처리량·큐레이션 기록이 없다.
+1. 공개 장소 2곳 — 카탈로그 운영. 일괄 공개 없음. D-13.
+2. 운영자 연락처 — 소유자. 명칭을 지어내지 않음.
+3. Private / `main` 보호 — [#182](https://github.com/taejunyun1/Tasted_it/issues/182)
+4. 배포 — `#190`/`#192`/`#194` 미배포. 라이브는 `#186`.
 5. `#183` 슬라이스 2–6 (처리량, NAVER 예산, 큐레이션 기록, geo, slugPrefix).
-6. `main` branch protection 0. `#182`와 함께 결정.
 
-오딧 ADM-IA-01/02를 아직 UI 부재로 보지 않는다. `#164`/`#165`는 닫혔다. E2E D1 id 분리는 `#190`에 들어갔다.
+로그인 한도·토큰·탈퇴·방침·E2E id·CI integration은 `main`에 있음.
 
 ## 위키 목차
 
-- [[변경-이력]] — 날짜별 큰 줄기. 상세는 저장소 문서를 본다.
-- [[이슈-와-PR]] — 열린/닫힌 이슈, 최근 병합.
-- [[잔여-작업]] — 지금 해야 할 일과 하면 안 되는 일.
+- [[변경-이력]]
+- [[이슈-와-PR]]
+- [[잔여-작업]]
 
 ## 역할
 
