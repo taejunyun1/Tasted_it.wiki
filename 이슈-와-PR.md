@@ -36,3 +36,4 @@ Codex 잔여 `#113` `#115` `#118` `#124` `#128` `#144`는 `#168`에서 정리됨
 | [#169](https://github.com/taejunyun1/Tasted_it/pull/169) | 관리자 감사 문서 + 후속 계획 |
 
 전체: [merged PRs](https://github.com/taejunyun1/Tasted_it/pulls?q=is%3Apr+is%3Amerged).
+- 2026-08-18 — #184 닫음(검수 GET 200). #185 열림. PR #186 검수 큐 이동/필터.
