@@ -21,8 +21,8 @@
 | 저장소 시작 | 2026-08-05 |
 | `main` 커밋 | 184 |
 | 병합된 PR | 114 |
-| 열린 PR | 1 ([#188](https://github.com/taejunyun1/Tasted_it/pull/188) 8각도 오딧) |
-| 열린 이슈 | 2 ([#182](https://github.com/taejunyun1/Tasted_it/issues/182) Private · [#187](https://github.com/taejunyun1/Tasted_it/issues/187) 오딧) |
+| 열린 PR | 0 (하드닝 PR 준비) |
+| 열린 이슈 | 1+ ([#182](https://github.com/taejunyun1/Tasted_it/issues/182) Private · 하드닝 이슈) |
 | 닫힌 이슈 | 68 |
 | 최신 병합 | [#186](https://github.com/taejunyun1/Tasted_it/pull/186) 검수 큐 VERIFIED 이동·이동 가능 필터. `81a73e8` |
 
