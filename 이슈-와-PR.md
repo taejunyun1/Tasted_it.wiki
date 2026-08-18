@@ -1,22 +1,22 @@
 # 이슈와 PR
 
-스냅샷: 2026-08-18. `main` = [`6797a26`](https://github.com/taejunyun1/Tasted_it/commit/6797a26). 열린 PR 0. 열린 이슈 1개.
+스냅샷: 2026-08-18. `main` = [`6797a26`](https://github.com/taejunyun1/Tasted_it/commit/6797a26). 저장소 Private.
 
 ## 지금 열린 이슈 (1)
 
-- [#182](https://github.com/taejunyun1/Tasted_it/issues/182) 저장소 Private 전환. **소유자(TJ) 결정 대기.**
+- [#199](https://github.com/taejunyun1/Tasted_it/issues/199) Private 전환 후속 기록. 위키 Features·`main` 보호는 소유자.
+
+`#182`는 소유자 전환 후 `COMPLETED`로 닫힘. 실측 댓글 있음.
 
 `#197`은 [#198](https://github.com/taejunyun1/Tasted_it/pull/198)로 닫힘.
 
-`#195`는 [#196](https://github.com/taejunyun1/Tasted_it/pull/196)로 닫힘.
-
 ## 닫힌 이슈
 
-74개. `#191` `#193` `#195` `#197` 닫힘.
+75개. `#182` `#191` `#193` `#195` `#197` 닫힘.
 
 ## 지금 열린 PR
 
-없음.
+후속 기록 PR은 `#199`에서 연다.
 
 ## 최근 병합 PR
 
