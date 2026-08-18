@@ -16,7 +16,7 @@
 
 ## 지금 열린 PR
 
-후속 기록 PR은 `#199`에서 연다.
+- [#200](https://github.com/taejunyun1/Tasted_it/pull/200) Private 전환 실측 기록. `#199`.
 
 ## 최근 병합 PR
 

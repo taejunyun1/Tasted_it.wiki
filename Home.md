@@ -21,7 +21,7 @@
 | 저장소 시작 | 2026-08-05 |
 | `main` 커밋 | 190 |
 | 병합된 PR | 120 |
-| 열린 PR | 0 (후속 기록 PR 예정) |
+| 열린 PR | 1 ([#200](https://github.com/taejunyun1/Tasted_it/pull/200) Private 후속 기록) |
 | 열린 이슈 | 1 ([#199](https://github.com/taejunyun1/Tasted_it/issues/199) Private 후속) |
 | 닫힌 이슈 | 75 (`#182` 포함) |
 | 최신 병합 | [#198](https://github.com/taejunyun1/Tasted_it/pull/198) 재오딧. `6797a26` |
