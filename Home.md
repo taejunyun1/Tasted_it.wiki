@@ -12,7 +12,7 @@
 
 ## 한 줄 상태
 
-**라이브는 `57b7f1c` 유지.** Worker `49064c1f-bd3f-4eec-a9e5-5985d384a0c1`. 공개 베타 NO-GO. `#211` 랩 진입점 `PROPOSED`는 `main`. 다음 작업은 E1 또는 E2. 라이브 무쓰기.
+**라이브는 `57b7f1c` 유지.** Worker `49064c1f-bd3f-4eec-a9e5-5985d384a0c1`. 공개 베타 NO-GO. `#211` 랩 진입점은 `main`. n200 가설은 [#213](https://github.com/taejunyun1/Tasted_it/pull/213) 미병합. 다음 제품 스텝은 사람 localhost 재현 또는 E1. 라이브 무쓰기.
 
 ## 숫자
 
@@ -21,8 +21,8 @@
 | 저장소 시작 | 2026-08-05 |
 | `main` 커밋 | 197 |
 | 병합된 PR | 127 |
-| 열린 PR | 0 |
-| 열린 이슈 | 0 |
+| 열린 PR | 1 (`#213`) |
+| 열린 이슈 | 1 (`#212`) |
 | 닫힌 이슈 | 81 (`#210` 포함) |
 | 최신 병합 | [#211](https://github.com/taejunyun1/Tasted_it/pull/211) 페르소나 랩 진입점. `39ba7a2` |
 | 가시성 | Private. 비로그인 404. Jay write 접속 가능 |

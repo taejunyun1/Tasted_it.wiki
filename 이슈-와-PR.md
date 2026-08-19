@@ -4,7 +4,7 @@
 
 ## 지금 열린 이슈
 
-없음.
+[#212](https://github.com/taejunyun1/Tasted_it/issues/212) 페르소나 랩 n200 게스트 첫인상 가설. [#213](https://github.com/taejunyun1/Tasted_it/pull/213)이 닫을 예정.
 
 `#210`은 [#211](https://github.com/taejunyun1/Tasted_it/pull/211)로 닫힘.
 
@@ -22,7 +22,7 @@
 
 ## 지금 열린 PR
 
-없음.
+[#213](https://github.com/taejunyun1/Tasted_it/pull/213) 페르소나 랩 n200 게스트 첫인상 가설. 문서만. GO 아님.
 
 ## 최근 병합 PR
 
