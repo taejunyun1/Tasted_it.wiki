@@ -4,7 +4,7 @@
 
 ## 지금 열린 이슈
 
-없음.
+[#214](https://github.com/taejunyun1/Tasted_it/issues/214) NAVER 노매치 확인필요와 강제 이동. Jay. [PR #215](https://github.com/taejunyun1/Tasted_it/pull/215).
 
 `#212`는 [#213](https://github.com/taejunyun1/Tasted_it/pull/213)로 닫힘.
 
@@ -24,7 +24,7 @@
 
 ## 지금 열린 PR
 
-없음.
+[#215](https://github.com/taejunyun1/Tasted_it/pull/215) NAVER 노매치 확인필요와 강제 이동. `#214`. 미병합. 라이브 무쓰기.
 
 ## 최근 병합 PR
 
