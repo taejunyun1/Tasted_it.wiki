@@ -1,10 +1,12 @@
 # 이슈와 PR
 
-스냅샷: 2026-08-19. `main` = [`39ba7a2`](https://github.com/taejunyun1/Tasted_it/commit/39ba7a2). 저장소 Private.
+스냅샷: 2026-08-20. `main` = [`a1d9325`](https://github.com/taejunyun1/Tasted_it/commit/a1d9325). 저장소 Private.
 
 ## 지금 열린 이슈
 
-[#212](https://github.com/taejunyun1/Tasted_it/issues/212) 페르소나 랩 n200 게스트 첫인상 가설. [#213](https://github.com/taejunyun1/Tasted_it/pull/213)이 닫을 예정.
+없음.
+
+`#212`는 [#213](https://github.com/taejunyun1/Tasted_it/pull/213)로 닫힘.
 
 `#210`은 [#211](https://github.com/taejunyun1/Tasted_it/pull/211)로 닫힘.
 
@@ -18,16 +20,17 @@
 
 ## 닫힌 이슈
 
-81개. `#210` `#208` `#206` `#203` `#201` `#199` `#182` 닫힘.
+82개. `#212` `#210` `#208` `#206` `#203` `#201` `#199` `#182` 닫힘.
 
 ## 지금 열린 PR
 
-[#213](https://github.com/taejunyun1/Tasted_it/pull/213) 페르소나 랩 n200 게스트 첫인상 가설. 문서만. GO 아님.
+없음.
 
 ## 최근 병합 PR
 
 | PR | 내용 |
 | --- | --- |
+| [#213](https://github.com/taejunyun1/Tasted_it/pull/213) | n200 게스트 첫인상 가설 `PROPOSED`. 병합 `a1d9325`. `#212` 닫힘 |
 | [#211](https://github.com/taejunyun1/Tasted_it/pull/211) | 페르소나 랩 결과와 진입점 E1/E2/E3 `PROPOSED`. 병합 `39ba7a2`. `#210` 닫힘 |
 | [#209](https://github.com/taejunyun1/Tasted_it/pull/209) | 300명 시나리오 카탈로그 `PROPOSED`. 병합 `1ab3c50`. `#208` 닫힘 |
 | [#207](https://github.com/taejunyun1/Tasted_it/pull/207) | 격리 합성 베타 200+100 `PROPOSED` + 하네스. 병합 `9429683`. `#206` 닫힘 |

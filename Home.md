@@ -6,25 +6,25 @@
 > - 변경 이력 SSOT: [`docs/main-change-history.md`](https://github.com/taejunyun1/Tasted_it/blob/main/docs/main-change-history.md)
 > - 협업 규칙: [`COWORK.md`](https://github.com/taejunyun1/Tasted_it/blob/main/COWORK.md), [`AGENTS.md`](https://github.com/taejunyun1/Tasted_it/blob/main/AGENTS.md)
 
-**스냅샷 시각:** 2026-08-19  
-**`origin/main`:** [`39ba7a2`](https://github.com/taejunyun1/Tasted_it/commit/39ba7a2) (`#211`). 라이브 코드 `57b7f1c` (`#202`).  
+**스냅샷 시각:** 2026-08-20  
+**`origin/main`:** [`a1d9325`](https://github.com/taejunyun1/Tasted_it/commit/a1d9325) (`#213`). 라이브 코드 `57b7f1c` (`#202`).  
 **저장소:** [taejunyun1/Tasted_it](https://github.com/taejunyun1/Tasted_it) — **Private**.
 
 ## 한 줄 상태
 
-**라이브는 `57b7f1c` 유지.** Worker `49064c1f-bd3f-4eec-a9e5-5985d384a0c1`. 공개 베타 NO-GO. `#211` 랩 진입점은 `main`. n200 가설은 [#213](https://github.com/taejunyun1/Tasted_it/pull/213) 미병합. 다음 제품 스텝은 사람 localhost 재현 또는 E1. 라이브 무쓰기.
+**라이브는 `57b7f1c` 유지.** Worker `49064c1f-bd3f-4eec-a9e5-5985d384a0c1`. 공개 베타 NO-GO. `#213` n200 가설 `PROPOSED`는 `main`. 다음 제품 스텝은 사람 localhost 재현 또는 E1. 라이브 무쓰기.
 
 ## 숫자
 
 | 항목 | 값 |
 | --- | --- |
 | 저장소 시작 | 2026-08-05 |
-| `main` 커밋 | 197 |
-| 병합된 PR | 127 |
-| 열린 PR | 1 (`#213`) |
-| 열린 이슈 | 1 (`#212`) |
-| 닫힌 이슈 | 81 (`#210` 포함) |
-| 최신 병합 | [#211](https://github.com/taejunyun1/Tasted_it/pull/211) 페르소나 랩 진입점. `39ba7a2` |
+| `main` 커밋 | 198 |
+| 병합된 PR | 128 |
+| 열린 PR | 0 |
+| 열린 이슈 | 0 |
+| 닫힌 이슈 | 82 (`#212` 포함) |
+| 최신 병합 | [#213](https://github.com/taejunyun1/Tasted_it/pull/213) n200 게스트 첫인상 가설. `a1d9325` |
 | 가시성 | Private. 비로그인 404. Jay write 접속 가능 |
 | `main` 보호 | 없음. Free+Private에서 ruleset 403 |
 | 위키 Features | API `has_wiki: false`. wiki.git는 인증 clone 가능 |
