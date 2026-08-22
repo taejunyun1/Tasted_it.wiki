@@ -1,27 +1,31 @@
 # 이슈와 PR
 
-스냅샷: 2026-08-22. `main` = [`7389537`](https://github.com/taejunyun1/Tasted_it/commit/7389537). 저장소 Private.
+스냅샷: 2026-08-22. `main` = [`804df46`](https://github.com/taejunyun1/Tasted_it/commit/804df46). 저장소 Private.
 
 ## 지금 열린 이슈
 
 | 이슈 | 내용 |
 | --- | --- |
-| [#219](https://github.com/taejunyun1/Tasted_it/issues/219) | 잔여 작업 전수와 시간 단위 실행 플랜. PR [#220](https://github.com/taejunyun1/Tasted_it/pull/220) |
+| [#219](https://github.com/taejunyun1/Tasted_it/issues/219) | 잔여 시계. H06–H52 코드 PR은 병합됨. Clock A/B/G/H/I는 남음 |
 
 ## 닫힌 이슈
 
-`#218`은 PR로 병합되며 닫힌 이슈가 아니라 squash PR이다. 직전 닫힘: `#216` `#214` `#212` `#210` `#208` `#206`.
+H06–H52 구현 이슈 `#228` `#230` `#232`는 각 PR 병합으로 닫힘. 직전: `#216` `#214`.
 
 ## 지금 열린 PR
 
-| PR | 내용 |
-| --- | --- |
-| [#220](https://github.com/taejunyun1/Tasted_it/pull/220) | 잔여 작업 시간 단위 플랜. 문서만. `#219` |
+없음.
 
 ## 최근 병합 PR
 
 | PR | 내용 |
 | --- | --- |
+| [#233](https://github.com/taejunyun1/Tasted_it/pull/233) | CI build + Playwright smoke. `804df46`. `#232` |
+| [#231](https://github.com/taejunyun1/Tasted_it/pull/231) | 스냅샷 점수·재투표 no-op·재import. `1bde726`. `#230` |
+| [#229](https://github.com/taejunyun1/Tasted_it/pull/229) | 회원 POST same-origin. `e86a120`. `#228` |
+| [#227](https://github.com/taejunyun1/Tasted_it/pull/227) | CSP·HSTS·geolocation. `c551995` |
+| [#226](https://github.com/taejunyun1/Tasted_it/pull/226)–[#222](https://github.com/taejunyun1/Tasted_it/pull/222) | Clock C |
+| [#220](https://github.com/taejunyun1/Tasted_it/pull/220) | 잔여 시간 플랜. `36d0d9e`. `#219` |
 | [#218](https://github.com/taejunyun1/Tasted_it/pull/218) | NAVER 카테고리 근거 보수화. 병합 `7389537`. 배포 기록 없음 |
 | [#217](https://github.com/taejunyun1/Tasted_it/pull/217) | `f42e53a` 배포·NAVER 표본 2회. 병합 `6a1c5ea`. `#216` 닫힘 |
 | [#215](https://github.com/taejunyun1/Tasted_it/pull/215) | NAVER 노매치 확인필요·강제 이동. 병합 `f42e53a`. `#214` 닫힘 |
