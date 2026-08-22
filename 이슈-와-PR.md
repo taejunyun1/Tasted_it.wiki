@@ -1,6 +1,6 @@
 # 이슈와 PR
 
-스냅샷: 2026-08-22. `main` = [`2d355c6`](https://github.com/taejunyun1/Tasted_it/commit/2d355c6). 저장소 Private.
+스냅샷: 2026-08-22. `main` = [`ca9caa6`](https://github.com/taejunyun1/Tasted_it/commit/ca9caa6). 저장소 Private.
 
 ## 지금 열린 이슈
 
@@ -8,8 +8,9 @@
 
 ## 닫힌 이슈
 
+- [#238](https://github.com/taejunyun1/Tasted_it/issues/238) Clock G 런북. [#239](https://github.com/taejunyun1/Tasted_it/pull/239) `ca9caa6`.
 - [#236](https://github.com/taejunyun1/Tasted_it/issues/236) `fdf45d8` 운영 배포. [#237](https://github.com/taejunyun1/Tasted_it/pull/237) `2d355c6`.
-- [#219](https://github.com/taejunyun1/Tasted_it/issues/219) 잔여 시간 플랜. H06–H52 코드 완료. Clock B/G/H/I는 새 이슈.
+- [#219](https://github.com/taejunyun1/Tasted_it/issues/219) 잔여 시간 플랜. H06–H52 코드 완료. Clock B/H/I는 새 이슈.
 - [#221](https://github.com/taejunyun1/Tasted_it/issues/221) `/admin` 인덱스. [#222](https://github.com/taejunyun1/Tasted_it/pull/222) `0c26dea`.
 - H06–H52 구현 `#228` `#230` `#232` `#234`는 각 PR 병합으로 닫힘.
 
@@ -21,6 +22,7 @@
 
 | PR | 내용 |
 | --- | --- |
+| [#239](https://github.com/taejunyun1/Tasted_it/pull/239) | Clock G 런북 정합. `ca9caa6`. `#238` |
 | [#237](https://github.com/taejunyun1/Tasted_it/pull/237) | `fdf45d8` 배포 기록. Worker `7579b600-…`. `2d355c6`. `#236` |
 | [#235](https://github.com/taejunyun1/Tasted_it/pull/235) | 지도 탐색 리스트 스냅샷. `fdf45d8`. `#234` |
 | [#233](https://github.com/taejunyun1/Tasted_it/pull/233) | CI build + Playwright smoke. `804df46`. `#232` |

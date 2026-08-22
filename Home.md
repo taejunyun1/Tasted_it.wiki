@@ -8,22 +8,22 @@
 > - 협업 규칙: [`COWORK.md`](https://github.com/taejunyun1/Tasted_it/blob/main/COWORK.md), [`AGENTS.md`](https://github.com/taejunyun1/Tasted_it/blob/main/AGENTS.md)
 
 **스냅샷 시각:** 2026-08-22  
-**`origin/main`:** [`2d355c6`](https://github.com/taejunyun1/Tasted_it/commit/2d355c6) (`#237`). 라이브 Worker `7579b600-7302-443b-9753-a4a5aaa3dd05` = [`fdf45d8`](https://github.com/taejunyun1/Tasted_it/commit/fdf45d8). rollback `b2268318-3473-4661-8598-e0560a7d1396`.  
+**`origin/main`:** [`ca9caa6`](https://github.com/taejunyun1/Tasted_it/commit/ca9caa6) (`#239`). 라이브 Worker `7579b600-7302-443b-9753-a4a5aaa3dd05` = [`fdf45d8`](https://github.com/taejunyun1/Tasted_it/commit/fdf45d8). rollback `b2268318-3473-4661-8598-e0560a7d1396`.  
 **저장소:** [taejunyun1/Tasted_it](https://github.com/taejunyun1/Tasted_it) — **Private**.
 
 ## 한 줄 상태
 
-**Clock A 완료.** H06–H52 코드가 라이브 HEAD에 있다. Worker `7579b600-…` · 기록 [#237](https://github.com/taejunyun1/Tasted_it/pull/237). 공개 베타 NO-GO. 다음 칸은 Clock B 사람 재현, Clock G 런북, Clock H 큐. TJ가 이 HEAD에서 이어받으면 된다.
+**Clock A·G 완료.** 라이브는 `fdf45d8`. 런북은 지역 10k·`pnpm run deploy`·운영 `--remote` 시드 없음. 공개 베타 NO-GO. 다음 칸은 Clock B 사람 재현, Clock H 큐. Clock I는 별도 GO.
 
 ## 숫자
 
 | 항목 | 값 |
 | --- | --- |
 | 저장소 시작 | 2026-08-05 |
-| `main` 최신 | [`2d355c6`](https://github.com/taejunyun1/Tasted_it/commit/2d355c6) |
+| `main` 최신 | [`ca9caa6`](https://github.com/taejunyun1/Tasted_it/commit/ca9caa6) |
 | 열린 PR | 0 |
 | 열린 이슈 | 0 |
-| 최신 병합 | [#237](https://github.com/taejunyun1/Tasted_it/pull/237) `fdf45d8` 배포 기록. `2d355c6` |
+| 최신 병합 | [#239](https://github.com/taejunyun1/Tasted_it/pull/239) Clock G 런북. `ca9caa6` |
 | 가시성 | Private. 비로그인 404. Jay write 접속 가능 |
 | `main` 보호 | 없음. Free+Private에서 ruleset 403 |
 | 위키 Features | API `has_wiki: false`. wiki.git는 인증 clone 가능 |
