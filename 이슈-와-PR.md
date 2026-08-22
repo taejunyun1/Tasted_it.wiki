@@ -1,16 +1,16 @@
 # 이슈와 PR
 
-스냅샷: 2026-08-22. `main` = [`804df46`](https://github.com/taejunyun1/Tasted_it/commit/804df46). 저장소 Private.
+스냅샷: 2026-08-22. `main` = [`fdf45d8`](https://github.com/taejunyun1/Tasted_it/commit/fdf45d8). 저장소 Private.
 
 ## 지금 열린 이슈
 
-| 이슈 | 내용 |
-| --- | --- |
-| [#219](https://github.com/taejunyun1/Tasted_it/issues/219) | 잔여 시계. H06–H52 코드 PR은 병합됨. Clock A/B/G/H/I는 남음 |
+없음.
 
 ## 닫힌 이슈
 
-H06–H52 구현 이슈 `#228` `#230` `#232`는 각 PR 병합으로 닫힘. 직전: `#216` `#214`.
+- [#219](https://github.com/taejunyun1/Tasted_it/issues/219) 잔여 시간 플랜. H06–H52 코드 완료. Clock A/B/G/H/I는 새 이슈.
+- [#221](https://github.com/taejunyun1/Tasted_it/issues/221) `/admin` 인덱스. [#222](https://github.com/taejunyun1/Tasted_it/pull/222) `0c26dea`.
+- H06–H52 구현 `#228` `#230` `#232` `#234`는 각 PR 병합으로 닫힘.
 
 ## 지금 열린 PR
 

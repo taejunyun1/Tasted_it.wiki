@@ -22,7 +22,7 @@
 | 저장소 시작 | 2026-08-05 |
 | `main` 최신 | [`fdf45d8`](https://github.com/taejunyun1/Tasted_it/commit/fdf45d8) |
 | 열린 PR | 0 |
-| 열린 이슈 | [#219](https://github.com/taejunyun1/Tasted_it/issues/219) 잔여 시계. H06–H52 코드는 병합됨 |
+| 열린 이슈 | 0 |
 | 최신 병합 | [#235](https://github.com/taejunyun1/Tasted_it/pull/235) 지도 탐색 리스트 스냅샷. `fdf45d8` |
 | 가시성 | Private. 비로그인 404. Jay write 접속 가능 |
 | `main` 보호 | 없음. Free+Private에서 ruleset 403 |
