@@ -8,22 +8,22 @@
 > - 협업 규칙: [`COWORK.md`](https://github.com/taejunyun1/Tasted_it/blob/main/COWORK.md), [`AGENTS.md`](https://github.com/taejunyun1/Tasted_it/blob/main/AGENTS.md)
 
 **스냅샷 시각:** 2026-08-22  
-**`origin/main`:** [`fdf45d8`](https://github.com/taejunyun1/Tasted_it/commit/fdf45d8) (`#235`). 라이브 기록 `f42e53a` (`#215`/`#217`).  
+**`origin/main`:** [`2d355c6`](https://github.com/taejunyun1/Tasted_it/commit/2d355c6) (`#237`). 라이브 Worker `7579b600-7302-443b-9753-a4a5aaa3dd05` = [`fdf45d8`](https://github.com/taejunyun1/Tasted_it/commit/fdf45d8). rollback `b2268318-3473-4661-8598-e0560a7d1396`.  
 **저장소:** [taejunyun1/Tasted_it](https://github.com/taejunyun1/Tasted_it) — **Private**.
 
 ## 한 줄 상태
 
-**H06–H52 코드는 `main`.** `/admin` 리다이렉트·CSP·회원 same-origin·스냅샷 점수·CI build/Playwright smoke가 `#222`–`#233`으로 들어갔다. 라이브는 여전히 `f42e53a`. 공개 베타 NO-GO. 다음 칸은 Clock A 배포와 Clock B 사람 재현.
+**Clock A 완료.** H06–H52 코드가 라이브 HEAD에 있다. Worker `7579b600-…` · 기록 [#237](https://github.com/taejunyun1/Tasted_it/pull/237). 공개 베타 NO-GO. 다음 칸은 Clock B 사람 재현, Clock G 런북, Clock H 큐. TJ가 이 HEAD에서 이어받으면 된다.
 
 ## 숫자
 
 | 항목 | 값 |
 | --- | --- |
 | 저장소 시작 | 2026-08-05 |
-| `main` 최신 | [`fdf45d8`](https://github.com/taejunyun1/Tasted_it/commit/fdf45d8) |
+| `main` 최신 | [`2d355c6`](https://github.com/taejunyun1/Tasted_it/commit/2d355c6) |
 | 열린 PR | 0 |
 | 열린 이슈 | 0 |
-| 최신 병합 | [#235](https://github.com/taejunyun1/Tasted_it/pull/235) 지도 탐색 리스트 스냅샷. `fdf45d8` |
+| 최신 병합 | [#237](https://github.com/taejunyun1/Tasted_it/pull/237) `fdf45d8` 배포 기록. `2d355c6` |
 | 가시성 | Private. 비로그인 404. Jay write 접속 가능 |
 | `main` 보호 | 없음. Free+Private에서 ruleset 403 |
 | 위키 Features | API `has_wiki: false`. wiki.git는 인증 clone 가능 |
@@ -33,7 +33,6 @@
 1. 공개 장소 소수 — 카탈로그 운영. 일괄 공개 없음.
 2. 운영자 연락처 — 소유자.
 3. `main` 보호 / 위키 Features — 소유자.
-4. `#218` 라이브 배포 기록 — 운영자.
 
 ## 위키 목차
 
