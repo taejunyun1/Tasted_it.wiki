@@ -8,7 +8,7 @@
 > - 협업 규칙: [`COWORK.md`](https://github.com/taejunyun1/Tasted_it/blob/main/COWORK.md), [`AGENTS.md`](https://github.com/taejunyun1/Tasted_it/blob/main/AGENTS.md)
 
 **스냅샷 시각:** 2026-08-23  
-**`origin/main`:** [`43503f7`](https://github.com/taejunyun1/Tasted_it/commit/43503f7) (`#247`). 라이브 Worker `7445cc93-747f-46e0-ae0c-ef21fadc7a4f`. rollback `7579b600-7302-443b-9753-a4a5aaa3dd05`.  
+**`origin/main`:** [`667d764`](https://github.com/taejunyun1/Tasted_it/commit/667d764) (`#249`). 라이브 Worker `7445cc93-747f-46e0-ae0c-ef21fadc7a4f` = [`43503f7`](https://github.com/taejunyun1/Tasted_it/commit/43503f7). rollback `7579b600-7302-443b-9753-a4a5aaa3dd05`.  
 **저장소:** [taejunyun1/Tasted_it](https://github.com/taejunyun1/Tasted_it) — **Private**.
 
 ## 한 줄 상태
@@ -20,10 +20,10 @@
 | 항목 | 값 |
 | --- | --- |
 | 저장소 시작 | 2026-08-05 |
-| `main` 최신 | [`43503f7`](https://github.com/taejunyun1/Tasted_it/commit/43503f7) |
+| `main` 최신 | [`667d764`](https://github.com/taejunyun1/Tasted_it/commit/667d764) |
 | 열린 PR | 0 |
 | 열린 이슈 | 0 |
-| 최신 병합 | [#247](https://github.com/taejunyun1/Tasted_it/pull/247) 라이브 지도 CSP pstatic. `43503f7` |
+| 최신 병합 | [#249](https://github.com/taejunyun1/Tasted_it/pull/249) `43503f7` 배포 기록. `667d764` |
 | 가시성 | Private. 비로그인 404. Jay write 접속 가능 |
 | `main` 보호 | 없음. Free+Private에서 ruleset 403 |
 | 위키 Features | API `has_wiki: false`. wiki.git는 인증 clone 가능 |

@@ -1,6 +1,6 @@
 # 이슈와 PR
 
-스냅샷: 2026-08-23. `main` = [`43503f7`](https://github.com/taejunyun1/Tasted_it/commit/43503f7). 저장소 Private.
+스냅샷: 2026-08-23. `main` = [`667d764`](https://github.com/taejunyun1/Tasted_it/commit/667d764). 저장소 Private.
 
 ## 지금 열린 이슈
 
@@ -8,6 +8,7 @@
 
 ## 닫힌 이슈
 
+- [#248](https://github.com/taejunyun1/Tasted_it/issues/248) `43503f7` 배포 기록. [#249](https://github.com/taejunyun1/Tasted_it/pull/249) `667d764`.
 - [#246](https://github.com/taejunyun1/Tasted_it/issues/246) 라이브 지도 CSP pstatic. [#247](https://github.com/taejunyun1/Tasted_it/pull/247) `43503f7`. 라이브 Worker `7445cc93-747f-46e0-ae0c-ef21fadc7a4f`.
 - [#244](https://github.com/taejunyun1/Tasted_it/issues/244) 1→4 조건부 자동 이동 플랜. [#245](https://github.com/taejunyun1/Tasted_it/pull/245) `296579a`. 구현 아님.
 - [#242](https://github.com/taejunyun1/Tasted_it/issues/242) POI 등록 절차. [#243](https://github.com/taejunyun1/Tasted_it/pull/243) `9272920`.
@@ -26,6 +27,7 @@
 
 | PR | 내용 |
 | --- | --- |
+| [#249](https://github.com/taejunyun1/Tasted_it/pull/249) | `43503f7` 배포 기록. Worker `7445cc93-…`. `667d764`. `#248` |
 | [#247](https://github.com/taejunyun1/Tasted_it/pull/247) | 라이브 지도 CSP pstatic. `43503f7`. `#246`. Worker `7445cc93-…` |
 | [#245](https://github.com/taejunyun1/Tasted_it/pull/245) | 1→4 조건부 자동 이동 플랜 `PROPOSED`. `296579a`. `#244` |
 | [#243](https://github.com/taejunyun1/Tasted_it/pull/243) | POI 등록 유저/관리자 절차. `9272920`. `#242` |
