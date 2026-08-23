@@ -7,23 +7,23 @@
 > - 잔여 시계: [`docs/superpowers/plans/2026-08-22-remaining-work-hour-plan.md`](https://github.com/taejunyun1/Tasted_it/blob/main/docs/superpowers/plans/2026-08-22-remaining-work-hour-plan.md) ([#220](https://github.com/taejunyun1/Tasted_it/pull/220) 병합)
 > - 협업 규칙: [`COWORK.md`](https://github.com/taejunyun1/Tasted_it/blob/main/COWORK.md), [`AGENTS.md`](https://github.com/taejunyun1/Tasted_it/blob/main/AGENTS.md)
 
-**스냅샷 시각:** 2026-08-23  
-**`origin/main`:** [`667d764`](https://github.com/taejunyun1/Tasted_it/commit/667d764) (`#249`). 라이브 Worker `7445cc93-747f-46e0-ae0c-ef21fadc7a4f` = [`43503f7`](https://github.com/taejunyun1/Tasted_it/commit/43503f7). rollback `7579b600-7302-443b-9753-a4a5aaa3dd05`.  
+**스냅샷 시각:** 2026-08-24  
+**`origin/main`:** [`6c31bb6`](https://github.com/taejunyun1/Tasted_it/commit/6c31bb6) (`#251`). 라이브 Worker `7445cc93-747f-46e0-ae0c-ef21fadc7a4f` = [`43503f7`](https://github.com/taejunyun1/Tasted_it/commit/43503f7). rollback `7579b600-7302-443b-9753-a4a5aaa3dd05`.  
 **저장소:** [taejunyun1/Tasted_it](https://github.com/taejunyun1/Tasted_it) — **Private**.
 
 ## 한 줄 상태
 
-**라이브 지도 CSP 핫픽스 배포.** `#247` `43503f7` → Worker `7445cc93-747f-46e0-ae0c-ef21fadc7a4f`. 홈 타일 `*.pstatic.net` 허용. nelo는 계속 차단. Clock A·B·G 완료. 다음 칸은 Clock H 큐. Clock I와 S1–S4 구현은 별도 GO.
+**라이브는 `#247` CSP 핫픽스.** Worker `7445cc93-747f-46e0-ae0c-ef21fadc7a4f`. `#251`은 CI 사진 삭제 페이징 플레이크만(재배포 없음). Clock A·B·G 완료. 다음 칸은 Clock H 큐. Clock I와 S1–S4는 별도 GO.
 
 ## 숫자
 
 | 항목 | 값 |
 | --- | --- |
 | 저장소 시작 | 2026-08-05 |
-| `main` 최신 | [`667d764`](https://github.com/taejunyun1/Tasted_it/commit/667d764) |
+| `main` 최신 | [`6c31bb6`](https://github.com/taejunyun1/Tasted_it/commit/6c31bb6) |
 | 열린 PR | 0 |
 | 열린 이슈 | 0 |
-| 최신 병합 | [#249](https://github.com/taejunyun1/Tasted_it/pull/249) `43503f7` 배포 기록. `667d764` |
+| 최신 병합 | [#251](https://github.com/taejunyun1/Tasted_it/pull/251) 사진 삭제 페이징 CI 타임아웃. `6c31bb6` |
 | 가시성 | Private. 비로그인 404. Jay write 접속 가능 |
 | `main` 보호 | 없음. Free+Private에서 ruleset 403 |
 | 위키 Features | API `has_wiki: false`. wiki.git는 인증 clone 가능 |
