@@ -1,6 +1,6 @@
 # 이슈와 PR
 
-스냅샷: 2026-08-23. `main` = [`5ed1eba`](https://github.com/taejunyun1/Tasted_it/commit/5ed1eba). 저장소 Private.
+스냅샷: 2026-08-23. `main` = [`9272920`](https://github.com/taejunyun1/Tasted_it/commit/9272920). 저장소 Private.
 
 ## 지금 열린 이슈
 
@@ -8,6 +8,7 @@
 
 ## 닫힌 이슈
 
+- [#242](https://github.com/taejunyun1/Tasted_it/issues/242) POI 등록 절차. [#243](https://github.com/taejunyun1/Tasted_it/pull/243) `9272920`.
 - [#240](https://github.com/taejunyun1/Tasted_it/issues/240) Clock B 게스트 재현. [#241](https://github.com/taejunyun1/Tasted_it/pull/241) `5ed1eba`.
 - [#238](https://github.com/taejunyun1/Tasted_it/issues/238) Clock G 런북. [#239](https://github.com/taejunyun1/Tasted_it/pull/239) `ca9caa6`.
 - [#236](https://github.com/taejunyun1/Tasted_it/issues/236) `fdf45d8` 운영 배포. [#237](https://github.com/taejunyun1/Tasted_it/pull/237) `2d355c6`.
@@ -23,6 +24,7 @@
 
 | PR | 내용 |
 | --- | --- |
+| [#243](https://github.com/taejunyun1/Tasted_it/pull/243) | POI 등록 유저/관리자 절차. `9272920`. `#242` |
 | [#241](https://github.com/taejunyun1/Tasted_it/pull/241) | Clock B 게스트 재현. `5ed1eba`. `#240` |
 | [#239](https://github.com/taejunyun1/Tasted_it/pull/239) | Clock G 런북 정합. `ca9caa6`. `#238` |
 | [#237](https://github.com/taejunyun1/Tasted_it/pull/237) | `fdf45d8` 배포 기록. Worker `7579b600-…`. `2d355c6`. `#236` |

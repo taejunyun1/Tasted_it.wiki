@@ -8,22 +8,22 @@
 > - 협업 규칙: [`COWORK.md`](https://github.com/taejunyun1/Tasted_it/blob/main/COWORK.md), [`AGENTS.md`](https://github.com/taejunyun1/Tasted_it/blob/main/AGENTS.md)
 
 **스냅샷 시각:** 2026-08-23  
-**`origin/main`:** [`5ed1eba`](https://github.com/taejunyun1/Tasted_it/commit/5ed1eba) (`#241`). 라이브 Worker `7579b600-7302-443b-9753-a4a5aaa3dd05` = [`fdf45d8`](https://github.com/taejunyun1/Tasted_it/commit/fdf45d8). rollback `b2268318-3473-4661-8598-e0560a7d1396`.  
+**`origin/main`:** [`9272920`](https://github.com/taejunyun1/Tasted_it/commit/9272920) (`#243`). 라이브 Worker `7579b600-7302-443b-9753-a4a5aaa3dd05` = [`fdf45d8`](https://github.com/taejunyun1/Tasted_it/commit/fdf45d8). rollback `b2268318-3473-4661-8598-e0560a7d1396`.  
 **저장소:** [taejunyun1/Tasted_it](https://github.com/taejunyun1/Tasted_it) — **Private**.
 
 ## 한 줄 상태
 
-**Clock A·B·G 완료.** 라이브는 `fdf45d8`. 게스트 맵은 가입 없이 열림. 공개 베타 NO-GO. 다음 칸은 Clock H 큐(사람). Clock I는 별도 GO.
+**Clock A·B·G 완료.** POI 등록 절차 문서 `#243`. 라이브는 `fdf45d8`. 공개 베타 NO-GO. 다음 칸은 Clock H 큐(사람). Clock I는 별도 GO.
 
 ## 숫자
 
 | 항목 | 값 |
 | --- | --- |
 | 저장소 시작 | 2026-08-05 |
-| `main` 최신 | [`5ed1eba`](https://github.com/taejunyun1/Tasted_it/commit/5ed1eba) |
+| `main` 최신 | [`9272920`](https://github.com/taejunyun1/Tasted_it/commit/9272920) |
 | 열린 PR | 0 |
 | 열린 이슈 | 0 |
-| 최신 병합 | [#241](https://github.com/taejunyun1/Tasted_it/pull/241) Clock B 게스트 재현. `5ed1eba` |
+| 최신 병합 | [#243](https://github.com/taejunyun1/Tasted_it/pull/243) POI 등록 절차. `9272920` |
 | 가시성 | Private. 비로그인 404. Jay write 접속 가능 |
 | `main` 보호 | 없음. Free+Private에서 ruleset 403 |
 | 위키 Features | API `has_wiki: false`. wiki.git는 인증 clone 가능 |
