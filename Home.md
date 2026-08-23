@@ -8,22 +8,22 @@
 > - 협업 규칙: [`COWORK.md`](https://github.com/taejunyun1/Tasted_it/blob/main/COWORK.md), [`AGENTS.md`](https://github.com/taejunyun1/Tasted_it/blob/main/AGENTS.md)
 
 **스냅샷 시각:** 2026-08-23  
-**`origin/main`:** [`296579a`](https://github.com/taejunyun1/Tasted_it/commit/296579a) (`#245`). 라이브 Worker `7579b600-7302-443b-9753-a4a5aaa3dd05` = [`fdf45d8`](https://github.com/taejunyun1/Tasted_it/commit/fdf45d8). rollback `b2268318-3473-4661-8598-e0560a7d1396`.  
+**`origin/main`:** [`43503f7`](https://github.com/taejunyun1/Tasted_it/commit/43503f7) (`#247`). 라이브 Worker `7445cc93-747f-46e0-ae0c-ef21fadc7a4f`. rollback `7579b600-7302-443b-9753-a4a5aaa3dd05`.  
 **저장소:** [taejunyun1/Tasted_it](https://github.com/taejunyun1/Tasted_it) — **Private**.
 
 ## 한 줄 상태
 
-**Clock A·B·G 완료.** 1→4 조건부 자동 이동 플랜 `#245`는 `PROPOSED`(구현 아님, 공개는 사람). 라이브는 `fdf45d8`. 다음 칸은 Clock H 큐. Clock I와 S1–S4 구현은 별도 GO.
+**라이브 지도 CSP 핫픽스 배포.** `#247` `43503f7` → Worker `7445cc93-747f-46e0-ae0c-ef21fadc7a4f`. 홈 타일 `*.pstatic.net` 허용. nelo는 계속 차단. Clock A·B·G 완료. 다음 칸은 Clock H 큐. Clock I와 S1–S4 구현은 별도 GO.
 
 ## 숫자
 
 | 항목 | 값 |
 | --- | --- |
 | 저장소 시작 | 2026-08-05 |
-| `main` 최신 | [`296579a`](https://github.com/taejunyun1/Tasted_it/commit/296579a) |
+| `main` 최신 | [`43503f7`](https://github.com/taejunyun1/Tasted_it/commit/43503f7) |
 | 열린 PR | 0 |
 | 열린 이슈 | 0 |
-| 최신 병합 | [#245](https://github.com/taejunyun1/Tasted_it/pull/245) 1→4 자동 이동 플랜 `PROPOSED`. `296579a` |
+| 최신 병합 | [#247](https://github.com/taejunyun1/Tasted_it/pull/247) 라이브 지도 CSP pstatic. `43503f7` |
 | 가시성 | Private. 비로그인 404. Jay write 접속 가능 |
 | `main` 보호 | 없음. Free+Private에서 ruleset 403 |
 | 위키 Features | API `has_wiki: false`. wiki.git는 인증 clone 가능 |

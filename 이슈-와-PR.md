@@ -1,6 +1,6 @@
 # 이슈와 PR
 
-스냅샷: 2026-08-23. `main` = [`296579a`](https://github.com/taejunyun1/Tasted_it/commit/296579a). 저장소 Private.
+스냅샷: 2026-08-23. `main` = [`43503f7`](https://github.com/taejunyun1/Tasted_it/commit/43503f7). 저장소 Private.
 
 ## 지금 열린 이슈
 
@@ -8,6 +8,7 @@
 
 ## 닫힌 이슈
 
+- [#246](https://github.com/taejunyun1/Tasted_it/issues/246) 라이브 지도 CSP pstatic. [#247](https://github.com/taejunyun1/Tasted_it/pull/247) `43503f7`. 라이브 Worker `7445cc93-747f-46e0-ae0c-ef21fadc7a4f`.
 - [#244](https://github.com/taejunyun1/Tasted_it/issues/244) 1→4 조건부 자동 이동 플랜. [#245](https://github.com/taejunyun1/Tasted_it/pull/245) `296579a`. 구현 아님.
 - [#242](https://github.com/taejunyun1/Tasted_it/issues/242) POI 등록 절차. [#243](https://github.com/taejunyun1/Tasted_it/pull/243) `9272920`.
 - [#240](https://github.com/taejunyun1/Tasted_it/issues/240) Clock B 게스트 재현. [#241](https://github.com/taejunyun1/Tasted_it/pull/241) `5ed1eba`.
@@ -25,6 +26,7 @@
 
 | PR | 내용 |
 | --- | --- |
+| [#247](https://github.com/taejunyun1/Tasted_it/pull/247) | 라이브 지도 CSP pstatic. `43503f7`. `#246`. Worker `7445cc93-…` |
 | [#245](https://github.com/taejunyun1/Tasted_it/pull/245) | 1→4 조건부 자동 이동 플랜 `PROPOSED`. `296579a`. `#244` |
 | [#243](https://github.com/taejunyun1/Tasted_it/pull/243) | POI 등록 유저/관리자 절차. `9272920`. `#242` |
 | [#241](https://github.com/taejunyun1/Tasted_it/pull/241) | Clock B 게스트 재현. `5ed1eba`. `#240` |
@@ -37,7 +39,7 @@
 | [#227](https://github.com/taejunyun1/Tasted_it/pull/227) | CSP·HSTS·geolocation. `c551995` |
 | [#226](https://github.com/taejunyun1/Tasted_it/pull/226)–[#222](https://github.com/taejunyun1/Tasted_it/pull/222) | Clock C |
 | [#220](https://github.com/taejunyun1/Tasted_it/pull/220) | 잔여 시간 플랜. `36d0d9e`. `#219` |
-| [#218](https://github.com/taejunyun1/Tasted_it/pull/218) | NAVER 카테고리 근거 보수화. 병합 `7389537`. 배포 기록 없음 |
+| [#218](https://github.com/taejunyun1/Tasted_it/pull/218) | NAVER 카테고리 근거 보수화. 병합 `7389537` |
 | [#217](https://github.com/taejunyun1/Tasted_it/pull/217) | `f42e53a` 배포·NAVER 표본 2회. 병합 `6a1c5ea`. `#216` 닫힘 |
 | [#215](https://github.com/taejunyun1/Tasted_it/pull/215) | NAVER 노매치 확인필요·강제 이동. 병합 `f42e53a`. `#214` 닫힘 |
 | [#213](https://github.com/taejunyun1/Tasted_it/pull/213) | n200 게스트 첫인상 가설 `PROPOSED`. 병합 `a1d9325`. `#212` 닫힘 |
