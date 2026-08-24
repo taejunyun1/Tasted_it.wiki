@@ -4,7 +4,7 @@
 
 ## 지금 열린 이슈
 
-없음.
+- [#256](https://github.com/taejunyun1/Tasted_it/issues/256) S3 근거 있는 항목만 다음 단계 버튼. [#257](https://github.com/taejunyun1/Tasted_it/pull/257) 열림. 배포·플래그 on 없음.
 
 ## 닫힌 이슈
 
@@ -24,7 +24,7 @@
 
 ## 지금 열린 PR
 
-없음.
+- [#257](https://github.com/taejunyun1/Tasted_it/pull/257) S3 버튼. `#256`. 스위치 기본 off. 공개·NAVER 0.
 
 ## 최근 병합 PR
 
