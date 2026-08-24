@@ -1,6 +1,6 @@
 # 이슈와 PR
 
-스냅샷: 2026-08-24. `main` = [`815c120`](https://github.com/taejunyun1/Tasted_it/commit/815c120). 저장소 Private.
+스냅샷: 2026-08-24. `main` = [`098012f`](https://github.com/taejunyun1/Tasted_it/commit/098012f). 저장소 Private.
 
 ## 지금 열린 이슈
 
@@ -8,6 +8,9 @@
 
 ## 닫힌 이슈
 
+- [#262](https://github.com/taejunyun1/Tasted_it/issues/262) `7bc907b` 배포 기록. [#263](https://github.com/taejunyun1/Tasted_it/pull/263) `098012f`.
+- [#260](https://github.com/taejunyun1/Tasted_it/issues/260) 스위치 on 배포. [#261](https://github.com/taejunyun1/Tasted_it/pull/261) `7bc907b`.
+- [#258](https://github.com/taejunyun1/Tasted_it/issues/258) 건너뜀 코드. [#259](https://github.com/taejunyun1/Tasted_it/pull/259) `b4d03cf`.
 - [#256](https://github.com/taejunyun1/Tasted_it/issues/256) S3 근거 버튼. [#257](https://github.com/taejunyun1/Tasted_it/pull/257) `815c120`.
 - [#254](https://github.com/taejunyun1/Tasted_it/issues/254) 검수 한 건 5단계 대기 체인 S2. [#255](https://github.com/taejunyun1/Tasted_it/pull/255) `80c7e61`.
 - [#252](https://github.com/taejunyun1/Tasted_it/issues/252) 검수 자신 있음 게이트 S1. [#253](https://github.com/taejunyun1/Tasted_it/pull/253) `57f3ec2`.
@@ -31,6 +34,9 @@
 
 | PR | 내용 |
 | --- | --- |
+| [#263](https://github.com/taejunyun1/Tasted_it/pull/263) | `7bc907b` 배포 기록. Worker `f10e59ff-…`. `098012f`. `#262` |
+| [#261](https://github.com/taejunyun1/Tasted_it/pull/261) | 스위치 on 배포. Worker `f10e59ff-…`. `7bc907b`. `#260` |
+| [#259](https://github.com/taejunyun1/Tasted_it/pull/259) | 건너뜀 코드. `b4d03cf`. `#258` |
 | [#257](https://github.com/taejunyun1/Tasted_it/pull/257) | S3 근거 버튼. `815c120`. `#256` |
 | [#255](https://github.com/taejunyun1/Tasted_it/pull/255) | 검수 한 건 5단계 대기 체인 S2. `80c7e61`. `#254` |
 | [#253](https://github.com/taejunyun1/Tasted_it/pull/253) | 검수 자신 있음 게이트 S1. `57f3ec2`. `#252` |

@@ -8,22 +8,22 @@
 > - 협업 규칙: [`COWORK.md`](https://github.com/taejunyun1/Tasted_it/blob/main/COWORK.md), [`AGENTS.md`](https://github.com/taejunyun1/Tasted_it/blob/main/AGENTS.md)
 
 **스냅샷 시각:** 2026-08-24  
-**`origin/main`:** [`815c120`](https://github.com/taejunyun1/Tasted_it/commit/815c120) (`#257`). 라이브 Worker `7445cc93-747f-46e0-ae0c-ef21fadc7a4f` = [`43503f7`](https://github.com/taejunyun1/Tasted_it/commit/43503f7). rollback `7579b600-7302-443b-9753-a4a5aaa3dd05`.  
+**`origin/main`:** [`098012f`](https://github.com/taejunyun1/Tasted_it/commit/098012f) (`#263`). 라이브 Worker `f10e59ff-8e0b-4000-bb68-e8482821cfeb` = [`7bc907b`](https://github.com/taejunyun1/Tasted_it/commit/7bc907b). rollback `7445cc93-747f-46e0-ae0c-ef21fadc7a4f`.  
 **저장소:** [taejunyun1/Tasted_it](https://github.com/taejunyun1/Tasted_it) — **Private**.
 
 ## 한 줄 상태
 
-**라이브는 `#247` CSP 핫픽스.** Worker `7445cc93-747f-46e0-ae0c-ef21fadc7a4f`. S1–S3 코드만(스위치 기본 off, 재배포 없음). 다음 칸은 S4 카운트 카피, 스위치 on+배포, 또는 Clock H. Clock I는 별도 GO.
+**라이브 스위치 on.** Worker `f10e59ff-8e0b-4000-bb68-e8482821cfeb`. `REVIEW_CONFIDENT_ADVANCE_ENABLED=true`. 5단계 자동 공개 없음. skip-code `#259`. 배포 기록 `#263` 병합. 다음 칸은 S4 카운트 카피 또는 Clock H. Clock I는 HOLD.
 
 ## 숫자
 
 | 항목 | 값 |
 | --- | --- |
 | 저장소 시작 | 2026-08-05 |
-| `main` 최신 | [`815c120`](https://github.com/taejunyun1/Tasted_it/commit/815c120) |
-| 열린 PR | 0 |
-| 열린 이슈 | 0 |
-| 최신 병합 | [#257](https://github.com/taejunyun1/Tasted_it/pull/257) S3 근거 버튼. `815c120` |
+| `main` 최신 | [`098012f`](https://github.com/taejunyun1/Tasted_it/commit/098012f) |
+| 열린 PR | 없음 |
+| 열린 이슈 | 없음 |
+| 최신 병합 | [#263](https://github.com/taejunyun1/Tasted_it/pull/263) 배포 기록. `098012f` |
 | 가시성 | Private. 비로그인 404. Jay write 접속 가능 |
 | `main` 보호 | 없음. Free+Private에서 ruleset 403 |
 | 위키 Features | API `has_wiki: false`. wiki.git는 인증 clone 가능 |
