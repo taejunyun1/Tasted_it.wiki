@@ -1,6 +1,6 @@
 # 이슈와 PR
 
-스냅샷: 2026-08-24. `main` = [`57f3ec2`](https://github.com/taejunyun1/Tasted_it/commit/57f3ec2). 저장소 Private.
+스냅샷: 2026-08-24. `main` = [`80c7e61`](https://github.com/taejunyun1/Tasted_it/commit/80c7e61). 저장소 Private.
 
 ## 지금 열린 이슈
 
@@ -8,6 +8,7 @@
 
 ## 닫힌 이슈
 
+- [#254](https://github.com/taejunyun1/Tasted_it/issues/254) 검수 한 건 5단계 대기 체인 S2. [#255](https://github.com/taejunyun1/Tasted_it/pull/255) `80c7e61`.
 - [#252](https://github.com/taejunyun1/Tasted_it/issues/252) 검수 자신 있음 게이트 S1. [#253](https://github.com/taejunyun1/Tasted_it/pull/253) `57f3ec2`.
 - [#250](https://github.com/taejunyun1/Tasted_it/issues/250) 사진 삭제 페이징 CI 타임아웃. [#251](https://github.com/taejunyun1/Tasted_it/pull/251) `6c31bb6`.
 - [#248](https://github.com/taejunyun1/Tasted_it/issues/248) `43503f7` 배포 기록. [#249](https://github.com/taejunyun1/Tasted_it/pull/249) `667d764`.
@@ -29,6 +30,7 @@
 
 | PR | 내용 |
 | --- | --- |
+| [#255](https://github.com/taejunyun1/Tasted_it/pull/255) | 검수 한 건 5단계 대기 체인 S2. `80c7e61`. `#254` |
 | [#253](https://github.com/taejunyun1/Tasted_it/pull/253) | 검수 자신 있음 게이트 S1. `57f3ec2`. `#252` |
 | [#251](https://github.com/taejunyun1/Tasted_it/pull/251) | 사진 삭제 페이징 CI 타임아웃. `6c31bb6`. `#250` |
 | [#249](https://github.com/taejunyun1/Tasted_it/pull/249) | `43503f7` 배포 기록. Worker `7445cc93-…`. `667d764`. `#248` |
