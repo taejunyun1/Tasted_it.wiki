@@ -1,13 +1,14 @@
 # 이슈와 PR
 
-스냅샷: 2026-08-24. `main` = [`80c7e61`](https://github.com/taejunyun1/Tasted_it/commit/80c7e61). 저장소 Private.
+스냅샷: 2026-08-24. `main` = [`815c120`](https://github.com/taejunyun1/Tasted_it/commit/815c120). 저장소 Private.
 
 ## 지금 열린 이슈
 
-- [#256](https://github.com/taejunyun1/Tasted_it/issues/256) S3 근거 있는 항목만 다음 단계 버튼. [#257](https://github.com/taejunyun1/Tasted_it/pull/257) 열림. 배포·플래그 on 없음.
+없음.
 
 ## 닫힌 이슈
 
+- [#256](https://github.com/taejunyun1/Tasted_it/issues/256) S3 근거 버튼. [#257](https://github.com/taejunyun1/Tasted_it/pull/257) `815c120`.
 - [#254](https://github.com/taejunyun1/Tasted_it/issues/254) 검수 한 건 5단계 대기 체인 S2. [#255](https://github.com/taejunyun1/Tasted_it/pull/255) `80c7e61`.
 - [#252](https://github.com/taejunyun1/Tasted_it/issues/252) 검수 자신 있음 게이트 S1. [#253](https://github.com/taejunyun1/Tasted_it/pull/253) `57f3ec2`.
 - [#250](https://github.com/taejunyun1/Tasted_it/issues/250) 사진 삭제 페이징 CI 타임아웃. [#251](https://github.com/taejunyun1/Tasted_it/pull/251) `6c31bb6`.
@@ -24,12 +25,13 @@
 
 ## 지금 열린 PR
 
-- [#257](https://github.com/taejunyun1/Tasted_it/pull/257) S3 버튼. `#256`. 스위치 기본 off. 공개·NAVER 0.
+없음.
 
 ## 최근 병합 PR
 
 | PR | 내용 |
 | --- | --- |
+| [#257](https://github.com/taejunyun1/Tasted_it/pull/257) | S3 근거 버튼. `815c120`. `#256` |
 | [#255](https://github.com/taejunyun1/Tasted_it/pull/255) | 검수 한 건 5단계 대기 체인 S2. `80c7e61`. `#254` |
 | [#253](https://github.com/taejunyun1/Tasted_it/pull/253) | 검수 자신 있음 게이트 S1. `57f3ec2`. `#252` |
 | [#251](https://github.com/taejunyun1/Tasted_it/pull/251) | 사진 삭제 페이징 CI 타임아웃. `6c31bb6`. `#250` |
