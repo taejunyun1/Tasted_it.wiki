@@ -1,10 +1,11 @@
 # 이슈와 PR
 
-스냅샷: 2026-08-24. `main` = [`098012f`](https://github.com/taejunyun1/Tasted_it/commit/098012f). 저장소 Private.
+스냅샷: 2026-08-26. `main` = [`098012f`](https://github.com/taejunyun1/Tasted_it/commit/098012f). 저장소 Private.
 
 ## 지금 열린 이슈
 
-없음.
+- [#264](https://github.com/taejunyun1/Tasted_it/issues/264) S4 5단계 대기 카운트 / 공개 0. [#266](https://github.com/taejunyun1/Tasted_it/pull/266)
+- [#265](https://github.com/taejunyun1/Tasted_it/issues/265) 플랜 S1–S4 착지 문서. [#267](https://github.com/taejunyun1/Tasted_it/pull/267)
 
 ## 닫힌 이슈
 
@@ -28,7 +29,8 @@
 
 ## 지금 열린 PR
 
-없음.
+- [#266](https://github.com/taejunyun1/Tasted_it/pull/266) S4 카운트 카피. `#264`. 배포 없음
+- [#267](https://github.com/taejunyun1/Tasted_it/pull/267) 플랜 착지 문서. `#265`. `#266` 이후 병합 권장
 
 ## 최근 병합 PR
 
