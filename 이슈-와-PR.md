@@ -4,7 +4,8 @@
 
 ## 지금 열린 이슈
 
-없음.
+- [#268](https://github.com/taejunyun1/Tasted_it/issues/268) 장소 시트 Tab 포커스. [#270](https://github.com/taejunyun1/Tasted_it/pull/270)
+- [#269](https://github.com/taejunyun1/Tasted_it/issues/269) 로그인 실패 문구 통일. [#271](https://github.com/taejunyun1/Tasted_it/pull/271)
 
 ## 닫힌 이슈
 
@@ -30,7 +31,8 @@
 
 ## 지금 열린 PR
 
-없음.
+- [#270](https://github.com/taejunyun1/Tasted_it/pull/270) 장소 시트 포커스. `#268`. 배포 없음
+- [#271](https://github.com/taejunyun1/Tasted_it/pull/271) 로그인 실패 문구. `#269`. `#270` 이후 병합 권장
 
 ## 최근 병합 PR
 

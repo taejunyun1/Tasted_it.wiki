@@ -13,7 +13,7 @@
 
 ## 한 줄 상태
 
-**라이브 스위치 on.** Worker `f10e59ff-8e0b-4000-bb68-e8482821cfeb`. `REVIEW_CONFIDENT_ADVANCE_ENABLED=true`. S4 카운트 `#266` · 플랜 착지 `#267` 병합. 5단계 자동 공개 없음. Clock H는 사람 큐. Clock I는 HOLD.
+**라이브 스위치 on.** Worker `f10e59ff-8e0b-4000-bb68-e8482821cfeb`. `REVIEW_CONFIDENT_ADVANCE_ENABLED=true`. S4 `#266` · 플랜 `#267` 병합. 열린 PR: 시트 포커스 [#270](https://github.com/taejunyun1/Tasted_it/pull/270), 로그인 문구 [#271](https://github.com/taejunyun1/Tasted_it/pull/271). Clock H는 사람 큐. Clock I 대형(E1·`/me`·PBKDF2)는 HOLD.
 
 ## 숫자
 
@@ -21,8 +21,8 @@
 | --- | --- |
 | 저장소 시작 | 2026-08-05 |
 | `main` 최신 | [`6e1dcb8`](https://github.com/taejunyun1/Tasted_it/commit/6e1dcb8) |
-| 열린 PR | 없음 |
-| 열린 이슈 | 없음 |
+| 열린 PR | [#270](https://github.com/taejunyun1/Tasted_it/pull/270) 시트 포커스 · [#271](https://github.com/taejunyun1/Tasted_it/pull/271) 로그인 문구 |
+| 열린 이슈 | [#268](https://github.com/taejunyun1/Tasted_it/issues/268) 시트 포커스 · [#269](https://github.com/taejunyun1/Tasted_it/issues/269) 로그인 문구 |
 | 최신 병합 | [#267](https://github.com/taejunyun1/Tasted_it/pull/267) 플랜 S1–S4 착지. `6e1dcb8` |
 | 가시성 | Private. 비로그인 404. Jay write 접속 가능 |
 | `main` 보호 | 없음. Free+Private에서 ruleset 403 |
