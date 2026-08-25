@@ -1,14 +1,15 @@
 # 이슈와 PR
 
-스냅샷: 2026-08-26. `main` = [`098012f`](https://github.com/taejunyun1/Tasted_it/commit/098012f). 저장소 Private.
+스냅샷: 2026-08-26. `main` = [`6e1dcb8`](https://github.com/taejunyun1/Tasted_it/commit/6e1dcb8). 저장소 Private.
 
 ## 지금 열린 이슈
 
-- [#264](https://github.com/taejunyun1/Tasted_it/issues/264) S4 5단계 대기 카운트 / 공개 0. [#266](https://github.com/taejunyun1/Tasted_it/pull/266)
-- [#265](https://github.com/taejunyun1/Tasted_it/issues/265) 플랜 S1–S4 착지 문서. [#267](https://github.com/taejunyun1/Tasted_it/pull/267)
+없음.
 
 ## 닫힌 이슈
 
+- [#265](https://github.com/taejunyun1/Tasted_it/issues/265) 플랜 S1–S4 착지. [#267](https://github.com/taejunyun1/Tasted_it/pull/267) `6e1dcb8`.
+- [#264](https://github.com/taejunyun1/Tasted_it/issues/264) S4 카운트. [#266](https://github.com/taejunyun1/Tasted_it/pull/266) `91cab8f`.
 - [#262](https://github.com/taejunyun1/Tasted_it/issues/262) `7bc907b` 배포 기록. [#263](https://github.com/taejunyun1/Tasted_it/pull/263) `098012f`.
 - [#260](https://github.com/taejunyun1/Tasted_it/issues/260) 스위치 on 배포. [#261](https://github.com/taejunyun1/Tasted_it/pull/261) `7bc907b`.
 - [#258](https://github.com/taejunyun1/Tasted_it/issues/258) 건너뜀 코드. [#259](https://github.com/taejunyun1/Tasted_it/pull/259) `b4d03cf`.
@@ -29,13 +30,14 @@
 
 ## 지금 열린 PR
 
-- [#266](https://github.com/taejunyun1/Tasted_it/pull/266) S4 카운트 카피. `#264`. 배포 없음
-- [#267](https://github.com/taejunyun1/Tasted_it/pull/267) 플랜 착지 문서. `#265`. `#266` 이후 병합 권장
+없음.
 
 ## 최근 병합 PR
 
 | PR | 내용 |
 | --- | --- |
+| [#267](https://github.com/taejunyun1/Tasted_it/pull/267) | 플랜 S1–S4 착지. `6e1dcb8`. `#265` |
+| [#266](https://github.com/taejunyun1/Tasted_it/pull/266) | S4 카운트 카피. `91cab8f`. `#264` |
 | [#263](https://github.com/taejunyun1/Tasted_it/pull/263) | `7bc907b` 배포 기록. Worker `f10e59ff-…`. `098012f`. `#262` |
 | [#261](https://github.com/taejunyun1/Tasted_it/pull/261) | 스위치 on 배포. Worker `f10e59ff-…`. `7bc907b`. `#260` |
 | [#259](https://github.com/taejunyun1/Tasted_it/pull/259) | 건너뜀 코드. `b4d03cf`. `#258` |
