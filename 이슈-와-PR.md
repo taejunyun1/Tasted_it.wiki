@@ -1,11 +1,12 @@
 # 이슈와 PR
 
-스냅샷: 2026-08-26. `main` = [`6e1dcb8`](https://github.com/taejunyun1/Tasted_it/commit/6e1dcb8). 저장소 Private.
+스냅샷: 2026-09-04. `main` = [`863fe47`](https://github.com/taejunyun1/Tasted_it/commit/863fe47). 저장소 Private.
 
 ## 지금 열린 이슈
 
 - [#268](https://github.com/taejunyun1/Tasted_it/issues/268) 장소 시트 Tab 포커스. [#270](https://github.com/taejunyun1/Tasted_it/pull/270)
 - [#269](https://github.com/taejunyun1/Tasted_it/issues/269) 로그인 실패 문구 통일. [#271](https://github.com/taejunyun1/Tasted_it/pull/271)
+- [#272](https://github.com/taejunyun1/Tasted_it/issues/272) 로컬 dev 시작 시 샘플 경로 404 제거. [#273](https://github.com/taejunyun1/Tasted_it/pull/273)
 
 ## 닫힌 이슈
 
@@ -33,6 +34,7 @@
 
 - [#270](https://github.com/taejunyun1/Tasted_it/pull/270) 장소 시트 포커스. `#268`. 배포 없음
 - [#271](https://github.com/taejunyun1/Tasted_it/pull/271) 로그인 실패 문구. `#269`. `#270` 이후 병합 권장
+- [#273](https://github.com/taejunyun1/Tasted_it/pull/273) 로컬 dev bootstrap. `#272`. 배포 없음
 
 ## 최근 병합 PR
 
