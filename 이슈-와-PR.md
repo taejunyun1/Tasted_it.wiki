@@ -1,15 +1,15 @@
 # 이슈와 PR
 
-스냅샷: 2026-09-04. `main` = [`863fe47`](https://github.com/taejunyun1/Tasted_it/commit/863fe47). 저장소 Private.
+스냅샷: 2026-09-04. `main` = [`edacff1`](https://github.com/taejunyun1/Tasted_it/commit/edacff1). 저장소 Private.
 
 ## 지금 열린 이슈
 
-- [#268](https://github.com/taejunyun1/Tasted_it/issues/268) 장소 시트 Tab 포커스. [#270](https://github.com/taejunyun1/Tasted_it/pull/270)
 - [#269](https://github.com/taejunyun1/Tasted_it/issues/269) 로그인 실패 문구 통일. [#271](https://github.com/taejunyun1/Tasted_it/pull/271)
-- [#272](https://github.com/taejunyun1/Tasted_it/issues/272) 로컬 dev 시작 시 샘플 경로 404 제거. [#273](https://github.com/taejunyun1/Tasted_it/pull/273)
 
 ## 닫힌 이슈
 
+- [#272](https://github.com/taejunyun1/Tasted_it/issues/272) 로컬 dev 샘플 경로 404. [#273](https://github.com/taejunyun1/Tasted_it/pull/273) `edacff1`.
+- [#268](https://github.com/taejunyun1/Tasted_it/issues/268) 장소 시트 Tab 포커스. [#270](https://github.com/taejunyun1/Tasted_it/pull/270) `863fe47`.
 - [#265](https://github.com/taejunyun1/Tasted_it/issues/265) 플랜 S1–S4 착지. [#267](https://github.com/taejunyun1/Tasted_it/pull/267) `6e1dcb8`.
 - [#264](https://github.com/taejunyun1/Tasted_it/issues/264) S4 카운트. [#266](https://github.com/taejunyun1/Tasted_it/pull/266) `91cab8f`.
 - [#262](https://github.com/taejunyun1/Tasted_it/issues/262) `7bc907b` 배포 기록. [#263](https://github.com/taejunyun1/Tasted_it/pull/263) `098012f`.
@@ -32,14 +32,14 @@
 
 ## 지금 열린 PR
 
-- [#270](https://github.com/taejunyun1/Tasted_it/pull/270) 장소 시트 포커스. `#268`. 배포 없음
-- [#271](https://github.com/taejunyun1/Tasted_it/pull/271) 로그인 실패 문구. `#269`. `#270` 이후 병합 권장
-- [#273](https://github.com/taejunyun1/Tasted_it/pull/273) 로컬 dev bootstrap. `#272`. 배포 없음
+- [#271](https://github.com/taejunyun1/Tasted_it/pull/271) 로그인 실패 문구. `#269`. 배포 없음
 
 ## 최근 병합 PR
 
 | PR | 내용 |
 | --- | --- |
+| [#273](https://github.com/taejunyun1/Tasted_it/pull/273) | 로컬 dev 샘플 404 bootstrap. `edacff1`. `#272` |
+| [#270](https://github.com/taejunyun1/Tasted_it/pull/270) | 장소 시트 포커스. `863fe47`. `#268` |
 | [#267](https://github.com/taejunyun1/Tasted_it/pull/267) | 플랜 S1–S4 착지. `6e1dcb8`. `#265` |
 | [#266](https://github.com/taejunyun1/Tasted_it/pull/266) | S4 카운트 카피. `91cab8f`. `#264` |
 | [#263](https://github.com/taejunyun1/Tasted_it/pull/263) | `7bc907b` 배포 기록. Worker `f10e59ff-…`. `098012f`. `#262` |
