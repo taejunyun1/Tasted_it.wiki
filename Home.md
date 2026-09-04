@@ -8,22 +8,22 @@
 > - 협업 규칙: [`COWORK.md`](https://github.com/taejunyun1/Tasted_it/blob/main/COWORK.md), [`AGENTS.md`](https://github.com/taejunyun1/Tasted_it/blob/main/AGENTS.md)
 
 **스냅샷 시각:** 2026-09-04  
-**`origin/main`:** [`edacff1`](https://github.com/taejunyun1/Tasted_it/commit/edacff1). 라이브 Worker `f10e59ff-8e0b-4000-bb68-e8482821cfeb` = [`7bc907b`](https://github.com/taejunyun1/Tasted_it/commit/7bc907b). rollback `7445cc93-747f-46e0-ae0c-ef21fadc7a4f`.  
+**`origin/main`:** [`e6c4835`](https://github.com/taejunyun1/Tasted_it/commit/e6c4835). 라이브 Worker `f10e59ff-8e0b-4000-bb68-e8482821cfeb` = [`7bc907b`](https://github.com/taejunyun1/Tasted_it/commit/7bc907b). rollback `7445cc93-747f-46e0-ae0c-ef21fadc7a4f`.  
 **저장소:** [taejunyun1/Tasted_it](https://github.com/taejunyun1/Tasted_it) — **Private**.
 
 ## 한 줄 상태
 
-**라이브 스위치 on.** Worker `f10e59ff-8e0b-4000-bb68-e8482821cfeb`. `REVIEW_CONFIDENT_ADVANCE_ENABLED=true`. 열린 PR: 로그인 문구 [#271](https://github.com/taejunyun1/Tasted_it/pull/271). 로컬 dev 샘플 404 bootstrap [#273](https://github.com/taejunyun1/Tasted_it/pull/273) 병합. Clock H는 사람 큐. Clock I 대형(E1·`/me`·PBKDF2)는 HOLD.
+**라이브 스위치 on.** Worker `f10e59ff-8e0b-4000-bb68-e8482821cfeb`. `REVIEW_CONFIDENT_ADVANCE_ENABLED=true`. 로그인 문구 [#271](https://github.com/taejunyun1/Tasted_it/pull/271) 병합. 열린 PR 없음. Clock H는 사람 큐. Clock I 대형(E1·`/me`·PBKDF2)는 HOLD.
 
 ## 숫자
 
 | 항목 | 값 |
 | --- | --- |
 | 저장소 시작 | 2026-08-05 |
-| `main` 최신 | [`edacff1`](https://github.com/taejunyun1/Tasted_it/commit/edacff1) |
-| 열린 PR | [#271](https://github.com/taejunyun1/Tasted_it/pull/271) 로그인 문구 |
-| 열린 이슈 | [#269](https://github.com/taejunyun1/Tasted_it/issues/269) 로그인 문구 |
-| 최신 병합 | [#273](https://github.com/taejunyun1/Tasted_it/pull/273) 로컬 dev 샘플 404 bootstrap. `edacff1` |
+| `main` 최신 | [`e6c4835`](https://github.com/taejunyun1/Tasted_it/commit/e6c4835) |
+| 열린 PR | 없음 |
+| 열린 이슈 | 없음 |
+| 최신 병합 | [#271](https://github.com/taejunyun1/Tasted_it/pull/271) 로그인 실패 문구 통일. `e6c4835` |
 | 가시성 | Private. 비로그인 404. Jay write 접속 가능 |
 | `main` 보호 | 없음. Free+Private에서 ruleset 403 |
 | 위키 Features | API `has_wiki: false`. wiki.git는 인증 clone 가능 |

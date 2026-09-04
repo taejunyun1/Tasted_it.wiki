@@ -1,13 +1,14 @@
 # 이슈와 PR
 
-스냅샷: 2026-09-04. `main` = [`edacff1`](https://github.com/taejunyun1/Tasted_it/commit/edacff1). 저장소 Private.
+스냅샷: 2026-09-04. `main` = [`e6c4835`](https://github.com/taejunyun1/Tasted_it/commit/e6c4835). 저장소 Private.
 
 ## 지금 열린 이슈
 
-- [#269](https://github.com/taejunyun1/Tasted_it/issues/269) 로그인 실패 문구 통일. [#271](https://github.com/taejunyun1/Tasted_it/pull/271)
+없음.
 
 ## 닫힌 이슈
 
+- [#269](https://github.com/taejunyun1/Tasted_it/issues/269) 로그인 실패 문구 통일. [#271](https://github.com/taejunyun1/Tasted_it/pull/271) `e6c4835`.
 - [#272](https://github.com/taejunyun1/Tasted_it/issues/272) 로컬 dev 샘플 경로 404. [#273](https://github.com/taejunyun1/Tasted_it/pull/273) `edacff1`.
 - [#268](https://github.com/taejunyun1/Tasted_it/issues/268) 장소 시트 Tab 포커스. [#270](https://github.com/taejunyun1/Tasted_it/pull/270) `863fe47`.
 - [#265](https://github.com/taejunyun1/Tasted_it/issues/265) 플랜 S1–S4 착지. [#267](https://github.com/taejunyun1/Tasted_it/pull/267) `6e1dcb8`.
@@ -32,12 +33,13 @@
 
 ## 지금 열린 PR
 
-- [#271](https://github.com/taejunyun1/Tasted_it/pull/271) 로그인 실패 문구. `#269`. 배포 없음
+없음.
 
 ## 최근 병합 PR
 
 | PR | 내용 |
 | --- | --- |
+| [#271](https://github.com/taejunyun1/Tasted_it/pull/271) | 로그인 실패 문구 통일. `e6c4835`. `#269` |
 | [#273](https://github.com/taejunyun1/Tasted_it/pull/273) | 로컬 dev 샘플 404 bootstrap. `edacff1`. `#272` |
 | [#270](https://github.com/taejunyun1/Tasted_it/pull/270) | 장소 시트 포커스. `863fe47`. `#268` |
 | [#267](https://github.com/taejunyun1/Tasted_it/pull/267) | 플랜 S1–S4 착지. `6e1dcb8`. `#265` |
