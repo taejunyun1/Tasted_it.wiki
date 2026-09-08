@@ -13,7 +13,7 @@
 
 ## 한 줄 상태
 
-**라이브 = `main`.** RSI는 Worker cron. 배포 기록 [#285](https://github.com/taejunyun1/Tasted_it/pull/285) 병합. Clock H는 사람 큐. Clock I 대형(E1·`/me`·PBKDF2)는 HOLD.
+**라이브 = `main`.** RSI는 Worker cron. 열린 PR: RSI 주기 [#287](https://github.com/taejunyun1/Tasted_it/pull/287). Clock H는 사람 큐. Clock I 대형(E1·`/me`·PBKDF2)는 HOLD.
 
 ## 숫자
 
@@ -21,8 +21,8 @@
 | --- | --- |
 | 저장소 시작 | 2026-08-05 |
 | `main` 최신 | [`e37bc7d`](https://github.com/taejunyun1/Tasted_it/commit/e37bc7d) |
-| 열린 PR | 없음 |
-| 열린 이슈 | 없음 |
+| 열린 PR | [#287](https://github.com/taejunyun1/Tasted_it/pull/287) RSI 6시간 주기 |
+| 열린 이슈 | [#286](https://github.com/taejunyun1/Tasted_it/issues/286) RSI 주기·확장 플랜 |
 | 최신 병합 | [#285](https://github.com/taejunyun1/Tasted_it/pull/285) 배포 기록. `e37bc7d` |
 | 가시성 | Private. 비로그인 404. Jay write 접속 가능 |
 | `main` 보호 | 없음. Free+Private에서 ruleset 403 |

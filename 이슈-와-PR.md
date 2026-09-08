@@ -4,7 +4,7 @@
 
 ## 지금 열린 이슈
 
-- 없음
+- [#286](https://github.com/taejunyun1/Tasted_it/issues/286) RSI 주기·확장 플랜. [#287](https://github.com/taejunyun1/Tasted_it/pull/287)
 
 ## 닫힌 이슈
 
@@ -36,7 +36,7 @@
 
 ## 지금 열린 PR
 
-- 없음
+- [#287](https://github.com/taejunyun1/Tasted_it/pull/287) RSI 6시간 주기. `#286`
 
 ## 최근 병합 PR
 
