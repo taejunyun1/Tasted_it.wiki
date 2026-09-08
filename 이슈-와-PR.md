@@ -1,13 +1,14 @@
 # 이슈와 PR
 
-스냅샷: 2026-09-08. `main` = [`67c3e5e`](https://github.com/taejunyun1/Tasted_it/commit/67c3e5e). 저장소 Private.
+스냅샷: 2026-09-08. `main` = [`b46858c`](https://github.com/taejunyun1/Tasted_it/commit/b46858c). 저장소 Private.
 
 ## 지금 열린 이슈
 
-- [#282](https://github.com/taejunyun1/Tasted_it/issues/282) RSI를 로컬 Node가 아니라 Worker에서 실행. [#283](https://github.com/taejunyun1/Tasted_it/pull/283)
+- [#284](https://github.com/taejunyun1/Tasted_it/issues/284) `b46858c` 배포 기록. [#285](https://github.com/taejunyun1/Tasted_it/pull/285)
 
 ## 닫힌 이슈
 
+- [#282](https://github.com/taejunyun1/Tasted_it/issues/282) RSI를 Worker에서 실행. [#283](https://github.com/taejunyun1/Tasted_it/pull/283) `b46858c`.
 - [#280](https://github.com/taejunyun1/Tasted_it/issues/280) 에이전트 자검 루프를 라이브 Cloudflare로 고정. [#281](https://github.com/taejunyun1/Tasted_it/pull/281) `67c3e5e`.
 - [#269](https://github.com/taejunyun1/Tasted_it/issues/269) 로그인 실패 문구 통일. [#271](https://github.com/taejunyun1/Tasted_it/pull/271) `e6c4835`.
 - [#272](https://github.com/taejunyun1/Tasted_it/issues/272) 로컬 dev 샘플 경로 404. [#273](https://github.com/taejunyun1/Tasted_it/pull/273) `edacff1`.
@@ -34,12 +35,13 @@
 
 ## 지금 열린 PR
 
-- [#283](https://github.com/taejunyun1/Tasted_it/pull/283) RSI Worker 실행. `#282`. 병합 후 지정 운영자 배포
+- [#285](https://github.com/taejunyun1/Tasted_it/pull/285) `b46858c` 배포 기록. `#284`. 재배포 없음
 
 ## 최근 병합 PR
 
 | PR | 내용 |
 | --- | --- |
+| [#283](https://github.com/taejunyun1/Tasted_it/pull/283) | RSI Worker 실행. `b46858c`. `#282` |
 | [#281](https://github.com/taejunyun1/Tasted_it/pull/281) | 에이전트 CF 자검 문서. `67c3e5e`. `#280` |
 | [#271](https://github.com/taejunyun1/Tasted_it/pull/271) | 로그인 실패 문구 통일. `e6c4835`. `#269` |
 | [#273](https://github.com/taejunyun1/Tasted_it/pull/273) | 로컬 dev 샘플 404 bootstrap. `edacff1`. `#272` |
