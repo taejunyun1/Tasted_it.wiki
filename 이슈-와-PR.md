@@ -1,13 +1,14 @@
 # 이슈와 PR
 
-스냅샷: 2026-09-08. `main` = [`0562910`](https://github.com/taejunyun1/Tasted_it/commit/0562910). 저장소 Private.
+스냅샷: 2026-09-08. `main` = [`75094f2`](https://github.com/taejunyun1/Tasted_it/commit/75094f2). 저장소 Private.
 
 ## 지금 열린 이슈
 
-- [#288](https://github.com/taejunyun1/Tasted_it/issues/288) `0562910` 배포 기록. [#289](https://github.com/taejunyun1/Tasted_it/pull/289)
+- 없음
 
 ## 닫힌 이슈
 
+- [#288](https://github.com/taejunyun1/Tasted_it/issues/288) `0562910` 배포 기록. [#289](https://github.com/taejunyun1/Tasted_it/pull/289) `75094f2`.
 - [#286](https://github.com/taejunyun1/Tasted_it/issues/286) RSI 주기·확장 플랜. [#287](https://github.com/taejunyun1/Tasted_it/pull/287) `0562910`.
 - [#284](https://github.com/taejunyun1/Tasted_it/issues/284) `b46858c` 배포 기록. [#285](https://github.com/taejunyun1/Tasted_it/pull/285) `e37bc7d`.
 - [#282](https://github.com/taejunyun1/Tasted_it/issues/282) RSI를 Worker에서 실행. [#283](https://github.com/taejunyun1/Tasted_it/pull/283) `b46858c`.
@@ -37,12 +38,13 @@
 
 ## 지금 열린 PR
 
-- [#289](https://github.com/taejunyun1/Tasted_it/pull/289) `0562910` 배포 기록. `#288`
+- 없음
 
 ## 최근 병합 PR
 
 | PR | 내용 |
 | --- | --- |
+| [#289](https://github.com/taejunyun1/Tasted_it/pull/289) | `0562910` 배포 기록. `75094f2`. `#288` |
 | [#287](https://github.com/taejunyun1/Tasted_it/pull/287) | RSI 6시간 주기. `0562910`. `#286` |
 | [#285](https://github.com/taejunyun1/Tasted_it/pull/285) | `b46858c` 배포 기록. `e37bc7d`. `#284` |
 | [#283](https://github.com/taejunyun1/Tasted_it/pull/283) | RSI Worker 실행. `b46858c`. `#282` |
