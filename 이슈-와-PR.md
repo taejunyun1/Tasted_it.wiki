@@ -1,13 +1,14 @@
 # 이슈와 PR
 
-스냅샷: 2026-09-08. `main` = [`b46858c`](https://github.com/taejunyun1/Tasted_it/commit/b46858c). 저장소 Private.
+스냅샷: 2026-09-08. `main` = [`e37bc7d`](https://github.com/taejunyun1/Tasted_it/commit/e37bc7d). 저장소 Private.
 
 ## 지금 열린 이슈
 
-- [#284](https://github.com/taejunyun1/Tasted_it/issues/284) `b46858c` 배포 기록. [#285](https://github.com/taejunyun1/Tasted_it/pull/285)
+- 없음
 
 ## 닫힌 이슈
 
+- [#284](https://github.com/taejunyun1/Tasted_it/issues/284) `b46858c` 배포 기록. [#285](https://github.com/taejunyun1/Tasted_it/pull/285) `e37bc7d`.
 - [#282](https://github.com/taejunyun1/Tasted_it/issues/282) RSI를 Worker에서 실행. [#283](https://github.com/taejunyun1/Tasted_it/pull/283) `b46858c`.
 - [#280](https://github.com/taejunyun1/Tasted_it/issues/280) 에이전트 자검 루프를 라이브 Cloudflare로 고정. [#281](https://github.com/taejunyun1/Tasted_it/pull/281) `67c3e5e`.
 - [#269](https://github.com/taejunyun1/Tasted_it/issues/269) 로그인 실패 문구 통일. [#271](https://github.com/taejunyun1/Tasted_it/pull/271) `e6c4835`.
@@ -35,12 +36,13 @@
 
 ## 지금 열린 PR
 
-- [#285](https://github.com/taejunyun1/Tasted_it/pull/285) `b46858c` 배포 기록. `#284`. 재배포 없음
+- 없음
 
 ## 최근 병합 PR
 
 | PR | 내용 |
 | --- | --- |
+| [#285](https://github.com/taejunyun1/Tasted_it/pull/285) | `b46858c` 배포 기록. `e37bc7d`. `#284` |
 | [#283](https://github.com/taejunyun1/Tasted_it/pull/283) | RSI Worker 실행. `b46858c`. `#282` |
 | [#281](https://github.com/taejunyun1/Tasted_it/pull/281) | 에이전트 CF 자검 문서. `67c3e5e`. `#280` |
 | [#271](https://github.com/taejunyun1/Tasted_it/pull/271) | 로그인 실패 문구 통일. `e6c4835`. `#269` |

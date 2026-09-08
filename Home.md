@@ -8,22 +8,22 @@
 > - 협업 규칙: [`COWORK.md`](https://github.com/taejunyun1/Tasted_it/blob/main/COWORK.md), [`AGENTS.md`](https://github.com/taejunyun1/Tasted_it/blob/main/AGENTS.md)
 
 **스냅샷 시각:** 2026-09-08  
-**`origin/main`:** [`b46858c`](https://github.com/taejunyun1/Tasted_it/commit/b46858c). 라이브 Worker `0c4e5c32-f9f9-4b53-bec8-9fcde781f0c2` = [`b46858c`](https://github.com/taejunyun1/Tasted_it/commit/b46858c). rollback `3132ad56-7f2c-4d34-be20-a77c8f277cfe`.  
+**`origin/main`:** [`e37bc7d`](https://github.com/taejunyun1/Tasted_it/commit/e37bc7d). 라이브 Worker `0c4e5c32-f9f9-4b53-bec8-9fcde781f0c2` = [`b46858c`](https://github.com/taejunyun1/Tasted_it/commit/b46858c). rollback `3132ad56-7f2c-4d34-be20-a77c8f277cfe`.  
 **저장소:** [taejunyun1/Tasted_it](https://github.com/taejunyun1/Tasted_it) — **Private**.
 
 ## 한 줄 상태
 
-**라이브 = `main`.** RSI는 Worker cron. 열린 PR: 배포 기록 [#285](https://github.com/taejunyun1/Tasted_it/pull/285). Clock H는 사람 큐. Clock I 대형(E1·`/me`·PBKDF2)는 HOLD.
+**라이브 = `main`.** RSI는 Worker cron. 배포 기록 [#285](https://github.com/taejunyun1/Tasted_it/pull/285) 병합. Clock H는 사람 큐. Clock I 대형(E1·`/me`·PBKDF2)는 HOLD.
 
 ## 숫자
 
 | 항목 | 값 |
 | --- | --- |
 | 저장소 시작 | 2026-08-05 |
-| `main` 최신 | [`b46858c`](https://github.com/taejunyun1/Tasted_it/commit/b46858c) |
-| 열린 PR | [#285](https://github.com/taejunyun1/Tasted_it/pull/285) `b46858c` 배포 기록 |
-| 열린 이슈 | [#284](https://github.com/taejunyun1/Tasted_it/issues/284) 배포 기록 |
-| 최신 병합 | [#283](https://github.com/taejunyun1/Tasted_it/pull/283) RSI Worker. `b46858c` |
+| `main` 최신 | [`e37bc7d`](https://github.com/taejunyun1/Tasted_it/commit/e37bc7d) |
+| 열린 PR | 없음 |
+| 열린 이슈 | 없음 |
+| 최신 병합 | [#285](https://github.com/taejunyun1/Tasted_it/pull/285) 배포 기록. `e37bc7d` |
 | 가시성 | Private. 비로그인 404. Jay write 접속 가능 |
 | `main` 보호 | 없음. Free+Private에서 ruleset 403 |
 | 위키 Features | API `has_wiki: false`. wiki.git는 인증 clone 가능 |
