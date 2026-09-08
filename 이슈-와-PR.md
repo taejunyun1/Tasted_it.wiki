@@ -1,10 +1,10 @@
 # 이슈와 PR
 
-스냅샷: 2026-09-04. `main` = [`e6c4835`](https://github.com/taejunyun1/Tasted_it/commit/e6c4835). 저장소 Private.
+스냅샷: 2026-09-08. `main` = [`efb991e`](https://github.com/taejunyun1/Tasted_it/commit/efb991e). 저장소 Private.
 
 ## 지금 열린 이슈
 
-없음.
+- [#280](https://github.com/taejunyun1/Tasted_it/issues/280) 에이전트 자검 루프를 라이브 Cloudflare로 고정. [#281](https://github.com/taejunyun1/Tasted_it/pull/281)
 
 ## 닫힌 이슈
 
@@ -33,7 +33,7 @@
 
 ## 지금 열린 PR
 
-없음.
+- [#281](https://github.com/taejunyun1/Tasted_it/pull/281) 에이전트 CF 자검. `#280`. 배포 없음
 
 ## 최근 병합 PR
 

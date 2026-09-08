@@ -7,23 +7,23 @@
 > - 잔여 시계: [`docs/superpowers/plans/2026-08-22-remaining-work-hour-plan.md`](https://github.com/taejunyun1/Tasted_it/blob/main/docs/superpowers/plans/2026-08-22-remaining-work-hour-plan.md) ([#220](https://github.com/taejunyun1/Tasted_it/pull/220) 병합)
 > - 협업 규칙: [`COWORK.md`](https://github.com/taejunyun1/Tasted_it/blob/main/COWORK.md), [`AGENTS.md`](https://github.com/taejunyun1/Tasted_it/blob/main/AGENTS.md)
 
-**스냅샷 시각:** 2026-09-04  
-**`origin/main`:** [`e6c4835`](https://github.com/taejunyun1/Tasted_it/commit/e6c4835). 라이브 Worker `f10e59ff-8e0b-4000-bb68-e8482821cfeb` = [`7bc907b`](https://github.com/taejunyun1/Tasted_it/commit/7bc907b). rollback `7445cc93-747f-46e0-ae0c-ef21fadc7a4f`.  
+**스냅샷 시각:** 2026-09-08  
+**`origin/main`:** [`efb991e`](https://github.com/taejunyun1/Tasted_it/commit/efb991e). 라이브 Worker `f10e59ff-8e0b-4000-bb68-e8482821cfeb` = [`7bc907b`](https://github.com/taejunyun1/Tasted_it/commit/7bc907b). rollback `7445cc93-747f-46e0-ae0c-ef21fadc7a4f`.  
 **저장소:** [taejunyun1/Tasted_it](https://github.com/taejunyun1/Tasted_it) — **Private**.
 
 ## 한 줄 상태
 
-**라이브 스위치 on.** Worker `f10e59ff-8e0b-4000-bb68-e8482821cfeb`. `REVIEW_CONFIDENT_ADVANCE_ENABLED=true`. 로그인 문구 [#271](https://github.com/taejunyun1/Tasted_it/pull/271) 병합. 열린 PR 없음. Clock H는 사람 큐. Clock I 대형(E1·`/me`·PBKDF2)는 HOLD.
+**라이브 스위치 on.** Worker `f10e59ff-8e0b-4000-bb68-e8482821cfeb`. 열린 PR: 에이전트 CF 자검 [#281](https://github.com/taejunyun1/Tasted_it/pull/281). Clock H는 사람 큐. Clock I 대형(E1·`/me`·PBKDF2)는 HOLD.
 
 ## 숫자
 
 | 항목 | 값 |
 | --- | --- |
 | 저장소 시작 | 2026-08-05 |
-| `main` 최신 | [`e6c4835`](https://github.com/taejunyun1/Tasted_it/commit/e6c4835) |
-| 열린 PR | 없음 |
-| 열린 이슈 | 없음 |
-| 최신 병합 | [#271](https://github.com/taejunyun1/Tasted_it/pull/271) 로그인 실패 문구 통일. `e6c4835` |
+| `main` 최신 | [`efb991e`](https://github.com/taejunyun1/Tasted_it/commit/efb991e) |
+| 열린 PR | [#281](https://github.com/taejunyun1/Tasted_it/pull/281) 에이전트 CF 자검 |
+| 열린 이슈 | [#280](https://github.com/taejunyun1/Tasted_it/issues/280) 에이전트 CF 자검 |
+| 최신 병합 | [#279](https://github.com/taejunyun1/Tasted_it/pull/279) NAVER 일괄 상한 100. `efb991e` |
 | 가시성 | Private. 비로그인 404. Jay write 접속 가능 |
 | `main` 보호 | 없음. Free+Private에서 ruleset 403 |
 | 위키 Features | API `has_wiki: false`. wiki.git는 인증 clone 가능 |
