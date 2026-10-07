@@ -24,7 +24,7 @@
 | 저장소 시작 | 2026-08-05 |
 | `main` 최신 | [`8057bcf`](https://github.com/taejunyun1/Tasted_it/commit/8057bcf) |
 | 열린 PR | 없음 |
-| 열린 이슈 | [#290](https://github.com/taejunyun1/Tasted_it/issues/290) TJ/Codex 운영 준비 점검 |
+| 열린 이슈 | [#290](https://github.com/taejunyun1/Tasted_it/issues/290) 운영 준비 점검 / [#292](https://github.com/taejunyun1/Tasted_it/issues/292) 최종 공개 분류 검사 수정 |
 | 최신 병합 | [#291](https://github.com/taejunyun1/Tasted_it/pull/291) 운영 점검·Date 테스트 수정. [`8057bcf`](https://github.com/taejunyun1/Tasted_it/commit/8057bcf) |
 | 가시성 | Private. 비로그인 404. Jay write 접속 가능 |
 | `main` 보호 | 없음. Free+Private에서 ruleset 403 |
@@ -50,3 +50,5 @@
 | --- | --- | --- |
 | TJ | `taejunyun1` | 저장소 소유, 운영 Cloudflare, 배포 |
 | Jay | `deximple` | 로컬 구현, 문서, 후속 이슈/PR |
+
+10-07 후속 작업: [#292](https://github.com/taejunyun1/Tasted_it/issues/292) 담당 TJ/Codex. 기존 음식점 최종 공개의 활성 말단 업종 검사 누락을 회귀 테스트로 확인하고 수정 중. 런타임 배포는 운영 계정 접근 복구 대기.
