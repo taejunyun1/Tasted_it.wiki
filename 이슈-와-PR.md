@@ -1,10 +1,10 @@
 # 이슈와 PR
 
-스냅샷: 2026-09-08. `main` = [`75094f2`](https://github.com/taejunyun1/Tasted_it/commit/75094f2). 저장소 Private.
+스냅샷: 2026-10-07. `main` = [`75094f2`](https://github.com/taejunyun1/Tasted_it/commit/75094f2). 저장소 Private.
 
 ## 지금 열린 이슈
 
-- 없음
+- [#290](https://github.com/taejunyun1/Tasted_it/issues/290) 운영 데이터 집계·베타 잔여 게이트. 담당 TJ/Codex. 운영 계정 접근 및 실제 운영자 정보 확인 대기.
 
 ## 닫힌 이슈
 
@@ -38,7 +38,7 @@
 
 ## 지금 열린 PR
 
-- 없음
+- [#291](https://github.com/taejunyun1/Tasted_it/pull/291) Draft — 베타 운영 집계 SQL과 점검 절차. Scope: SQL·문서만. CI·리뷰 후 병합.
 
 ## 최근 병합 PR
 
