@@ -45,7 +45,7 @@
 
 | PR | 내용 |
 | --- | --- |
-| [#293](https://github.com/taejunyun1/Tasted_it/pull/293) | 최종 공개 분류 재검사·D1 회귀8개·런북 설명. [`b1c0793`](https://github.com/taejunyun1/Tasted_it/commit/b1c0793). PR CI4잡 및 전체 리뷰 통과. [병합 main CI](https://github.com/taejunyun1/Tasted_it/actions/runs/37603717573) 진행 중. 배포는 #290 접근 복구 대기 |
+| [#293](https://github.com/taejunyun1/Tasted_it/pull/293) | 최종 공개 분류 재검사·D1 회귀8개·런북 설명. [`b1c0793`](https://github.com/taejunyun1/Tasted_it/commit/b1c0793). PR CI4잡 및 전체 리뷰 통과. [병합 main CI](https://github.com/taejunyun1/Tasted_it/actions/runs/37603717573) 네 잡 SUCCESS. 배포는 #290 접근 복구 대기 |
 | [#291](https://github.com/taejunyun1/Tasted_it/pull/291) | 베타 집계·출시 점검과 두 게스트 테스트 Date 고정. [`8057bcf`](https://github.com/taejunyun1/Tasted_it/commit/8057bcf). #290 잔여 운영 게이트 유지. 병합 main [CI](https://github.com/taejunyun1/Tasted_it/actions/runs/37592951407) SUCCESS |
 | [#289](https://github.com/taejunyun1/Tasted_it/pull/289) | `0562910` 배포 기록. `75094f2`. `#288` |
 | [#287](https://github.com/taejunyun1/Tasted_it/pull/287) | RSI 6시간 주기. `0562910`. `#286` |
