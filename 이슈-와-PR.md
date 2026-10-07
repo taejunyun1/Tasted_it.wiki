@@ -83,3 +83,5 @@
 | [#215](https://github.com/taejunyun1/Tasted_it/pull/215) | NAVER 노매치 확인필요·강제 이동. 병합 `f42e53a`. `#214` 닫힘 |
 | [#213](https://github.com/taejunyun1/Tasted_it/pull/213) | n200 게스트 첫인상 가설 `PROPOSED`. 병합 `a1d9325`. `#212` 닫힘 |
 | [#211](https://github.com/taejunyun1/Tasted_it/pull/211) | 페르소나 랩 결과와 진입점 E1/E2/E3 `PROPOSED`. 병합 `39ba7a2`. `#210` 닫힘 |
+
+10-07 20:13 KST 배포 재점검(#290/#293): main `b1c0793` CI SUCCESS 재확인, 공개6경로 200·admin302·정책 DRAFT. CLI 계정2개에 지정 운영 계정 미포함. 최소 OAuth 재연결은 D1 지속 쓰기 권한 때문에 자동 승인 검토 거절; 사용자 권한 연결 승인·지정 계정 로그인 대기. 배포·원격 D1·live RSI 미실행.
