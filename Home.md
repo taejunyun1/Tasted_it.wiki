@@ -9,30 +9,30 @@
 
 **스냅샷 시각:** 2026-10-07
 
-**`origin/main`:** [`b1c0793`](https://github.com/taejunyun1/Tasted_it/commit/b1c0793). 아래 Worker는 2026-09-08 배포 기록이며 현재 version은 운영 계정 접근 제한으로 미확인. 기록된 Worker `739a0b2d-d7fb-48ec-92f6-df3e21ea82ef` = [`0562910`](https://github.com/taejunyun1/Tasted_it/commit/0562910). rollback `0c4e5c32-f9f9-4b53-bec8-9fcde781f0c2`.
+**`origin/main`:** [`a1398fb`](https://github.com/taejunyun1/Tasted_it/commit/a1398fba2e7779d3b0e0f9649ac4a1ba6faa8605). 아래 Worker는 2026-09-08 배포 기록이며 현재 version은 운영 계정 접근 제한으로 미확인. 기록된 Worker `739a0b2d-d7fb-48ec-92f6-df3e21ea82ef` = [`0562910`](https://github.com/taejunyun1/Tasted_it/commit/0562910). rollback `0c4e5c32-f9f9-4b53-bec8-9fcde781f0c2`.
 
 **저장소:** [taejunyun1/Tasted_it](https://github.com/taejunyun1/Tasted_it) — **Private**.
 
 ## 한 줄 상태
 
-**공개 HTTP 정상, 운영 DB 집계는 접근 복구 대기.** RSI 6시간 cron은 배포 기록상 상태다. 배포 기록 [#289](https://github.com/taejunyun1/Tasted_it/pull/289) 병합. Clock H는 사람 큐. Clock I 대형(E1·`/me`·PBKDF2)는 HOLD.
+**코드·진행 기록 병합 완료, 배포·운영 DB 집계는 지정 계정 접근과 추가 권한 연결 대기.** RSI 6시간 cron은 배포 기록상 상태다. 배포 기록 [#289](https://github.com/taejunyun1/Tasted_it/pull/289) 병합. Clock H는 사람 큐. Clock I 대형(E1·`/me`·PBKDF2)는 HOLD.
 
 ## 숫자
 
 | 항목 | 값 |
 | --- | --- |
 | 저장소 시작 | 2026-08-05 |
-| `main` 최신 | [`b1c0793`](https://github.com/taejunyun1/Tasted_it/commit/b1c0793) |
+| `main` 최신 | [`a1398fb`](https://github.com/taejunyun1/Tasted_it/commit/a1398fba2e7779d3b0e0f9649ac4a1ba6faa8605) |
 | 열린 PR | 없음 |
 | 열린 이슈 | [#290](https://github.com/taejunyun1/Tasted_it/issues/290) 운영 준비·배포·실제 검증 대기 |
-| 최신 병합 | [#293](https://github.com/taejunyun1/Tasted_it/pull/293) 최종 공개 활성 말단 분류 검사. [`b1c0793`](https://github.com/taejunyun1/Tasted_it/commit/b1c0793) |
+| 최신 병합 | [#294](https://github.com/taejunyun1/Tasted_it/pull/294) 구현 완료·배포 대기 기록 정리. [`a1398fb`](https://github.com/taejunyun1/Tasted_it/commit/a1398fba2e7779d3b0e0f9649ac4a1ba6faa8605) |
 | 가시성 | Private. 비로그인 404. Jay write 접속 가능 |
 | `main` 보호 | 없음. Free+Private에서 ruleset 403 |
 | 위키 Features | API `has_wiki: false`. wiki.git는 인증 clone 가능 |
 
 ## 지금 막힌 것
 
-1. 운영 계정 접근 복구 후 전체 카탈로그·검수 큐 집계. 10-07 `/places` 첫 HTML 링크 4개는 전체 DB 수가 아니다.
+1. 추가 OAuth 권한 연결 승인·본인 인증 및 지정 계정 접근 확인 후 배포·라이브 RSI·원격 집계. 16:49 KST 최초 HTML 링크 4개는 전체 DB 수가 아니다.
 2. 운영 주체·실제 연락처·처리 위치 및 보존 설정 — 소유자. 라이브 방침·약관은 검토본. 서비스 관리자도 현재 브라우저에서 로그인으로 연결됨.
 3. `main` 보호 — 10-07 보호·ruleset 조회는 Pro 또는 Public 요구 403. Private 유지 시 플랜 결정 필요. 위키 git 갱신은 가능.
 
@@ -54,3 +54,5 @@
 10-07 후속 완료: [#292](https://github.com/taejunyun1/Tasted_it/issues/292) 닫힘 / [#293](https://github.com/taejunyun1/Tasted_it/pull/293) 병합 [`b1c0793`](https://github.com/taejunyun1/Tasted_it/commit/b1c0793). 신규 회귀8·unit906·integration365·타입/빌드, [PR CI](https://github.com/taejunyun1/Tasted_it/actions/runs/37603222048) 4잡과 코드·문서·전체 리뷰 통과. [병합 main CI](https://github.com/taejunyun1/Tasted_it/actions/runs/37603717573) 네 잡 SUCCESS. 로컬 main 최신화, 원격 feature 삭제·로컬 Archive 보존. 운영 배포·라이브 RSI·원격 D1은 #290에서 접근 복구 대기.
 
 10-07 20:13 KST 배포 재점검(#290/#293): main `b1c0793` CI SUCCESS 재확인, 공개6경로 200·admin302·정책 DRAFT. CLI 계정2개에 지정 운영 계정 미포함. 최소 OAuth 재연결은 D1 지속 쓰기 권한 때문에 자동 승인 검토 거절; 사용자 권한 연결 승인·지정 계정 로그인 대기. 배포·원격 D1·live RSI 미실행.
+
+10-07 진행 기록 정리: [#294](https://github.com/taejunyun1/Tasted_it/pull/294) 병합 [`a1398fb`](https://github.com/taejunyun1/Tasted_it/commit/a1398fba2e7779d3b0e0f9649ac4a1ba6faa8605). PR #291·#293 병합/CI와 [20:13 KST 재점검](https://github.com/taejunyun1/Tasted_it/issues/290#issuecomment-6036888845), 배포 차단·재개 조건을 저장소 문서에 반영했다. [최종 PR CI](https://github.com/taejunyun1/Tasted_it/actions/runs/37617556224) 및 [병합 main CI](https://github.com/taejunyun1/Tasted_it/actions/runs/37618122272) 각 네 잡 SUCCESS, 독립 문서 리뷰 APPROVED. 원격 feature 삭제·로컬 `Archive/codex/tj_progress_handoff_20261007` 보존. 제품 코드·운영 배포·원격 D1 변경 없음. 추가 OAuth 권한 연결 PENDING, 라이브 RSI·출시 GO 미확인, RSI stage 1–4 HOLD를 유지한다. 문서 PR 병합은 추가 권한 연결이나 새 운영 작업의 승인이 아니다.

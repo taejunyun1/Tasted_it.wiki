@@ -1,10 +1,10 @@
 # 이슈와 PR
 
-스냅샷: 2026-10-07. `main` = [`b1c0793`](https://github.com/taejunyun1/Tasted_it/commit/b1c0793). 저장소 Private.
+스냅샷: 2026-10-07. `main` = [`a1398fb`](https://github.com/taejunyun1/Tasted_it/commit/a1398fba2e7779d3b0e0f9649ac4a1ba6faa8605). 저장소 Private.
 
 ## 지금 열린 이슈
 
-- [#290](https://github.com/taejunyun1/Tasted_it/issues/290) 운영 데이터 집계·베타 잔여 게이트. 담당 TJ/Codex. 운영 계정 접근 및 실제 운영자 정보 확인 대기.
+- [#290](https://github.com/taejunyun1/Tasted_it/issues/290) 운영 데이터 집계·베타 잔여 게이트. 담당 TJ/Codex. 지정 운영 계정 접근·추가 OAuth 권한 연결 승인/본인 인증·실제 운영자 정보 확인 대기. 문서 PR #294 병합으로 운영 잔여 조건을 닫지 않는다.
 
 ## 닫힌 이슈
 
@@ -45,6 +45,7 @@
 
 | PR | 내용 |
 | --- | --- |
+| [#294](https://github.com/taejunyun1/Tasted_it/pull/294) | PR #291·#293 완료 증거와 배포 대기 기록 정리. [`a1398fb`](https://github.com/taejunyun1/Tasted_it/commit/a1398fba2e7779d3b0e0f9649ac4a1ba6faa8605). [최종 PR CI](https://github.com/taejunyun1/Tasted_it/actions/runs/37617556224)·[병합 main CI](https://github.com/taejunyun1/Tasted_it/actions/runs/37618122272) 네 잡 SUCCESS, 문서 리뷰 승인. 새 운영 실행·OAuth 승인 없음; #290 OPEN 유지 |
 | [#293](https://github.com/taejunyun1/Tasted_it/pull/293) | 최종 공개 분류 재검사·D1 회귀8개·런북 설명. [`b1c0793`](https://github.com/taejunyun1/Tasted_it/commit/b1c0793). PR CI4잡 및 전체 리뷰 통과. [병합 main CI](https://github.com/taejunyun1/Tasted_it/actions/runs/37603717573) 네 잡 SUCCESS. 배포는 #290 접근 복구 대기 |
 | [#291](https://github.com/taejunyun1/Tasted_it/pull/291) | 베타 집계·출시 점검과 두 게스트 테스트 Date 고정. [`8057bcf`](https://github.com/taejunyun1/Tasted_it/commit/8057bcf). #290 잔여 운영 게이트 유지. 병합 main [CI](https://github.com/taejunyun1/Tasted_it/actions/runs/37592951407) SUCCESS |
 | [#289](https://github.com/taejunyun1/Tasted_it/pull/289) | `0562910` 배포 기록. `75094f2`. `#288` |
