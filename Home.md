@@ -9,7 +9,7 @@
 
 **스냅샷 시각:** 2026-10-07
 
-**`origin/main`:** [`75094f2`](https://github.com/taejunyun1/Tasted_it/commit/75094f2). 아래 Worker는 2026-09-08 배포 기록이며 현재 version은 운영 계정 접근 제한으로 미확인. 기록된 Worker `739a0b2d-d7fb-48ec-92f6-df3e21ea82ef` = [`0562910`](https://github.com/taejunyun1/Tasted_it/commit/0562910). rollback `0c4e5c32-f9f9-4b53-bec8-9fcde781f0c2`.
+**`origin/main`:** [`8057bcf`](https://github.com/taejunyun1/Tasted_it/commit/8057bcf). 아래 Worker는 2026-09-08 배포 기록이며 현재 version은 운영 계정 접근 제한으로 미확인. 기록된 Worker `739a0b2d-d7fb-48ec-92f6-df3e21ea82ef` = [`0562910`](https://github.com/taejunyun1/Tasted_it/commit/0562910). rollback `0c4e5c32-f9f9-4b53-bec8-9fcde781f0c2`.
 
 **저장소:** [taejunyun1/Tasted_it](https://github.com/taejunyun1/Tasted_it) — **Private**.
 
@@ -22,10 +22,10 @@
 | 항목 | 값 |
 | --- | --- |
 | 저장소 시작 | 2026-08-05 |
-| `main` 최신 | [`75094f2`](https://github.com/taejunyun1/Tasted_it/commit/75094f2) |
-| 열린 PR | [#291](https://github.com/taejunyun1/Tasted_it/pull/291) 베타 집계·점검 런북, Draft |
+| `main` 최신 | [`8057bcf`](https://github.com/taejunyun1/Tasted_it/commit/8057bcf) |
+| 열린 PR | 없음 |
 | 열린 이슈 | [#290](https://github.com/taejunyun1/Tasted_it/issues/290) TJ/Codex 운영 준비 점검 |
-| 최신 병합 | [#289](https://github.com/taejunyun1/Tasted_it/pull/289) 배포 기록. `75094f2` |
+| 최신 병합 | [#291](https://github.com/taejunyun1/Tasted_it/pull/291) 운영 점검·Date 테스트 수정. [`8057bcf`](https://github.com/taejunyun1/Tasted_it/commit/8057bcf) |
 | 가시성 | Private. 비로그인 404. Jay write 접속 가능 |
 | `main` 보호 | 없음. Free+Private에서 ruleset 403 |
 | 위키 Features | API `has_wiki: false`. wiki.git는 인증 clone 가능 |
@@ -33,10 +33,10 @@
 ## 지금 막힌 것
 
 1. 운영 계정 접근 복구 후 전체 카탈로그·검수 큐 집계. 10-07 `/places` 첫 HTML 링크 4개는 전체 DB 수가 아니다.
-2. 운영 주체·실제 연락처·처리 위치 및 보존 설정 — 소유자. 라이브 방침·약관은 검토본.
+2. 운영 주체·실제 연락처·처리 위치 및 보존 설정 — 소유자. 라이브 방침·약관은 검토본. 서비스 관리자도 현재 브라우저에서 로그인으로 연결됨.
 3. `main` 보호 — 10-07 보호·ruleset 조회는 Pro 또는 Public 요구 403. Private 유지 시 플랜 결정 필요. 위키 git 갱신은 가능.
 
-**PR #291 검증:** SQL·런북·시계 수정 작업 리뷰와 전체 리뷰 통과. 초기 integration 17개 실패를 샘플 세션 시계 고정으로 해소했다. 71개 파일 357개 통과, CI 네 잡 통과(run 37591891922, bd0d16d). 최종 기록 head의 CI 확인 후 병합 예정.
+**PR #291 검증:** 병합 완료. [CI 37592478548](https://github.com/taejunyun1/Tasted_it/actions/runs/37592478548) 네 잡과 작업·전체·증분 리뷰 통과. 기본 unit 906 / full integration 357. SQL 32개 지표와 [출시 런북](https://github.com/taejunyun1/Tasted_it/blob/main/docs/operations/beta-readiness.md) 반영. 런타임 변경·재배포 없음.
 
 ## 위키 목차
 

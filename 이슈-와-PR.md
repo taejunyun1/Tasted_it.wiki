@@ -1,6 +1,6 @@
 # 이슈와 PR
 
-스냅샷: 2026-10-07. `main` = [`75094f2`](https://github.com/taejunyun1/Tasted_it/commit/75094f2). 저장소 Private.
+스냅샷: 2026-10-07. `main` = [`8057bcf`](https://github.com/taejunyun1/Tasted_it/commit/8057bcf). 저장소 Private.
 
 ## 지금 열린 이슈
 
@@ -38,12 +38,13 @@
 
 ## 지금 열린 PR
 
-- [#291](https://github.com/taejunyun1/Tasted_it/pull/291) 검토 — 베타 운영 집계 SQL과 점검 절차. Scope: SQL·문서와 두 게스트 통합 테스트의 Date 통제. CI·전체 리뷰 통과, 최종 기록 head 확인 후 병합.
+- 없음
 
 ## 최근 병합 PR
 
 | PR | 내용 |
 | --- | --- |
+| [#291](https://github.com/taejunyun1/Tasted_it/pull/291) | 베타 집계·출시 점검과 두 게스트 테스트 Date 고정. [`8057bcf`](https://github.com/taejunyun1/Tasted_it/commit/8057bcf). #290 잔여 운영 게이트 유지 |
 | [#289](https://github.com/taejunyun1/Tasted_it/pull/289) | `0562910` 배포 기록. `75094f2`. `#288` |
 | [#287](https://github.com/taejunyun1/Tasted_it/pull/287) | RSI 6시간 주기. `0562910`. `#286` |
 | [#285](https://github.com/taejunyun1/Tasted_it/pull/285) | `b46858c` 배포 기록. `e37bc7d`. `#284` |
