@@ -39,7 +39,7 @@
 
 ## 지금 열린 PR
 
-- Draft [#293](https://github.com/taejunyun1/Tasted_it/pull/293): [#292](https://github.com/taejunyun1/Tasted_it/issues/292) 공통 최종 공개 분류 검사. head `694e3e2`, Task1 리뷰 및 로컬 unit906/integration365/typecheck/build 통과. 문서·CI·전체 리뷰 진행.
+- Draft [#293](https://github.com/taejunyun1/Tasted_it/pull/293): [#292](https://github.com/taejunyun1/Tasted_it/issues/292) 공통 최종 공개 분류 검사. head `5f9b8fe`, 코드·문서 작업 리뷰 및 로컬 unit906/integration365/typecheck/build 통과. [최종 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/37603222048)·전체 리뷰 진행.
 
 ## 최근 병합 PR
 
