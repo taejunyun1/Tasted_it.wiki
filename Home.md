@@ -51,4 +51,4 @@
 | TJ | `taejunyun1` | 저장소 소유, 운영 Cloudflare, 배포 |
 | Jay | `deximple` | 로컬 구현, 문서, 후속 이슈/PR |
 
-10-07 후속 작업: [#292](https://github.com/taejunyun1/Tasted_it/issues/292) 담당 TJ/Codex. 기존 음식점 최종 공개의 활성 말단 업종 검사 누락을 회귀 테스트로 확인하고 수정 중. 런타임 배포는 운영 계정 접근 복구 대기.
+10-07 후속 작업: [#292](https://github.com/taejunyun1/Tasted_it/issues/292) / Draft [#293](https://github.com/taejunyun1/Tasted_it/pull/293). 최종 공개 공통 활성 말단 업종 검사 추가, 신규 회귀 8개·unit 906·integration 365 및 로컬 타입/빌드 통과. Task1 독립 리뷰 Approved, 문서 반영·최종 CI/리뷰 진행. 런타임 배포·라이브 RSI는 운영 계정 접근 복구 대기.
