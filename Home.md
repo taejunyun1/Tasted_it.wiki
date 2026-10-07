@@ -9,7 +9,7 @@
 
 **스냅샷 시각:** 2026-10-07
 
-**`origin/main`:** [`8057bcf`](https://github.com/taejunyun1/Tasted_it/commit/8057bcf). 아래 Worker는 2026-09-08 배포 기록이며 현재 version은 운영 계정 접근 제한으로 미확인. 기록된 Worker `739a0b2d-d7fb-48ec-92f6-df3e21ea82ef` = [`0562910`](https://github.com/taejunyun1/Tasted_it/commit/0562910). rollback `0c4e5c32-f9f9-4b53-bec8-9fcde781f0c2`.
+**`origin/main`:** [`b1c0793`](https://github.com/taejunyun1/Tasted_it/commit/b1c0793). 아래 Worker는 2026-09-08 배포 기록이며 현재 version은 운영 계정 접근 제한으로 미확인. 기록된 Worker `739a0b2d-d7fb-48ec-92f6-df3e21ea82ef` = [`0562910`](https://github.com/taejunyun1/Tasted_it/commit/0562910). rollback `0c4e5c32-f9f9-4b53-bec8-9fcde781f0c2`.
 
 **저장소:** [taejunyun1/Tasted_it](https://github.com/taejunyun1/Tasted_it) — **Private**.
 
@@ -22,10 +22,10 @@
 | 항목 | 값 |
 | --- | --- |
 | 저장소 시작 | 2026-08-05 |
-| `main` 최신 | [`8057bcf`](https://github.com/taejunyun1/Tasted_it/commit/8057bcf) |
+| `main` 최신 | [`b1c0793`](https://github.com/taejunyun1/Tasted_it/commit/b1c0793) |
 | 열린 PR | 없음 |
-| 열린 이슈 | [#290](https://github.com/taejunyun1/Tasted_it/issues/290) 운영 준비 점검 / [#292](https://github.com/taejunyun1/Tasted_it/issues/292) 최종 공개 분류 검사 수정 |
-| 최신 병합 | [#291](https://github.com/taejunyun1/Tasted_it/pull/291) 운영 점검·Date 테스트 수정. [`8057bcf`](https://github.com/taejunyun1/Tasted_it/commit/8057bcf) |
+| 열린 이슈 | [#290](https://github.com/taejunyun1/Tasted_it/issues/290) 운영 준비·배포·실제 검증 대기 |
+| 최신 병합 | [#293](https://github.com/taejunyun1/Tasted_it/pull/293) 최종 공개 활성 말단 분류 검사. [`b1c0793`](https://github.com/taejunyun1/Tasted_it/commit/b1c0793) |
 | 가시성 | Private. 비로그인 404. Jay write 접속 가능 |
 | `main` 보호 | 없음. Free+Private에서 ruleset 403 |
 | 위키 Features | API `has_wiki: false`. wiki.git는 인증 clone 가능 |
@@ -51,4 +51,4 @@
 | TJ | `taejunyun1` | 저장소 소유, 운영 Cloudflare, 배포 |
 | Jay | `deximple` | 로컬 구현, 문서, 후속 이슈/PR |
 
-10-07 후속 작업: [#292](https://github.com/taejunyun1/Tasted_it/issues/292) / Draft [#293](https://github.com/taejunyun1/Tasted_it/pull/293). 최종 공개 공통 활성 말단 업종 검사 추가, 신규 회귀 8개·unit 906·integration 365 및 로컬 타입/빌드 통과. 코드·문서 작업 리뷰 Approved, head `5f9b8fe` [최종 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/37603222048)·전체 리뷰 진행. 런타임 배포·라이브 RSI는 운영 계정 접근 복구 대기.
+10-07 후속 완료: [#292](https://github.com/taejunyun1/Tasted_it/issues/292) 닫힘 / [#293](https://github.com/taejunyun1/Tasted_it/pull/293) 병합 [`b1c0793`](https://github.com/taejunyun1/Tasted_it/commit/b1c0793). 신규 회귀8·unit906·integration365·타입/빌드, [PR CI](https://github.com/taejunyun1/Tasted_it/actions/runs/37603222048) 4잡과 코드·문서·전체 리뷰 통과. [병합 main CI](https://github.com/taejunyun1/Tasted_it/actions/runs/37603717573) 진행 중. 로컬 main 최신화, 원격 feature 삭제·로컬 Archive 보존. 운영 배포·라이브 RSI·원격 D1은 #290에서 접근 복구 대기.
