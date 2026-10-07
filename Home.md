@@ -36,7 +36,7 @@
 2. 운영 주체·실제 연락처·처리 위치 및 보존 설정 — 소유자. 라이브 방침·약관은 검토본. 서비스 관리자도 현재 브라우저에서 로그인으로 연결됨.
 3. `main` 보호 — 10-07 보호·ruleset 조회는 Pro 또는 Public 요구 403. Private 유지 시 플랜 결정 필요. 위키 git 갱신은 가능.
 
-**PR #291 검증:** 병합 완료. [CI 37592478548](https://github.com/taejunyun1/Tasted_it/actions/runs/37592478548) 네 잡과 작업·전체·증분 리뷰 통과. 기본 unit 906 / full integration 357. SQL 32개 지표와 [출시 런북](https://github.com/taejunyun1/Tasted_it/blob/main/docs/operations/beta-readiness.md) 반영. 런타임 변경·재배포 없음.
+**PR #291 검증:** 병합 완료. [CI 37592478548](https://github.com/taejunyun1/Tasted_it/actions/runs/37592478548) 네 잡과 작업·전체·증분 리뷰 통과. 기본 unit 906 / full integration 357. SQL 32개 지표와 [출시 런북](https://github.com/taejunyun1/Tasted_it/blob/main/docs/operations/beta-readiness.md) 반영. 병합된 `main` `8057bcf`도 [CI](https://github.com/taejunyun1/Tasted_it/actions/runs/37592951407) SUCCESS. 런타임 변경·재배포 없음.
 
 ## 위키 목차
 

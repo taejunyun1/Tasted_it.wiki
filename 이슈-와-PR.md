@@ -44,7 +44,7 @@
 
 | PR | 내용 |
 | --- | --- |
-| [#291](https://github.com/taejunyun1/Tasted_it/pull/291) | 베타 집계·출시 점검과 두 게스트 테스트 Date 고정. [`8057bcf`](https://github.com/taejunyun1/Tasted_it/commit/8057bcf). #290 잔여 운영 게이트 유지 |
+| [#291](https://github.com/taejunyun1/Tasted_it/pull/291) | 베타 집계·출시 점검과 두 게스트 테스트 Date 고정. [`8057bcf`](https://github.com/taejunyun1/Tasted_it/commit/8057bcf). #290 잔여 운영 게이트 유지. 병합 main [CI](https://github.com/taejunyun1/Tasted_it/actions/runs/37592951407) SUCCESS |
 | [#289](https://github.com/taejunyun1/Tasted_it/pull/289) | `0562910` 배포 기록. `75094f2`. `#288` |
 | [#287](https://github.com/taejunyun1/Tasted_it/pull/287) | RSI 6시간 주기. `0562910`. `#286` |
 | [#285](https://github.com/taejunyun1/Tasted_it/pull/285) | `b46858c` 배포 기록. `e37bc7d`. `#284` |
