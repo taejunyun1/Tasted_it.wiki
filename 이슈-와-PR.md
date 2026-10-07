@@ -4,6 +4,7 @@
 
 ## 지금 열린 이슈
 
+- [#292](https://github.com/taejunyun1/Tasted_it/issues/292) 최종 공개의 활성 말단 카테고리 검사. 담당 TJ/Codex, 별도 feature branch에서 재현·수정 중.
 - [#290](https://github.com/taejunyun1/Tasted_it/issues/290) 운영 데이터 집계·베타 잔여 게이트. 담당 TJ/Codex. 운영 계정 접근 및 실제 운영자 정보 확인 대기.
 
 ## 닫힌 이슈
