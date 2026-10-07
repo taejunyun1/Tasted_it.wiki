@@ -38,7 +38,7 @@
 
 ## 지금 열린 PR
 
-- [#291](https://github.com/taejunyun1/Tasted_it/pull/291) Draft — 베타 운영 집계 SQL과 점검 절차. Scope: SQL·문서만. CI·리뷰 후 병합.
+- [#291](https://github.com/taejunyun1/Tasted_it/pull/291) Draft — 베타 운영 집계 SQL과 점검 절차. Scope: SQL·문서와 두 게스트 통합 테스트의 Date 통제. 초기 integration 실패를 로컬 재현했다. 모든 CI·리뷰 통과 후 병합.
 
 ## 최근 병합 PR
 
