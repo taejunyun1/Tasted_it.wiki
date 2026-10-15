@@ -48,8 +48,8 @@
 | PR | 내용 |
 | --- | --- |
 | [#303](https://github.com/taejunyun1/Tasted_it/pull/303) | native Workers fetch의 수신 객체 오류 수정. 실제 workerd fixture 회귀 RED→GREEN, 병합 main 운영 수동6경로 PASS |
-| [#302](https://github.com/taejunyun1/Tasted_it/pull/302) | 공개 fetch 설정과 기존 ADMIN 수동 6개 경로 재검사. main `cf1f406`·필수 CI·운영 수동6경로 PASS, 다음 정기는 PENDING |
-| [#301](https://github.com/taejunyun1/Tasted_it/pull/301) | 대상 도메인 한정·ADMIN·동일 origin·감사 기록·기본 꺼짐인 임시 Resend 도메인 복구. main `cf1f406`, 필수 PR/main CI SUCCESS. 실제 복구와 메일 PASS 후 target 다시 꺼짐 |
+| [#302](https://github.com/taejunyun1/Tasted_it/pull/302) | 공개 fetch 설정과 기존 ADMIN 재검사. 병합 `7cffee7`·필수 CI PASS. 첫 운영 수동 검사는 실패해 #303에서 후속 수정 |
+| [#301](https://github.com/taejunyun1/Tasted_it/pull/301) | 대상 도메인 한정·ADMIN·동일 origin·감사 기록·기본 꺼짐인 임시 Resend 도메인 복구. 병합 `d79264b`, 필수 PR/main CI SUCCESS. 실제 복구와 메일 PASS 후 target 다시 꺼짐 |
 | [#300](https://github.com/taejunyun1/Tasted_it/pull/300) | 비밀 원문 없는 Resend 고정 오류 사유 진단. `c69fe75`, 실제 미검증 발신 도메인403 확인 |
 | [#299](https://github.com/taejunyun1/Tasted_it/pull/299) | 네 계정 학생 전체 흐름 격리 시험·정기 RSI 결과 보존과 실패 전달. `085d7ee`, 실제 정기 실패 확인과 후속 재검사 |
 | [#298](https://github.com/taejunyun1/Tasted_it/pull/298) | 학생 true 유지·Worker 최종 응답의 캐시 보호·별도 운영 관리자와 초대 인수 기록. [`edbcabd`](https://github.com/taejunyun1/Tasted_it/commit/edbcabdf85a401bea52008e3928d39353f28c4c6). 최종 PR/병합 main CI 각 네 잡 SUCCESS, 리뷰 P2 수정·해결. Worker `fa76558c-0e37-4ff2-89ba-9eb545459d5c` 배포·HTTP 16/16 통과 |
@@ -102,6 +102,6 @@
 - [#299](https://github.com/taejunyun1/Tasted_it/pull/299) 병합 `085d7ee`. 격리된 네 계정의 가입부터 교차 확인과 정기 RSI 결과 보존·실패 전달. PR/main CI 각4잡 SUCCESS, Worker427ba8ce 배포·HTTP18/18 PASS. 운영 초대/좌석8행·전달 파일5개·digest 보존. 실제 정기 결과는 #297에서 15:47 KST 실행 뒤 확인한다(15:50 한 차례 후속 예약).
 
 
-## 실제 이메일 전달 추가 확인
+## 이전 실제 이메일 검증 스냅샷
 
-[#297](https://github.com/taejunyun1/Tasted_it/issues/297) OPEN: 운영 가입 발송 FAIL(Resend403). 수신·인증 링크 PASS와 발신 설정 복구 대기. 기존 #299의 fake 전송 격리 시험 결과와 구분한다. main `085d7ee`와 배포는 유지한다.
+복구 전 기록 — [#297](https://github.com/taejunyun1/Tasted_it/issues/297): 운영 가입 발송 FAIL(Resend403). 수신·인증 링크 PASS와 발신 설정 복구 대기. 기존 #299의 fake 전송 격리 시험 결과와 구분한다. main `085d7ee`와 배포는 유지한다.
