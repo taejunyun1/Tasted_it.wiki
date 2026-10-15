@@ -15,6 +15,8 @@
 
 ## 한 줄 상태
 
+추가 인수: [#299](https://github.com/taejunyun1/Tasted_it/pull/299)에서 운영 초대 보존·격리된 네 계정의 가입부터 교차 확인·RSI 결과 보존을 검증한다. 로컬 unit941/integration398/typecheck/build PASS, PR CI·병합·배포 대기.
+
 **별도 운영 ADMIN 1개와 A~D 미사용 초대 4개 발급·최종 main 배포 완료, 학생 스위치 true.** [PR #298](https://github.com/taejunyun1/Tasted_it/pull/298)의 인증 리디렉션·data·인코딩·대소문자 캐시 보호를 라이브 HTTP 16/16으로 재검증했다. 실제 학생 수락/작업 전체 흐름·새 배포 RSI는 PENDING이다. 기존 출시·개인정보 게이트와 RSI 확장 HOLD를 유지한다.
 
 ## 숫자
@@ -23,7 +25,7 @@
 | --- | --- |
 | 저장소 시작 | 2026-08-05 |
 | `main` 최신 | [`edbcabd`](https://github.com/taejunyun1/Tasted_it/commit/edbcabdf85a401bea52008e3928d39353f28c4c6) |
-| 열린 PR | 없음(10-15 확인) |
+| 열린 PR | [#299](https://github.com/taejunyun1/Tasted_it/pull/299) 학생 전체 흐름 시험·정기 RSI 결과 보존. CI 진행 중 |
 | 열린 이슈 | [#290](https://github.com/taejunyun1/Tasted_it/issues/290) 출시 준비, [#297](https://github.com/taejunyun1/Tasted_it/issues/297) 학생 운영 인수 |
 | 최신 병합 | [#298](https://github.com/taejunyun1/Tasted_it/pull/298) 학생 활성화·인증 리디렉션 캐시 보호. [`edbcabd`](https://github.com/taejunyun1/Tasted_it/commit/edbcabdf85a401bea52008e3928d39353f28c4c6) |
 | 가시성 | Private. 비로그인 404. Jay write 접속 가능 |

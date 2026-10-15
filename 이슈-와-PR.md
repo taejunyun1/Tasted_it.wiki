@@ -90,3 +90,8 @@
 | [#211](https://github.com/taejunyun1/Tasted_it/pull/211) | 페르소나 랩 결과와 진입점 E1/E2/E3 `PROPOSED`. 병합 `39ba7a2`. `#210` 닫힘 |
 
 10-07 20:13 KST 배포 재점검(#290/#293): main `b1c0793` CI SUCCESS 재확인, 공개6경로 200·admin302·정책 DRAFT. CLI 계정2개에 지정 운영 계정 미포함. 최소 OAuth 재연결은 D1 지속 쓰기 권한 때문에 자동 승인 검토 거절; 사용자 권한 연결 승인·지정 계정 로그인 대기. 배포·원격 D1·live RSI 미실행.
+
+
+## 추가 인수 PR
+
+- [#299](https://github.com/taejunyun1/Tasted_it/pull/299) OPEN, `a7786de`. 격리된 네 계정 전체 흐름과 정기 RSI 결과 보존·실패 전달. 운영 초대 변경 없음. 로컬 unit941/integration398/typecheck/build PASS. CI 진행 중, 병합·배포·실제 정기 결과 대기.
