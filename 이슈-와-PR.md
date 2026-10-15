@@ -1,14 +1,14 @@
 # 이슈와 PR
 
-스냅샷: 2026-10-15. `main` = [`a1398fb`](https://github.com/taejunyun1/Tasted_it/commit/a1398fba2e7779d3b0e0f9649ac4a1ba6faa8605). 저장소 Private.
+스냅샷: 2026-10-15. `main` = [`0cf49ef`](https://github.com/taejunyun1/Tasted_it/commit/0cf49ef1b3aaf95f9d378f98987d87e0d679bc15). 저장소 Private.
 
 ## 지금 열린 이슈
 
-- [#295](https://github.com/taejunyun1/Tasted_it/issues/295) 학생 4인 개별 초대와 제한된 작업공간. 담당 Jay. [#296](https://github.com/taejunyun1/Tasted_it/pull/296) 검토·병합과 운영 인수 대기.
-- [#290](https://github.com/taejunyun1/Tasted_it/issues/290) 운영 데이터 집계·베타 잔여 게이트. 담당 TJ/Codex. 지정 운영 계정 접근·추가 OAuth 권한 연결 승인/본인 인증·실제 운영자 정보 확인 대기. 문서 PR #294 병합으로 운영 잔여 조건을 닫지 않는다.
+- [#290](https://github.com/taejunyun1/Tasted_it/issues/290) 운영 데이터 집계·베타 잔여 게이트. 10-15 지정 계정 OAuth 6개·#296 main 배포·D1 0037·0038 완료. 서비스 ADMIN 인증·학생 활성화/초대·새 배포 RSI·실제 운영자 정보 등 운영 인수는 대기. 문서나 코드 병합으로 출시 게이트를 닫지 않는다.
 
 ## 닫힌 이슈
 
+- [#295](https://github.com/taejunyun1/Tasted_it/issues/295) 학생 개별 초대와 제한된 작업공간. [#296](https://github.com/taejunyun1/Tasted_it/pull/296) 병합 [`0cf49ef`](https://github.com/taejunyun1/Tasted_it/commit/0cf49ef1b3aaf95f9d378f98987d87e0d679bc15)으로 닫힘. 배포는 완료했으나 학생 스위치 false·실제 초대 0개로 운영 인수는 미완료.
 - [#292](https://github.com/taejunyun1/Tasted_it/issues/292) 공통 최종 공개 활성 말단 업종 검사. [#293](https://github.com/taejunyun1/Tasted_it/pull/293) 병합 [`b1c0793`](https://github.com/taejunyun1/Tasted_it/commit/b1c0793). 실제 배포는 #290에서 추적.
 - [#288](https://github.com/taejunyun1/Tasted_it/issues/288) `0562910` 배포 기록. [#289](https://github.com/taejunyun1/Tasted_it/pull/289) `75094f2`.
 - [#286](https://github.com/taejunyun1/Tasted_it/issues/286) RSI 주기·확장 플랜. [#287](https://github.com/taejunyun1/Tasted_it/pull/287) `0562910`.
@@ -40,12 +40,13 @@
 
 ## 지금 열린 PR
 
-- [#296](https://github.com/taejunyun1/Tasted_it/pull/296) 학생 개별 초대·배정·분류·QA. 최종 `246dbe7`, [CI](https://github.com/taejunyun1/Tasted_it/actions/runs/38672090551) 네 잡 SUCCESS. 원격 migration·배포·실제 초대 미실행.
+- 없음(2026-10-15 확인).
 
 ## 최근 병합 PR
 
 | PR | 내용 |
 | --- | --- |
+| [#296](https://github.com/taejunyun1/Tasted_it/pull/296) | 학생 초대·배정·분류·교차 확인·등록 인가 이력·QA. [`0cf49ef`](https://github.com/taejunyun1/Tasted_it/commit/0cf49ef1b3aaf95f9d378f98987d87e0d679bc15). [병합 main CI](https://github.com/taejunyun1/Tasted_it/actions/runs/38673176078) 네 잡 SUCCESS. D1 0037·0038·Worker 배포 완료. 실제 초대와 라이브 학생 사용 검증은 PENDING |
 | [#294](https://github.com/taejunyun1/Tasted_it/pull/294) | PR #291·#293 완료 증거와 배포 대기 기록 정리. [`a1398fb`](https://github.com/taejunyun1/Tasted_it/commit/a1398fba2e7779d3b0e0f9649ac4a1ba6faa8605). [최종 PR CI](https://github.com/taejunyun1/Tasted_it/actions/runs/37617556224)·[병합 main CI](https://github.com/taejunyun1/Tasted_it/actions/runs/37618122272) 네 잡 SUCCESS, 문서 리뷰 승인. 새 운영 실행·OAuth 승인 없음; #290 OPEN 유지 |
 | [#293](https://github.com/taejunyun1/Tasted_it/pull/293) | 최종 공개 분류 재검사·D1 회귀8개·런북 설명. [`b1c0793`](https://github.com/taejunyun1/Tasted_it/commit/b1c0793). PR CI4잡 및 전체 리뷰 통과. [병합 main CI](https://github.com/taejunyun1/Tasted_it/actions/runs/37603717573) 네 잡 SUCCESS. 배포는 #290 접근 복구 대기 |
 | [#291](https://github.com/taejunyun1/Tasted_it/pull/291) | 베타 집계·출시 점검과 두 게스트 테스트 Date 고정. [`8057bcf`](https://github.com/taejunyun1/Tasted_it/commit/8057bcf). #290 잔여 운영 게이트 유지. 병합 main [CI](https://github.com/taejunyun1/Tasted_it/actions/runs/37592951407) SUCCESS |
