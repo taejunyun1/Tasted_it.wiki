@@ -1,10 +1,10 @@
 # 이슈와 PR
 
-스냅샷: 2026-10-15. `main` = [`085d7ee`](https://github.com/taejunyun1/Tasted_it/commit/085d7ee2a9362cffea6cf48c525e1dd925641b20). 저장소 Private.
+스냅샷: 2026-10-15. `main` = [`cf1f406`](https://github.com/taejunyun1/Tasted_it/commit/cf1f406c21f7e9669799bfa875d0862931b5d9c3). 저장소 Private.
 
 ## 지금 열린 이슈
 
-- [#297](https://github.com/taejunyun1/Tasted_it/issues/297) 학생 운영 인수. 담당 Jay/Codex. 별도 ADMIN·미사용 초대 4개·학생 true·#298 main 최종 배포·HTTP 16건 검증 완료. 실제 학생 전체 흐름과 새 배포 RSI를 추적한다.
+- [#297](https://github.com/taejunyun1/Tasted_it/issues/297) 학생 운영 인수. 담당 Jay/Codex. 별도 ADMIN·A~D 미사용 초대4개·실메일 수신/인증/로그인·RSI native 호출 수정 뒤 관리 수동6경로 PASS·최종 운영 문서 준비 완료. 실제 학생 참여와 배정은 추적한다.
 - [#290](https://github.com/taejunyun1/Tasted_it/issues/290) 운영 데이터 집계·베타 잔여 게이트. 지정 계정 OAuth·#296 배포·D1 적용·별도 서비스 ADMIN 접근 복구 완료. 실제 운영자/개인정보 설정과 출시 잔여 조건은 유지한다.
 
 ## 닫힌 이슈
@@ -47,6 +47,11 @@
 
 | PR | 내용 |
 | --- | --- |
+| [#303](https://github.com/taejunyun1/Tasted_it/pull/303) | native Workers fetch의 수신 객체 오류 수정. 실제 workerd fixture 회귀 RED→GREEN, 병합 main 운영 수동6경로 PASS |
+| [#302](https://github.com/taejunyun1/Tasted_it/pull/302) | 공개 fetch 설정과 기존 ADMIN 수동 6개 경로 재검사. main `cf1f406`·필수 CI·운영 수동6경로 PASS, 다음 정기는 PENDING |
+| [#301](https://github.com/taejunyun1/Tasted_it/pull/301) | 대상 도메인 한정·ADMIN·동일 origin·감사 기록·기본 꺼짐인 임시 Resend 도메인 복구. main `cf1f406`, 필수 PR/main CI SUCCESS. 실제 복구와 메일 PASS 후 target 다시 꺼짐 |
+| [#300](https://github.com/taejunyun1/Tasted_it/pull/300) | 비밀 원문 없는 Resend 고정 오류 사유 진단. `c69fe75`, 실제 미검증 발신 도메인403 확인 |
+| [#299](https://github.com/taejunyun1/Tasted_it/pull/299) | 네 계정 학생 전체 흐름 격리 시험·정기 RSI 결과 보존과 실패 전달. `085d7ee`, 실제 정기 실패 확인과 후속 재검사 |
 | [#298](https://github.com/taejunyun1/Tasted_it/pull/298) | 학생 true 유지·Worker 최종 응답의 캐시 보호·별도 운영 관리자와 초대 인수 기록. [`edbcabd`](https://github.com/taejunyun1/Tasted_it/commit/edbcabdf85a401bea52008e3928d39353f28c4c6). 최종 PR/병합 main CI 각 네 잡 SUCCESS, 리뷰 P2 수정·해결. Worker `fa76558c-0e37-4ff2-89ba-9eb545459d5c` 배포·HTTP 16/16 통과 |
 | [#296](https://github.com/taejunyun1/Tasted_it/pull/296) | 학생 초대·배정·분류·교차 확인·등록 인가 이력·QA. [`0cf49ef`](https://github.com/taejunyun1/Tasted_it/commit/0cf49ef1b3aaf95f9d378f98987d87e0d679bc15). [병합 main CI](https://github.com/taejunyun1/Tasted_it/actions/runs/38673176078) 네 잡 SUCCESS. D1 0037·0038·Worker 배포 완료. 실제 초대 4개는 #297에서 발급했으며 학생 전체 사용 검증은 PENDING |
 | [#294](https://github.com/taejunyun1/Tasted_it/pull/294) | PR #291·#293 완료 증거와 배포 대기 기록 정리. [`a1398fb`](https://github.com/taejunyun1/Tasted_it/commit/a1398fba2e7779d3b0e0f9649ac4a1ba6faa8605). [최종 PR CI](https://github.com/taejunyun1/Tasted_it/actions/runs/37617556224)·[병합 main CI](https://github.com/taejunyun1/Tasted_it/actions/runs/37618122272) 네 잡 SUCCESS, 문서 리뷰 승인. 새 운영 실행·OAuth 승인 없음; #290 OPEN 유지 |
@@ -100,9 +105,3 @@
 ## 실제 이메일 전달 추가 확인
 
 [#297](https://github.com/taejunyun1/Tasted_it/issues/297) OPEN: 운영 가입 발송 FAIL(Resend403). 수신·인증 링크 PASS와 발신 설정 복구 대기. 기존 #299의 fake 전송 격리 시험 결과와 구분한다. main `085d7ee`와 배포는 유지한다.
-
-10-15 [#300](https://github.com/taejunyun1/Tasted_it/pull/300) OPEN: Resend 403의 원문 대신 고정 사유를 보존하는 진단 수정. 관련 unit18·타입·빌드 PASS, 필수 PR CI 대기. 사용자가 추가 지정한 이메일 설정에서 발신 도메인 활성화를 확인했다. 기존 운영 Worker와 학생 A~D 초대는 유지한다.
-
-10-15 #300 MERGED `c69fe75`·진단 배포: 실제 Resend403 사유 `SENDER_DOMAIN_NOT_VERIFIED` 확인. #301 OPEN: 기존 키를 추출하지 않고 배포 지정 도메인 하나만 ADMIN이 점검·복구하는 resource, 기본 꺼짐. 관련 unit6/integration4·타입·빌드 PASS, PR CI 대기. 원본 학생 초대 유지.
-
-10-15 [#303](https://github.com/taejunyun1/Tasted_it/pull/303) OPEN: #302 병합·배포 후 첫 운영 수동검사도6경로 status0 실패. 실제 workerd의 fetch this 오류를 네트워크 없는 native fixture로 재현했고 호출 바인딩 수정 후 회귀 PASS. 관련 unit9/integration7·타입·빌드·production audit0, 필수 CI 진행 중. 실메일 PASS·학생 초대 보존, 다음 실제 정기21:47 KST는 별도 PENDING.
