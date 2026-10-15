@@ -4,6 +4,7 @@
 
 ## 지금 열린 이슈
 
+- [#304](https://github.com/taejunyun1/Tasted_it/issues/304) / [PR #305](https://github.com/taejunyun1/Tasted_it/pull/305) 에이전트 자기개선 구현 계획. 담당 Jay/Codex. head `3999931`; 문서6개·상대 링크44개/diff/비밀값 검사 PASS·production audit0, [최종 PR CI](https://github.com/taejunyun1/Tasted_it/actions/runs/38748550855) 네 잡 SUCCESS. 계획 검토 상태이며 구현·실험·배포 HOLD.
 - [#297](https://github.com/taejunyun1/Tasted_it/issues/297) 학생 운영 인수. 담당 Jay/Codex. 별도 ADMIN·A~D 미사용 초대4개·실메일 수신/인증/로그인·RSI native 호출 수정 뒤 관리 수동6경로 PASS·최종 운영 문서 준비 완료. 21:47:07 KST(12:47:07 UTC) 실제 Cron 성공과 21:47:09.271 KST(12:47:09.271 UTC) scheduled 감사6/6 PASS도 확인했다. 원래 초대/좌석8행·전달 파일5개 보존, 한 차례 확인 예약 종료. 실제 학생 참여와 배정은 추적한다.
 - [#290](https://github.com/taejunyun1/Tasted_it/issues/290) 운영 데이터 집계·베타 잔여 게이트. 지정 계정 OAuth·#296 배포·D1 적용·별도 서비스 ADMIN 접근 복구 완료. 실제 운영자/개인정보 설정과 출시 잔여 조건은 유지한다.
 

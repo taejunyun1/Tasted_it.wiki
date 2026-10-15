@@ -16,12 +16,14 @@
 
 15:47 KST(06:47 UTC) 정기는 6개 경로 status0으로 FAIL을 확인했다. #302·#303 수정과 병합 main 배포 후 2026-10-15 16:15:58.898 KST(07:15:58.898 UTC)의 기존 ADMIN 수동 6개 경로 검사는 PASS다. 2026-10-15 21:47:07 KST(12:47:07 UTC) 실제 Cron 이벤트는 성공이며, 21:47:09.271 KST(12:47:09.271 UTC) `rsi-scheduled` 감사도 trigger=scheduled·actor=NULL·ok=true·failed=0, 6/6 PASS다. A~D 초대/좌석8행과 전달 파일5개는 기준선과 동일하며 읽기 점검 rows_written=0이다. 한 차례 후속 확인은 완료하여 예약을 종료했다. 기존 cron·토큰·사진/AI 스위치는 유지했다.
 
+RSI 명칭 보완과 후속 계획: [#304](https://github.com/taejunyun1/Tasted_it/issues/304) / [PR #305](https://github.com/taejunyun1/Tasted_it/pull/305): 기존 정기6경로 PASS의 명칭을 운영 헬스체크로 한정하고 에이전트 절차 수준 RSI 구현 계획을 제안했다. 원인 분석·격리 수정·고정 검증·성공/거절 기록·자기 알고리즘 수정·다음 세대 반영, A0/A1/A2 대조와 F1/F2·두 세대 효과 검증, R1–R6·8개 작업을 정의한다. 문서6개 변경이며 구현/실모델/운영 연결은 HOLD다. 학생 초대와 현재 서비스는 유지한다.
+
 ## 인수와 남은 일
 
 - [#297](https://github.com/taejunyun1/Tasted_it/issues/297): 학생 운영 인수 추적. 별도 운영 ADMIN·A~D 미사용 초대4개·제한 권한·최종 학생 운영 문서 준비 완료. 실제 학생의 성명/참여형태와 첫 주 배정은 담당자가 확인한다.
 - [#290](https://github.com/taejunyun1/Tasted_it/issues/290): 공개 베타·개인정보·운영자 정보와 소유자 GO 잔여 조건. 이번 메일/학생 운영 검증이 출시 GO를 대신하지 않는다.
 - 업로드 AI 검사는 도입 검토안이며 Workers AI·사진 스위치는 유지한다. RSI Stage2의 결과 보존/실패 전달과 Stage3의 기존 ADMIN 수동 6개 경로만 한정 GO, 나머지는 HOLD다.
-- 열린 PR 없음. [main CI](https://github.com/taejunyun1/Tasted_it/actions/runs/38697389884) SUCCESS. 자격증명과 실제 초대 원문은 비공개 로컬 전달물에만 보관한다.
+- 열린 계획 [PR #305](https://github.com/taejunyun1/Tasted_it/pull/305), 최종 head `3999931`의 [최종 PR CI](https://github.com/taejunyun1/Tasted_it/actions/runs/38748550855) 네 잡 SUCCESS. [main CI](https://github.com/taejunyun1/Tasted_it/actions/runs/38697389884) SUCCESS. 자격증명과 실제 초대 원문은 비공개 로컬 전달물에만 보관한다.
 
 ## 위키 목차
 
