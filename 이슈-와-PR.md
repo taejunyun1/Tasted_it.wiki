@@ -102,3 +102,5 @@
 [#297](https://github.com/taejunyun1/Tasted_it/issues/297) OPEN: 운영 가입 발송 FAIL(Resend403). 수신·인증 링크 PASS와 발신 설정 복구 대기. 기존 #299의 fake 전송 격리 시험 결과와 구분한다. main `085d7ee`와 배포는 유지한다.
 
 10-15 [#300](https://github.com/taejunyun1/Tasted_it/pull/300) OPEN: Resend 403의 원문 대신 고정 사유를 보존하는 진단 수정. 관련 unit18·타입·빌드 PASS, 필수 PR CI 대기. 사용자가 추가 지정한 이메일 설정에서 발신 도메인 활성화를 확인했다. 기존 운영 Worker와 학생 A~D 초대는 유지한다.
+
+10-15 #300 MERGED `c69fe75`·진단 배포: 실제 Resend403 사유 `SENDER_DOMAIN_NOT_VERIFIED` 확인. #301 OPEN: 기존 키를 추출하지 않고 배포 지정 도메인 하나만 ADMIN이 점검·복구하는 resource, 기본 꺼짐. 관련 unit6/integration4·타입·빌드 PASS, PR CI 대기. 원본 학생 초대 유지.
