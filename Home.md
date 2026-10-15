@@ -15,6 +15,8 @@
 
 ## 한 줄 상태
 
+10-15 [#300](https://github.com/taejunyun1/Tasted_it/pull/300) OPEN: Resend 403의 원문 대신 고정 사유를 보존하는 진단 수정. 관련 unit18·타입·빌드 PASS, 필수 PR CI 대기. 사용자가 추가 지정한 이메일 설정에서 발신 도메인 활성화를 확인했다. 기존 운영 Worker와 학생 A~D 초대는 유지한다.
+
 **실제 이메일 검증 추가** — 10-15 [#297](https://github.com/taejunyun1/Tasted_it/issues/297): 운영 가입 발송 FAIL(HTTP503 / Resend403), 실제 수신·인증 링크 PENDING. 지정 계정의 발신용 도메인 미구성으로 설정 확인 대기. A~D 원본8행·전달파일5개 보존, main·배포 변경 없음.
 
 추가 인수: [#299](https://github.com/taejunyun1/Tasted_it/pull/299)에서 네 계정의 가입부터 교차 확인까지 격리 시험과 정기 RSI 결과 보존을 검증·배포했다. 이메일 전송은 fake, unit941/integration398와 PR/main CI 각4잡 PASS. 운영 A~D 8행·전달 파일5개와 개별 digest는 보존됐다.
