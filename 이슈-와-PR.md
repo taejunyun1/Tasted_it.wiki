@@ -1,9 +1,10 @@
 # 이슈와 PR
 
-스냅샷: 2026-10-07. `main` = [`a1398fb`](https://github.com/taejunyun1/Tasted_it/commit/a1398fba2e7779d3b0e0f9649ac4a1ba6faa8605). 저장소 Private.
+스냅샷: 2026-10-15. `main` = [`a1398fb`](https://github.com/taejunyun1/Tasted_it/commit/a1398fba2e7779d3b0e0f9649ac4a1ba6faa8605). 저장소 Private.
 
 ## 지금 열린 이슈
 
+- [#295](https://github.com/taejunyun1/Tasted_it/issues/295) 학생 4인 개별 초대와 제한된 작업공간. 담당 Jay. [#296](https://github.com/taejunyun1/Tasted_it/pull/296) 검토·병합과 운영 인수 대기.
 - [#290](https://github.com/taejunyun1/Tasted_it/issues/290) 운영 데이터 집계·베타 잔여 게이트. 담당 TJ/Codex. 지정 운영 계정 접근·추가 OAuth 권한 연결 승인/본인 인증·실제 운영자 정보 확인 대기. 문서 PR #294 병합으로 운영 잔여 조건을 닫지 않는다.
 
 ## 닫힌 이슈
@@ -39,7 +40,7 @@
 
 ## 지금 열린 PR
 
-- 없음
+- [#296](https://github.com/taejunyun1/Tasted_it/pull/296) 학생 개별 초대·배정·분류·QA. 최종 `246dbe7`, [CI](https://github.com/taejunyun1/Tasted_it/actions/runs/38672090551) 네 잡 SUCCESS. 원격 migration·배포·실제 초대 미실행.
 
 ## 최근 병합 PR
 

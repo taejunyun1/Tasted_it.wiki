@@ -7,15 +7,15 @@
 > - 잔여 시계: [`docs/superpowers/plans/2026-08-22-remaining-work-hour-plan.md`](https://github.com/taejunyun1/Tasted_it/blob/main/docs/superpowers/plans/2026-08-22-remaining-work-hour-plan.md) ([#220](https://github.com/taejunyun1/Tasted_it/pull/220) 병합)
 > - 협업 규칙: [`COWORK.md`](https://github.com/taejunyun1/Tasted_it/blob/main/COWORK.md), [`AGENTS.md`](https://github.com/taejunyun1/Tasted_it/blob/main/AGENTS.md)
 
-**스냅샷 시각:** 2026-10-07
+**스냅샷 시각:** 2026-10-15
 
-**`origin/main`:** [`a1398fb`](https://github.com/taejunyun1/Tasted_it/commit/a1398fba2e7779d3b0e0f9649ac4a1ba6faa8605). 아래 Worker는 2026-09-08 배포 기록이며 현재 version은 운영 계정 접근 제한으로 미확인. 기록된 Worker `739a0b2d-d7fb-48ec-92f6-df3e21ea82ef` = [`0562910`](https://github.com/taejunyun1/Tasted_it/commit/0562910). rollback `0c4e5c32-f9f9-4b53-bec8-9fcde781f0c2`.
+**`origin/main`:** [`a1398fb`](https://github.com/taejunyun1/Tasted_it/commit/a1398fba2e7779d3b0e0f9649ac4a1ba6faa8605). 2026-10-15 관리화면 읽기 확인에서 현재 배포 버전은 기존 기록과 일치했다. 신규 배포는 미실행이며 CLI 계정·권한 일치 확인은 남아 있다. 기록된 Worker `739a0b2d-d7fb-48ec-92f6-df3e21ea82ef` = [`0562910`](https://github.com/taejunyun1/Tasted_it/commit/0562910). rollback `0c4e5c32-f9f9-4b53-bec8-9fcde781f0c2`.
 
 **저장소:** [taejunyun1/Tasted_it](https://github.com/taejunyun1/Tasted_it) — **Private**.
 
 ## 한 줄 상태
 
-**코드·진행 기록 병합 완료, 배포·운영 DB 집계는 지정 계정 접근과 추가 권한 연결 대기.** RSI 6시간 cron은 배포 기록상 상태다. 배포 기록 [#289](https://github.com/taejunyun1/Tasted_it/pull/289) 병합. Clock H는 사람 큐. Clock I 대형(E1·`/me`·PBKDF2)는 HOLD.
+**학생 개별 초대·배정·분류·QA [PR #296](https://github.com/taejunyun1/Tasted_it/pull/296) 검토 대기.** 최종 커밋 `246dbe7` [CI](https://github.com/taejunyun1/Tasted_it/actions/runs/38672090551) 네 잡 SUCCESS, 로컬 unit 913 / integration 393 및 데스크톱·모바일 학생 흐름 통과. 운영 migration·배포·실제 초대 발급은 미실행. 기존 출시·개인정보·운영 권한 게이트와 RSI 확장 HOLD를 유지한다.
 
 ## 숫자
 
@@ -23,8 +23,8 @@
 | --- | --- |
 | 저장소 시작 | 2026-08-05 |
 | `main` 최신 | [`a1398fb`](https://github.com/taejunyun1/Tasted_it/commit/a1398fba2e7779d3b0e0f9649ac4a1ba6faa8605) |
-| 열린 PR | 없음 |
-| 열린 이슈 | [#290](https://github.com/taejunyun1/Tasted_it/issues/290) 운영 준비·배포·실제 검증 대기 |
+| 열린 PR | [#296](https://github.com/taejunyun1/Tasted_it/pull/296) 학생 개별 초대·분류·QA 작업공간 |
+| 열린 이슈 | [#290](https://github.com/taejunyun1/Tasted_it/issues/290) 운영 준비, [#295](https://github.com/taejunyun1/Tasted_it/issues/295) 학생 작업공간 |
 | 최신 병합 | [#294](https://github.com/taejunyun1/Tasted_it/pull/294) 구현 완료·배포 대기 기록 정리. [`a1398fb`](https://github.com/taejunyun1/Tasted_it/commit/a1398fba2e7779d3b0e0f9649ac4a1ba6faa8605) |
 | 가시성 | Private. 비로그인 404. Jay write 접속 가능 |
 | `main` 보호 | 없음. Free+Private에서 ruleset 403 |
@@ -32,7 +32,7 @@
 
 ## 지금 막힌 것
 
-1. 추가 OAuth 권한 연결 승인·본인 인증 및 지정 계정 접근 확인 후 배포·라이브 RSI·원격 집계. 16:49 KST 최초 HTML 링크 4개는 전체 DB 수가 아니다.
+1. 10-15 관리화면의 지정 계정·집계 읽기는 확인했으나 CLI 계정·권한 불일치와 운영 실행 승인은 별도다. 새 학생 기능의 PR 검토·병합, migration·배포·라이브 권한 시험과 실제 초대 발급이 남아 있다.
 2. 운영 주체·실제 연락처·처리 위치 및 보존 설정 — 소유자. 라이브 방침·약관은 검토본. 서비스 관리자도 현재 브라우저에서 로그인으로 연결됨.
 3. `main` 보호 — 10-07 보호·ruleset 조회는 Pro 또는 Public 요구 403. Private 유지 시 플랜 결정 필요. 위키 git 갱신은 가능.
 
