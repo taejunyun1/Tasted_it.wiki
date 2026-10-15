@@ -95,3 +95,8 @@
 ## 추가 인수 PR 결과
 
 - [#299](https://github.com/taejunyun1/Tasted_it/pull/299) 병합 `085d7ee`. 격리된 네 계정의 가입부터 교차 확인과 정기 RSI 결과 보존·실패 전달. PR/main CI 각4잡 SUCCESS, Worker427ba8ce 배포·HTTP18/18 PASS. 운영 초대/좌석8행·전달 파일5개·digest 보존. 실제 정기 결과는 #297에서 15:47 KST 실행 뒤 확인한다(15:50 한 차례 후속 예약).
+
+
+## 실제 이메일 전달 추가 확인
+
+[#297](https://github.com/taejunyun1/Tasted_it/issues/297) OPEN: 운영 가입 발송 FAIL(Resend403). 수신·인증 링크 PASS와 발신 설정 복구 대기. 기존 #299의 fake 전송 격리 시험 결과와 구분한다. main `085d7ee`와 배포는 유지한다.
