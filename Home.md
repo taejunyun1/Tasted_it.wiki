@@ -1,5 +1,11 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+## 2026년 10월 19일 학생 과제 배정
+
+2026-10-19 18:07 KST · [#297](https://github.com/taejunyun1/Tasted_it/issues/297): 사용자 지시로 관리 화면에서 첫 과제 12건을 등록한 뒤 A·B 우선으로 총 56건까지 확대했다. A·B 각각 점포 25건+QA 1건, C·D QA 2건씩이며 각 짝이 교차 확인한다. 점포 50개 중복 0, 전부 OPEN. 기존 초대4개·좌석·원래 전달 파일은 동일하다. 실제 학생 수락·제출·확인은 아직 0이며 배정 완료를 참여 실적으로 보지 않는다. 코드·배포 변경 없음(main cf1f406).
+
+A·B는 첫 점포3건과 QA부터 제출하고 잔여22건을 진행한다. 매일18시 읽기 확인은 의미 있는 변화·필요 조치만 알린다.
+
 이 위키는 진행 스냅샷이다. 승인 원본은 병합 PR과 저장소 운영 문서이며 실제 운영 관찰과 구분한다.
 
 - 승인 SSOT: [병합 PR](https://github.com/taejunyun1/Tasted_it/pulls?q=is%3Apr+is%3Amerged)
@@ -20,7 +26,7 @@ RSI 명칭 보완과 후속 계획: [#304](https://github.com/taejunyun1/Tasted_
 
 ## 인수와 남은 일
 
-- [#297](https://github.com/taejunyun1/Tasted_it/issues/297): 학생 운영 인수 추적. 별도 운영 ADMIN·A~D 미사용 초대4개·제한 권한·최종 학생 운영 문서 준비 완료. 실제 학생의 성명/참여형태와 첫 주 배정은 담당자가 확인한다.
+- [#297](https://github.com/taejunyun1/Tasted_it/issues/297): 학생 운영 인수 추적. 별도 운영 ADMIN·A~D 미사용 초대4개·제한 권한·최종 학생 운영 문서 준비 완료. 첫 주 56건 배정은 완료했고, 실제 학생의 참여형태·수락·첫 결과는 담당자가 확인한다.
 - [#290](https://github.com/taejunyun1/Tasted_it/issues/290): 공개 베타·개인정보·운영자 정보와 소유자 GO 잔여 조건. 이번 메일/학생 운영 검증이 출시 GO를 대신하지 않는다.
 - 업로드 AI 검사는 도입 검토안이며 Workers AI·사진 스위치는 유지한다. RSI Stage2의 결과 보존/실패 전달과 Stage3의 기존 ADMIN 수동 6개 경로만 한정 GO, 나머지는 HOLD다.
 - 열린 계획 [PR #305](https://github.com/taejunyun1/Tasted_it/pull/305), 최종 head `3999931`의 [최종 PR CI](https://github.com/taejunyun1/Tasted_it/actions/runs/38748550855) 네 잡 SUCCESS. [main CI](https://github.com/taejunyun1/Tasted_it/actions/runs/38697389884) SUCCESS. 자격증명과 실제 초대 원문은 비공개 로컬 전달물에만 보관한다.
