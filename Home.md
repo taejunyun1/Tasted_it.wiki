@@ -61,3 +61,6 @@ RSI 명칭 보완과 후속 계획: [#304](https://github.com/taejunyun1/Tasted_
 
 
 2026-10-20 · #309: 초대 수락 중 세션 소실 시 내부 .data 주소를 로그인 복귀 경로로 쓰는 결함을 운영 합성 POST와 브라우저로 재현. 수정 검증 중.
+
+
+2026-10-20 · #309 / PR #310 (`7dccb15`): 초대 수락 도중 세션 소실 시 화면 복귀 수정. unit 963 / integration 411 / Chromium·WebKit 4건 통과, CI 대기.
