@@ -203,3 +203,5 @@
 - 2026-10-23 #327 / [PR #328](https://github.com/taejunyun1/Tasted_it/pull/328): 중간 회계 head8d709f4 필수CI4잡 SUCCESS. 공통 core·승격·두 세대 actual 수용·최종리뷰·최종headCI는 별도 진행 중이며 아직 병합하지 않음.
 
 - 2026-10-23 #327 / [PR #328](https://github.com/taejunyun1/Tasted_it/pull/328): 공통 실제 repair core d07803b 독립 명세·품질 승인(C0/I0/M0). 전체1493통과/51skip(a985), 최종집중51통과/5skip·타입(d078). 원본manifest 보존, 새headCI대기·promotion 구현 시작. 실모델/운영/학생 변경0.
+
+- 2026-10-23 #327 / [PR #328](https://github.com/taejunyun1/Tasted_it/pull/328): 공통 core head `d07803b`의 필수 CI 4잡 모두 SUCCESS(39804992950). 승격·두 세대 실제 기전 검증·최종 리뷰는 진행 중이며 R4 병합/실모델 효과/운영 연결은 미완료.

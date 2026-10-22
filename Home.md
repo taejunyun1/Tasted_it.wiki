@@ -1,6 +1,6 @@
 # Re:Taste (Tasted_it) 진행 현황
 
-현재(2026-10-23): main `e075ca6` — R1~R3 병합·main CI 4잡 통과. [PR #328](https://github.com/taejunyun1/Tasted_it/pull/328) R4 초안: 회계·공통 core 승인, 승격/복원 구현 중. R5 실모델 효과·R6 운영 연결 미완료. 학생 감시·메일은 중지 유지.
+현재(2026-10-23): main `e075ca6` — R1~R3 병합·main CI 4잡 통과. [PR #328](https://github.com/taejunyun1/Tasted_it/pull/328) R4 초안: 회계·공통 core 승인, 승격/복원 구현 중. R5 실모델 효과·R6 운영 연결 미완료. 학생 감시·메일은 중지 유지. 공통 core 중간 head `d07803b` CI 4잡 통과.
 
 2026-10-22 · [#323](https://github.com/taejunyun1/Tasted_it/issues/323) native `5644efb` fix round1 독립 재검토 I1/I2 해제. 양 pipe EOF·현재 이미지 사례별 실행/자원/정리 검증 및 unit1387·타입/build PASS. 원본 실패·수정 대조군은 별도 보존, 과거 timeout 원인 UNKNOWN 유지. 다음은 합성 broker 응답·controller; R3 전체 PR/병합·운영 효과는 아직 미완료.
 
