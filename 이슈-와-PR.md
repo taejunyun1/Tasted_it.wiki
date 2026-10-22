@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-10-22 · [#323](https://github.com/taejunyun1/Tasted_it/issues/323) native `5644efb` fix round1 독립 재검토 I1/I2 해제. 양 pipe EOF·현재 이미지 사례별 실행/자원/정리 검증 및 unit1387·타입/build PASS. 원본 실패·수정 대조군은 별도 보존, 과거 timeout 원인 UNKNOWN 유지. 다음은 합성 broker 응답·controller; R3 전체 PR/병합·운영 효과는 아직 미완료.
+
 2026-10-22 · [#323](https://github.com/taejunyun1/Tasted_it/issues/323) R3 native `9d42306` 로컬 체크포인트: unit1375·타입/build PASS, 실제 전체 검사는 cleanup 시간초과로 BLOCKED. 별도32건 원인 수집에서 실패 미재현, 원인 UNKNOWN 유지. 추가 실행 중지·독립 task 리뷰 중이며 controller/PR/병합·실모델/운영 연결은 미완료.
 
 2026-10-22 · [#323](https://github.com/taejunyun1/Tasted_it/issues/323) native 후보의 실제 API·로그 우회 반례 차단 및 RED→GREEN/무수정 경로 확인. 최종 캠페인의 cleanup 불확실성은 성공으로 세지 않고 보존했으며, 제한 변경 없이 실패 단계 진단과 검증을 진행한다. Task3 독립 리뷰·controller·R3 PR은 대기; 실모델/운영/학생 변경 없음.
