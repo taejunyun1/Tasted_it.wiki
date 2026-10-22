@@ -1,6 +1,6 @@
 # 이슈와 PR
 
-2026-10-22 · [#319](https://github.com/taejunyun1/Tasted_it/issues/319) / [Draft PR #320](https://github.com/taejunyun1/Tasted_it/pull/320): 계획 #305의 R1 사건 계약 `66976e1`, unit1066/타입 PASS·독립 검토 중. 로컬 기록·조회 구현 예정. 합성 자료만 사용하며 실모델·운영 연결은 후속 단계.
+2026-10-22 · [#319](https://github.com/taejunyun1/Tasted_it/issues/319) 닫힘 / [PR #320](https://github.com/taejunyun1/Tasted_it/pull/320) 병합 `b489b66`: 계획 #305의 R1 사건·계보, 로컬 원장/예약 예산, 승인 기억 조회 구현. unit1106·신규129·타입·최종 PR CI4잡 PASS, 독립 전체 리뷰 PASS. 운영자 종료/복구 분리 보완 완료. 운영 배포·실모델·학생 변경 없음. 다음은 R2 고정 평가기이며 R2–R6은 별도 범위. 기존 개발 의존성 감사35건(prod0)은 PR에 기록.
 
 2026-10-20 · #317 / PR #318 병합 `027516a`·배포 완료. Cloudflare 저장 로그100%와 비실시간 사후 조회 확인, CI4잡·운영 자검6/6 PASS. 기존 초대·56과제 보존. 정기 감시/로컬 수집 중지 유지, 현재 플랜 보관7일.
 
