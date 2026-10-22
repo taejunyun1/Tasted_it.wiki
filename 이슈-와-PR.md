@@ -205,3 +205,5 @@
 - 2026-10-23 #327 / [PR #328](https://github.com/taejunyun1/Tasted_it/pull/328): 공통 실제 repair core d07803b 독립 명세·품질 승인(C0/I0/M0). 전체1493통과/51skip(a985), 최종집중51통과/5skip·타입(d078). 원본manifest 보존, 새headCI대기·promotion 구현 시작. 실모델/운영/학생 변경0.
 
 - 2026-10-23 #327 / [PR #328](https://github.com/taejunyun1/Tasted_it/pull/328): 공통 core head `d07803b`의 필수 CI 4잡 모두 SUCCESS(39804992950). 승격·두 세대 실제 기전 검증·최종 리뷰는 진행 중이며 R4 병합/실모델 효과/운영 연결은 미완료.
+
+- 2026-10-23 #327 / [PR #328](https://github.com/taejunyun1/Tasted_it/pull/328): 승격 구현 `bff1c25` 집중45·형 검사 통과. 독립 리뷰 C0/I1/M0: 기존 blob 재수용 시 file/directory fsync 누락을 찾아 fix round1 진행. 실제 두 세대 기전·최종 리뷰/병합 대기, 실모델·운영 변경0.
