@@ -185,3 +185,5 @@
 - 2026-10-22 · #323: bounded 합성 응답 fixture `0ddda034` 독립 spec/quality 리뷰 통과, focused99/전체unit1418/typecheck/build PASS. 다음 controller 5파일 순차 구현 중; 실제 모델·운영·학생 변경0, R3 PR/병합은 미완료.
 
 - 2026-10-22 · #323: 합성 복구 controller `4f7bac0` 구현, 최종 실제 격리 PR_READY 흐름/집중15/typecheck PASS. 전체unit1430/build와 확장실행17은 앞선 검증으로 구분; task 독립 리뷰 진행 중. 실제 모델·운영 변경0, PR/병합 미완료.
+
+- 2026-10-22 · #323 controller task 리뷰 `4f7bac0`: Important3건으로 수정 필요. 미검증 manifest 차단 분류·NO_CHANGE 종료와 stop 일관성·receiver 원인 판정을 같은 5파일 fix round1에서 보강한다. 기존 실제 실행 결과는 보존, PR/병합 대기.
