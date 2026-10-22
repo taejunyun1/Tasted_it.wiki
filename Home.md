@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-10-22 · [#323](https://github.com/taejunyun1/Tasted_it/issues/323) R3 `2db9c84`: 공통 container backend 추출·독립 리뷰 PASS, unit1304·타입/build·실제 격리 회귀 통과. 모의 응답 오류 분류의 작은 호환성 차이는 최종 검토에 기록. 기존 Node 제약 보존, 별도 native 실행기 구현 재개. 실제 native 이미지/실모델/운영 성공은 후속 gate; dev 감사35건 유지.
+
 2026-10-22 · [#323](https://github.com/taejunyun1/Tasted_it/issues/323) R3 `f8dfc17`: 격리/broker 및 공통 oracle 추출 task 리뷰 PASS. oracle68·기존 native 포함98·전체1259·타입/build PASS. 다음은 실제 후보 source를 별도 컨테이너/workerd에서 실행하는 단계; pure grade만으로 실행/복구 증명 불가. 실모델·운영·학생 변경 없음, dev 감사35건(prod0) 유지.
 
 2026-10-22 · [#323](https://github.com/taejunyun1/Tasted_it/issues/323) R3 격리·합성 broker `cd4871c`: unit1191·실제 Docker/native69·타입/build 통과, 독립 task 리뷰 중. local Unix 대상 고정·자원/파일/네트워크 차단·PID1 수명 제한·모호한 사용량 전체 예약 보존 검증. 기존 dev 감사35건(prod0) 유지. 실모델·운영 복구·자기개선 효과는 아직 미확인.
