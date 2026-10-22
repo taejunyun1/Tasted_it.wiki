@@ -217,3 +217,5 @@
 - 2026-10-23 · #329: bounded transport/native 진단 `acf4758` 구현, 집중151·타입/build PASS; 전체unit1477/51skip(타입 전용 수정 전, emit JS 동일). 독립 명세·품질 리뷰 중, 실제 실행0·R4 수용 HOLD 유지.
 
 - 2026-10-23 · #329 / [PR #330](https://github.com/taejunyun1/Tasted_it/pull/330) 초안: transport 진단 `7109495` Important2 수정·scoped 재검토 해제(새 C0/I0/M0), focused154/타입 PASS. CI39819504587 진행, 독립 opt-in·입력/외곽감독 준비 중이며 actual0. R4 #328 HOLD·기존 실패/한도 유지.
+
+- 2026-10-23 · #329 / [PR #330](https://github.com/taejunyun1/Tasted_it/pull/330): 고정 checkpoint `e232f37`의 한정 진단1회 CONTROL_OBSERVED(3컨테이너/19명령/6요청·EOF·정리 확인, NO_CHANGE 대조군). 과거 timeout 미재현·원인 UNKNOWN. 최종 task/branch 리뷰·최종 CI·병합 대기; PR330 완료 뒤 대기하며 R4 후속0.
