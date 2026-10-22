@@ -145,3 +145,5 @@ RSI 명칭 보완과 후속 계획: [#304](https://github.com/taejunyun1/Tasted_
 - 2026-10-22 #327: R3 병합 e075ca6의 main CI 4잡 성공 확인. R4 사전 계약 확정·순차 구현 시작(동일 원장 목적 분리/세대별 공유 한도, 로컬 가짜 모델만).
 
 - 2026-10-23 [PR #328](https://github.com/taejunyun1/Tasted_it/pull/328) 초안 / #327: R4 회계 계약8d709f4 독립 리뷰 승인, 집중126·전체1478 통과/51skip·타입 통과. 공통 실제 repair core 구현 중; 두 세대 actual 검증·최종리뷰·CI·병합은 미완료. 로컬 fake만.
+
+- 2026-10-23 #327 / [PR #328](https://github.com/taejunyun1/Tasted_it/pull/328): 중간 회계 head8d709f4 필수CI4잡 SUCCESS. 공통 core·승격·두 세대 actual 수용·최종리뷰·최종headCI는 별도 진행 중이며 아직 병합하지 않음.
