@@ -221,3 +221,5 @@
 - 2026-10-23 · #329 / [PR #330](https://github.com/taejunyun1/Tasted_it/pull/330): 고정 checkpoint `e232f37`의 한정 진단1회 CONTROL_OBSERVED(3컨테이너/19명령/6요청·EOF·정리 확인, NO_CHANGE 대조군). 과거 timeout 미재현·원인 UNKNOWN. 최종 task/branch 리뷰·최종 CI·병합 대기; PR330 완료 뒤 대기하며 R4 후속0.
 
 - 2026-10-23 · #329 / [PR #330](https://github.com/taejunyun1/Tasted_it/pull/330): `947c81e` CI4잡 PASS. 최종 리뷰 Important1(host read-pipe 오류의 close0 성공 경로) 확인, 기존 UNAVAILABLE 실패 차단의 단일 수정 wave 진행. 실제1회는 수정 전 checkpoint 증거로 보존·재실행0. 수정 후 scoped 재검토·최종HEAD CI4·병합 뒤 대기; R4 HOLD.
+
+- 2026-10-23 · #329 / [PR #330](https://github.com/taejunyun1/Tasted_it/pull/330): `76b7251` read-pipe 오류 실패 차단 보완·focused163/47skip·형 검사 PASS, 최종 scoped 리뷰 I1 ADDRESSED/신규 C0I0M0. 정확HEAD CI39829966822 3잡 PASS·브라우저 설치 대기. 수정 전 actual은 별도 보존·추가0; 최종 CI·병합 후 대기/R4 HOLD.
