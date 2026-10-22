@@ -1,6 +1,6 @@
 # Re:Taste (Tasted_it) 진행 현황
 
-현재(2026-10-23): main `e075ca6` — R1~R3 병합·main CI 4잡 통과. [PR #328](https://github.com/taejunyun1/Tasted_it/pull/328) R4 초안: 회계 계약 승인, 공통 실행 경로 구현 중. R5 실모델 효과·R6 운영 연결 미완료. 학생 감시·메일은 중지 유지.
+현재(2026-10-23): main `e075ca6` — R1~R3 병합·main CI 4잡 통과. [PR #328](https://github.com/taejunyun1/Tasted_it/pull/328) R4 초안: 회계·공통 core 승인, 승격/복원 구현 중. R5 실모델 효과·R6 운영 연결 미완료. 학생 감시·메일은 중지 유지.
 
 2026-10-22 · [#323](https://github.com/taejunyun1/Tasted_it/issues/323) native `5644efb` fix round1 독립 재검토 I1/I2 해제. 양 pipe EOF·현재 이미지 사례별 실행/자원/정리 검증 및 unit1387·타입/build PASS. 원본 실패·수정 대조군은 별도 보존, 과거 timeout 원인 UNKNOWN 유지. 다음은 합성 broker 응답·controller; R3 전체 PR/병합·운영 효과는 아직 미완료.
 
@@ -147,3 +147,5 @@ RSI 명칭 보완과 후속 계획: [#304](https://github.com/taejunyun1/Tasted_
 - 2026-10-23 [PR #328](https://github.com/taejunyun1/Tasted_it/pull/328) 초안 / #327: R4 회계 계약8d709f4 독립 리뷰 승인, 집중126·전체1478 통과/51skip·타입 통과. 공통 실제 repair core 구현 중; 두 세대 actual 검증·최종리뷰·CI·병합은 미완료. 로컬 fake만.
 
 - 2026-10-23 #327 / [PR #328](https://github.com/taejunyun1/Tasted_it/pull/328): 중간 회계 head8d709f4 필수CI4잡 SUCCESS. 공통 core·승격·두 세대 actual 수용·최종리뷰·최종headCI는 별도 진행 중이며 아직 병합하지 않음.
+
+- 2026-10-23 #327 / [PR #328](https://github.com/taejunyun1/Tasted_it/pull/328): 공통 실제 repair core d07803b 독립 명세·품질 승인(C0/I0/M0). 전체1493통과/51skip(a985), 최종집중51통과/5skip·타입(d078). 원본manifest 보존, 새headCI대기·promotion 구현 시작. 실모델/운영/학생 변경0.
