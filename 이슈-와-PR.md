@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-10-22 · [#323](https://github.com/taejunyun1/Tasted_it/issues/323) native 시작 실패 원인 확인: 경량 이미지에 시스템 CA가 없어 TLS 초기화가 실패했다. 고정 Node 내장 공개 CA145개 보완 후 같은 두 시작·종료 대조 검증 통과(후보 실행0). 날짜/flags/격리·한도는 동일하며 실제 후보·로그 거절·전체 회귀 검증은 계속한다. 운영/학생/실모델 변경 없음.
+
 2026-10-22 · [PR #325](https://github.com/taejunyun1/Tasted_it/pull/325) 병합 `741e919` / #324 닫힘: exact-date 개발 runtime pin·unit1137/Workers integration430·독립 최종 리뷰·필수 CI4잡 PASS. 병합 main CI39736474205도 4잡 SUCCESS. #323은 최신 main 반영·새 native 이미지/실측 재개. 운영 배포/학생/실모델 변경 없음.
 
 2026-10-22 · [PR #325](https://github.com/taejunyun1/Tasted_it/pull/325) 공개: 개발용 workerd1.20261022.1 pin·정확한 목표일08-05 검증. focused32/unit1137/Workers integration430·타입/build·task 리뷰 통과, 최종 리뷰·최종 head CI 확인 중. 운영 배포/학생/실모델 변경 없음; 병합 후 #323 native 이미지 재준비.
