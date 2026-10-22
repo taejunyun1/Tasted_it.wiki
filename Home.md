@@ -1,6 +1,6 @@
 # Re:Taste (Tasted_it) 진행 현황
 
-현재(2026-10-23): [PR #330](https://github.com/taejunyun1/Tasted_it/pull/330) 병합 main `d361cf9` / #329 닫힘. 최종 리뷰·feature CI4 통과, 병합 후 CI39832761839 확인 중. 자료·Archive 보존/기본 main 정리 완료. 사용자 지시로 R4 [PR #328](https://github.com/taejunyun1/Tasted_it/pull/328) HOLD·후속0, 학생 감시·메일 중지 유지. 과거 시간초과 원인 UNKNOWN.
+현재(2026-10-23): [PR #330](https://github.com/taejunyun1/Tasted_it/pull/330) 병합 main `d361cf9` / #329 닫힘. 최종 리뷰·feature/main CI 각각4잡 통과, 자료·Archive 보존과 기본 main 정리 완료. 사용자 요청대로 대기. R4 [PR #328](https://github.com/taejunyun1/Tasted_it/pull/328) HOLD·후속0, 과거 시간초과 원인 UNKNOWN, 학생 감시·메일 중지 유지.
 
 2026-10-22 · [#323](https://github.com/taejunyun1/Tasted_it/issues/323) native `5644efb` fix round1 독립 재검토 I1/I2 해제. 양 pipe EOF·현재 이미지 사례별 실행/자원/정리 검증 및 unit1387·타입/build PASS. 원본 실패·수정 대조군은 별도 보존, 과거 timeout 원인 UNKNOWN 유지. 다음은 합성 broker 응답·controller; R3 전체 PR/병합·운영 효과는 아직 미완료.
 
@@ -157,3 +157,5 @@ RSI 명칭 보완과 후속 계획: [#304](https://github.com/taejunyun1/Tasted_
 - 2026-10-23 · #329 / [PR #330](https://github.com/taejunyun1/Tasted_it/pull/330): `76b7251` read-pipe 오류 실패 차단 보완·focused163/47skip·형 검사 PASS, 최종 scoped 리뷰 I1 ADDRESSED/신규 C0I0M0. 정확HEAD CI39829966822 3잡 PASS·브라우저 설치 대기. 수정 전 actual은 별도 보존·추가0; 최종 CI·병합 후 대기/R4 HOLD.
 
 - 2026-10-23 · [PR #330](https://github.com/taejunyun1/Tasted_it/pull/330) squash 병합 `d361cf9` / #329 닫힘. read-pipe 실패 차단·최종 리뷰 신규0·정확HEAD CI4 PASS. 자료 비공개 보존·로컬 Archive·작업공간 정리 완료, main CI39832761839 확인 중. 수정 전 단일 actual·과거 UNKNOWN을 보존하며 R4 후속은 시작하지 않고 완료 후 대기.
+
+- 2026-10-23 · [PR #330](https://github.com/taejunyun1/Tasted_it/pull/330) 병합 `d361cf9`: feature CI39829966822와 main CI39832761839 모두4잡 COMPLETED/SUCCESS. 최종 I1 수정·scoped 리뷰 통과, 자료·로컬 Archive 보존 및 기본 main 정리 완료. 요청대로 이 단계에서 대기; R4 #328 HOLD·새 actual/운영 배포/학생 감시 재개0, 과거 원인 UNKNOWN 유지.
