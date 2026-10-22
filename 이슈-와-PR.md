@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-10-22 · [#323](https://github.com/taejunyun1/Tasted_it/issues/323) native 후보의 실제 API·로그 우회 반례 차단 및 RED→GREEN/무수정 경로 확인. 최종 캠페인의 cleanup 불확실성은 성공으로 세지 않고 보존했으며, 제한 변경 없이 실패 단계 진단과 검증을 진행한다. Task3 독립 리뷰·controller·R3 PR은 대기; 실모델/운영/학생 변경 없음.
+
 2026-10-22 · [#323](https://github.com/taejunyun1/Tasted_it/issues/323) native 시작 실패 원인 확인: 경량 이미지에 시스템 CA가 없어 TLS 초기화가 실패했다. 고정 Node 내장 공개 CA145개 보완 후 같은 두 시작·종료 대조 검증 통과(후보 실행0). 날짜/flags/격리·한도는 동일하며 실제 후보·로그 거절·전체 회귀 검증은 계속한다. 운영/학생/실모델 변경 없음.
 
 2026-10-22 · [PR #325](https://github.com/taejunyun1/Tasted_it/pull/325) 병합 `741e919` / #324 닫힘: exact-date 개발 runtime pin·unit1137/Workers integration430·독립 최종 리뷰·필수 CI4잡 PASS. 병합 main CI39736474205도 4잡 SUCCESS. #323은 최신 main 반영·새 native 이미지/실측 재개. 운영 배포/학생/실모델 변경 없음.
