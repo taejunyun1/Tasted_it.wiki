@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-10-22 · [#321](https://github.com/taejunyun1/Tasted_it/issues/321) / [PR #322](https://github.com/taejunyun1/Tasted_it/pull/322) R2 고정 native 평가기: 실제 workerd RED/GREEN·거짓 PASS 거절·split 검증. focused30/unit1135/타입/build/task review PASS, 최종 리뷰·CI 확인 중. 로컬 합성 한정, 임의 후보 실행·실모델·운영·학생 변경 없음.
+
 2026-10-22 · [PR #305](https://github.com/taejunyun1/Tasted_it/pull/305) 설계 채택 병합 `18c88ae`: 문서6개·독립 리뷰·필수 CI4잡 통과. R1 #320 병합 후 main CI도 최종 PASS(합성 seed SQLITE_BUSY 재실행). [#321](https://github.com/taejunyun1/Tasted_it/issues/321) R2 고정 native 평가기 구현 중. R2–R6의 실제 복구·자기개선·실모델·운영 검증은 단계별 증거가 필요하며 아직 완료 아님.
 
 2026-10-22 · 설계 [PR #305](https://github.com/taejunyun1/Tasted_it/pull/305) 최신 main 동기화·문서 독립 리뷰 통과, CI 확인 중. R1 병합 후 smoke 1건은 합성 로컬 DB seed SQLITE_BUSY이며 재검사 중. [#321](https://github.com/taejunyun1/Tasted_it/issues/321) R2 고정 native 평가기 범위·담당 등록. 사용자 요청에 따라 단계별 구현·검증·병합을 계속한다. 운영/실모델/학생 변경 없음.
