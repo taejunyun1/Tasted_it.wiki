@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-10-22 · 설계 [PR #305](https://github.com/taejunyun1/Tasted_it/pull/305) 최신 main 동기화·문서 독립 리뷰 통과, CI 확인 중. R1 병합 후 smoke 1건은 합성 로컬 DB seed SQLITE_BUSY이며 재검사 중. [#321](https://github.com/taejunyun1/Tasted_it/issues/321) R2 고정 native 평가기 범위·담당 등록. 사용자 요청에 따라 단계별 구현·검증·병합을 계속한다. 운영/실모델/학생 변경 없음.
+
 2026-10-22 · [#319](https://github.com/taejunyun1/Tasted_it/issues/319) 닫힘 / [PR #320](https://github.com/taejunyun1/Tasted_it/pull/320) 병합 `b489b66`: 계획 #305의 R1 사건·계보, 로컬 원장/예약 예산, 승인 기억 조회 구현. unit1106·신규129·타입·최종 PR CI4잡 PASS, 독립 전체 리뷰 PASS. 운영자 종료/복구 분리 보완 완료. 운영 배포·실모델·학생 변경 없음. 다음은 R2 고정 평가기이며 R2–R6은 별도 범위. 기존 개발 의존성 감사35건(prod0)은 PR에 기록.
 
 2026-10-20 · #317 / PR #318 병합 `027516a`·배포 완료. Cloudflare 저장 로그100%와 비실시간 사후 조회 확인, CI4잡·운영 자검6/6 PASS. 기존 초대·56과제 보존. 정기 감시/로컬 수집 중지 유지, 현재 플랜 보관7일.
