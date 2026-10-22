@@ -135,3 +135,5 @@ RSI 명칭 보완과 후속 계획: [#304](https://github.com/taejunyun1/Tasted_
 - 2026-10-22 · #323 / PR #326: controller fix `b00239e` 지적3건 재검토 해제, 최종 실제 격리 흐름/집중33/typecheck/build PASS. 이력 포함 head `40071ac`에서 R3 전체 최종 리뷰·필수4CI 진행; 실모델·운영 성공 주장 없음.
 
 - 2026-10-22 · #323 / PR #326: R3 최종 리뷰 Critical0/Important0, 문서 Minor1 수정 `1d35a73` scoped 재검토 해제. 이전 head `40071ac` 필수4CI 모두 성공; 최종 head4CI 대기 후 병합 예정. 기존 실패/UNKNOWN·실제/합성 구분을 보존한다.
+
+- 2026-10-22 · #323 / PR #326 병합 `e075ca666db40a08de1387bdc67fa2a19b2bcc5d`: R3 로컬 격리·fake broker·합성 복구 완료, task/전체 리뷰 및 최종4CI 통과. main CI `39795420619` 대기. 원격 feature 삭제·로컬 Archive/자료 보존·작업공간 정리 완료. R4–R6 후속, 실모델/운영 효과 미확인.
