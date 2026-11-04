@@ -1,6 +1,6 @@
 # Re:Taste (Tasted_it) 진행 현황
 
-현재(2026-11-04): R4 [PR #328](https://github.com/taejunyun1/Tasted_it/pull/328)에 두 세대 감독기·fresh open·승격/rollback 회계·bounded 실패 telemetry와 두 번째 actual 진단 BLOCKED를 반영한 `7d6133c` 푸시(8커밋). 두 실제 흐름 모두 BLOCKED·승격0으로 actual 수용 HOLD, 최종 head CI·근본원인 조율(#327) 대기. 학생 감시·메일 중지 유지.
+현재(2026-11-04): R4 [PR #328](https://github.com/taejunyun1/Tasted_it/pull/328) **병합 완료** `d690b3d` — 두 세대 감독기·fresh open·승격/rollback 회계·bounded 실패 telemetry. 실제 블로커 2건 해소(죽은 docker context → colima, root-gate FP 경계 → #334 `433589f`) 후 opt-in actual **COMPLETED/TWO_GENERATIONS_PROMOTED**. CF Sandbox lab worker 별도 배포(REMOTE 증거는 lab 전용, #331). 학생 감시·메일 중지 유지.
 
 2026-10-22 · [#323](https://github.com/taejunyun1/Tasted_it/issues/323) native `5644efb` fix round1 독립 재검토 I1/I2 해제. 양 pipe EOF·현재 이미지 사례별 실행/자원/정리 검증 및 unit1387·타입/build PASS. 원본 실패·수정 대조군은 별도 보존, 과거 timeout 원인 UNKNOWN 유지. 다음은 합성 broker 응답·controller; R3 전체 PR/병합·운영 효과는 아직 미완료.
 

@@ -236,3 +236,5 @@
 
 - 2026-11-04 · [#331](https://github.com/taejunyun1/Tasted_it/issues/331) 종결 / [PR #332](https://github.com/taejunyun1/Tasted_it/pull/332) `8fe631f`·[PR #333](https://github.com/taejunyun1/Tasted_it/pull/333) `24acb66` 병합: CF Sandbox lab 백엔드 승인+구현+라이브 검증 완료. lab worker `retaste-rsi-sandbox` 배포(버전 `3b381e83`), 무토큰404/유효요청200 실제 컨테이너 실행 확인, `RSI_LAB_TOKEN` secret 설정(값 비공개). Workers Paid 기존 구독으로 유료 전환 불필요. REMOTE evidence는 DOCKER_CLI custody 불합격 설계로 실행 경로 미연결 — custody 정책은 R4 병합 후 별도 단위.
 - 2026-11-04 · [PR #328](https://github.com/taejunyun1/Tasted_it/pull/328) CI 블로커 해소: 근본원인은 Actions 장애가 아니라 `docs/main-change-history.md`의 main 충돌로 병합 ref 계산 불가 → pull_request 미dispatch. 충돌 해소 merge `c01a606`으로 CI `41850476203` SUCCESS. R4 actual 수용 판정·리뷰는 #327 절차대로.
+
+- 2026-11-04 · 종결 #327(R4 수용 조율·actual COMPLETED)·#334(root-gate FP 버그) · 병합 #328 `d690b3d` · #331 REMOTE custody=lab 전용 결정
