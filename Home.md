@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-13 · [#354](https://github.com/taejunyun1/Tasted_it/issues/354) 12/10 내부 검수·실증 준비 SSOT/검수원장 작성. 선행 [PR #356](https://github.com/taejunyun1/Tasted_it/pull/356) 지도 조건보존·[PR #361](https://github.com/taejunyun1/Tasted_it/pull/361) 운영 Zod 패치 리뷰·CI 진행. [#357](https://github.com/taejunyun1/Tasted_it/issues/357) R4 현재 artifact mismatch 수정/검증 중. [#359](https://github.com/taejunyun1/Tasted_it/issues/359) 리뷰어 공개계약·[#360](https://github.com/taejunyun1/Tasted_it/issues/360) 정책 결정 추적. 운영 배포 없음.
+
 2026-11-13 · [#354](https://github.com/taejunyun1/Tasted_it/issues/354): CST 원문 기준 12/10 상세 일정·요구사항/검수 SSOT 작성 중. 기준 소스 `471a3eb`. #328은 `d690b3d` 병합 확인; 현재 R4 집중 회귀116 PASS/실제 두 세대 재검증 진행. 원문 미확정 정책·콘텐츠·실증 인원은 결정 대기. 운영 변경 없음.
 
 현재(2026-11-04): R4 [PR #328](https://github.com/taejunyun1/Tasted_it/pull/328) **병합 완료** `d690b3d` — 두 세대 감독기·fresh open·승격/rollback 회계·bounded 실패 telemetry. 실제 블로커 2건 해소(죽은 docker context → colima, root-gate FP 경계 → #334 `433589f`) 후 opt-in actual **COMPLETED/TWO_GENERATIONS_PROMOTED**. CF Sandbox lab worker 별도 배포(REMOTE 증거는 lab 전용, #331). 학생 감시·메일 중지 유지.
