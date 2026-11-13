@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-13 후속 · [PR #366](https://github.com/taejunyun1/Tasted_it/pull/366) 정책 `8431113`, [#367/PR #369](https://github.com/taejunyun1/Tasted_it/pull/369) 공개 반응취소 `a01e6e8` 병합·각최종4CI/독립리뷰 성공. #359 backend/검수UI, #368 guest저장/승계 구현중. #370 상세정정 대상연결 준비. 운영 배포·원격D1/실제메일 변경 없음, #360 실제 사실 입력 OPEN.
+
 2026-11-13 후속 · #359/#360 재개: [PR #366](https://github.com/taejunyun1/Tasted_it/pull/366) CST 승인·권리/출처·DEC 구현정책 검토/CI. backend(새0040)→reviewer/admin UI 순서, W03 [#367](https://github.com/taejunyun1/Tasted_it/issues/367) 추천취소·W04 guest 저장/승계 분리 구현 준비. 실제 개인정보/계약/실증 사실은 OPEN, 운영 배포/원격D1 변경 없음.
 
 현재(2026-11-13): snapshot `ce841c1`. [PR #363](https://github.com/taejunyun1/Tasted_it/pull/363) 병합으로 [12/10 내부검수·실증준비 SSOT](https://github.com/taejunyun1/Tasted_it/blob/main/docs/plans/2026-11-13-cst-service-ssot.md) 지정. R4 #362 `2bf0f48` 실제두세대 PROMOTED·필수4CI/병합mainCI 성공. 지도 #356·운영Zod #361 선행 병합. P0: 리뷰어 승인·권리/직접사진 gate #359와 정책결정 #360. 운영 배포·실제 실증은 별도.
