@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-13 · [PR #373](https://github.com/taejunyun1/Tasted_it/pull/373) auth href `75a462d`, [#377/PR #379](https://github.com/taejunyun1/Tasted_it/pull/379) guest 설명 `96996a8`, [#375/PR #378](https://github.com/taejunyun1/Tasted_it/pull/378) 합성 local D1 복원 `a34ce5a` 최종4CI/독립리뷰 후 병합. 복원67table/156row schema/data 일치(0040후 재검증 예정). #380/PR381 응답 유실 안내 검토, #359 최종 경합 회귀/검수UI 대기. 운영/원격/실제메일 없음.
+
 2026-11-13 · 상세 정정 연결 [PR #374](https://github.com/taejunyun1/Tasted_it/pull/374) `3a1090c`, 제한 legal 진단 [PR #376](https://github.com/taejunyun1/Tasted_it/pull/376) `3ab7256` 최종4CI/독립리뷰 후 병합. #373 최신main통합 재CI, #377/PR379 수집 설명 정합·#375/PR378 합성복원 검토 중. #359 gate/원본보존 회귀 진행. 운영 배포/원격D1/실제메일 없음, #365 원인 UNKNOWN.
 
 2026-11-13 · #365 재발 원인 분류를 위한 [PR #376](https://github.com/taejunyun1/Tasted_it/pull/376) 익명 공개 legal 실패 메타만 수집/3일 보존 검토·CI. 실제원인 미확정 유지, 로컬 오류주입은 진단검증이며 제품결함 재현 아님. #375 합성 local D1 백업/복원 예행 착수, #359 승인/원본 이벤트 보존·추천 소비처 gate 보완 중. 운영 배포/원격 D1/실제메일 없음.
