@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-13 · [#385/PR #387](https://github.com/taejunyun1/Tasted_it/pull/387) 리뷰어수집/공개·사진삭제/감사잔존 설명 정합 `be2236b` 최종4CI/독립리뷰 후 병합. #359 검수UI 기존28+최종6 localPASS·PR준비, #383 검색버튼/실패지도 RED→GREEN8 PASS·PR준비. #388 제한desktop CI회귀 목록 보강 준비(현재미편집). #360 실제 운영/보존·문의처/실증 사실OPEN 유지, 운영/원격/메일실행없음.
+
 2026-11-13 · [#384/PR #386](https://github.com/taejunyun1/Tasted_it/pull/386) 기존산식 경계/독립기대값 검증 `1c31bc1` 병합(최종4CI/리뷰). main3bc7758의0040/0041포함 합성복원43migration·69table/157row·schema/data 일치12.675초PASS. #385/PR387 리뷰어자료 보존 설명 검토/CI, #359 검수UI28로컬PASS·native오류안내최종검증, #383 모바일검색/실패맵RED→수정준비. 실제운영/원격/메일 없음.
 
 2026-11-13 · [#359/PR #382](https://github.com/taejunyun1/Tasted_it/pull/382) backend 공개승인·권리/출처·사진gate·원본보존 병합 `3bc7758`: 최종4CI/독립리뷰, integration534·unit1627/53skip·실제취소UI2PASS. #359는검수UI/운영미완료로OPEN. #380/PR381 응답유실안내 `4c18dd4` 병합. #383모바일fallback·#384평가고정fixture 착수,0040포함복원재검증진행. 운영 배포/원격D1/실제메일 없음.
