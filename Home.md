@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-13 · #359/PR390 native 검수400 사유유실 P2를 실제RED1→desktop/mobile2 GREEN으로 보완하고 일반USER 본인기록/타인변경 경계를 강화했다. #391 공통헤더320px/CSS확대 버튼 잘림 실측·최소수정 착수. SSOT공수 불일치는 작업102h+완충18h로 정정 검토, 실제운영/원격실행 없음.
+
 2026-11-13 · [#383/PR #389](https://github.com/taejunyun1/Tasted_it/pull/389) 모바일 검색·지도 실패 fallback `f0ca8e0` 병합: 실제 RED2→GREEN8, 최종4CI·독립 화면/코드 리뷰 통과. #359/PR390 검수 오류 시 사유 복원·USER 본인기록 권한 회귀 보완 중. #388 핵심 desktop CI 대기, #360 실제 운영/보존·문의처/실증 사실 OPEN. 운영 실행 없음.
 
 2026-11-13 · [#385/PR #387](https://github.com/taejunyun1/Tasted_it/pull/387) 리뷰어수집/공개·사진삭제/감사잔존 설명 정합 `be2236b` 최종4CI/독립리뷰 후 병합. #359 검수UI 기존28+최종6 localPASS·PR준비, #383 검색버튼/실패지도 RED→GREEN8 PASS·PR준비. #388 제한desktop CI회귀 목록 보강 준비(현재미편집). #360 실제 운영/보존·문의처/실증 사실OPEN 유지, 운영/원격/메일실행없음.
