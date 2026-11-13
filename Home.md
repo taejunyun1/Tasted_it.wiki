@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-14 · [#394/PR #396](https://github.com/taejunyun1/Tasted_it/pull/396) `d986d6d` own4CI·독립리뷰·Linuxactual27PASS/2SKIP 후 병합. #393 3차checkout10cb801의필수4CI PASS, 최초두FAIL/전체T미실행보존. CI3+SSOT/정책·원장7=10파일 최종통합·필수4CI1회 준비, 문서독립리뷰P1/P2없음. #360 실제사실OPEN/#397 UNKNOWN·추가진단종료, 운영실행없음.
+
 2026-11-14 · [#395/PR #398](https://github.com/taejunyun1/Tasted_it/pull/398) `ac01d06` own4CI·독립리뷰·Linux5casePASS 후 병합. #393 2차는25PASS/2SKIP/1header누적30초FAIL을보존, #396은제품변경없이역할별2case분할/동일30초로필수Linux재검증. #397 추가진단종료·소스config0/UNKNOWN·취소미완료는PASS합산0. SSOT7파일은최종393에묶어필수CI중복축소, 운영실행없음.
 
 2026-11-13 · #394/PR396 모바일 주요링크를기존메뉴로옮겨 font폭/짧은높이 보완(local2/2·독립리뷰PASS, Linux검증PENDING). #395 reviewer동일30초 과업분할·cold504별도보존, #397 독립cold optimizer진단 착수. #393에소유자publishedhead만 validation-only통합후Linux확인예정; 원본PR먼저main병합·393원래3파일/최종4CI확인전merge금지. 운영실행없음.
