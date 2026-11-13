@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-11-13 · [PR #361](https://github.com/taejunyun1/Tasted_it/pull/361) 병합 `64898aa`: 운영 Zod4.6.6 최소 패치·과대입력 RED→GREEN, unit1608/integration445·필수4CI·독립 리뷰 통과. Production audit0, 개발 포함46건 잔여. #356 `b1bc5b7` 포함. #357 R4 최종 actual·#354 계획 SSOT 진행, 운영 배포 없음.
+
 2026-11-13 · [PR #356](https://github.com/taejunyun1/Tasted_it/pull/356) 병합 `b1bc5b7`: 지도/목록 전환의 검색조건·선택 보존, desktop/mobile 로컬2/2·필수4CI·독립 리뷰 통과. 운영 배포/라이브 확인은 별도. #354 계획 SSOT, #357 R4, #358/PR361 운영 Zod 패치는 진행 중.
 
 2026-11-13 · [#354](https://github.com/taejunyun1/Tasted_it/issues/354) 12/10 내부 검수·실증 준비 SSOT/검수원장 작성. 선행 [PR #356](https://github.com/taejunyun1/Tasted_it/pull/356) 지도 조건보존·[PR #361](https://github.com/taejunyun1/Tasted_it/pull/361) 운영 Zod 패치 리뷰·CI 진행. [#357](https://github.com/taejunyun1/Tasted_it/issues/357) R4 현재 artifact mismatch 수정/검증 중. [#359](https://github.com/taejunyun1/Tasted_it/issues/359) 리뷰어 공개계약·[#360](https://github.com/taejunyun1/Tasted_it/issues/360) 정책 결정 추적. 운영 배포 없음.
