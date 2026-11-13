@@ -302,3 +302,5 @@
 - 2026-11-04 · [PR #328](https://github.com/taejunyun1/Tasted_it/pull/328) CI 블로커 해소: 근본원인은 Actions 장애가 아니라 `docs/main-change-history.md`의 main 충돌로 병합 ref 계산 불가 → pull_request 미dispatch. 충돌 해소 merge `c01a606`으로 CI `41850476203` SUCCESS. R4 actual 수용 판정·리뷰는 #327 절차대로.
 
 - 2026-11-04 · 종결 #327(R4 수용 조율·actual COMPLETED)·#334(root-gate FP 버그) · 병합 #328 `d690b3d` · #331 REMOTE custody=lab 전용 결정
+
+- 2026-11-14 · #408 ADMIN P0(B01–B05)·TEMP100 베타 공개 구현 착수. #409 홈·#410 권한/재인증·#411 재계산·#412 가져오기/무결성·#413 공개 카탈로그를 분리 작업 중. 기본선 a17344a, 새 기능은 아직 미병합·미배포. 공개 데이터는 출처·외부평가 구분과 사용 가능한 사진만 반영. #397 HOLD 유지.
