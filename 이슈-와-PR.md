@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-11-14 · [#395/PR #398](https://github.com/taejunyun1/Tasted_it/pull/398) `ac01d06` own4CI·독립리뷰·Linux5casePASS 후 병합. #393 2차는25PASS/2SKIP/1header누적30초FAIL을보존, #396은제품변경없이역할별2case분할/동일30초로필수Linux재검증. #397 추가진단종료·소스config0/UNKNOWN·취소미완료는PASS합산0. SSOT7파일은최종393에묶어필수CI중복축소, 운영실행없음.
+
 2026-11-13 · #394/PR396 모바일 주요링크를기존메뉴로옮겨 font폭/짧은높이 보완(local2/2·독립리뷰PASS, Linux검증PENDING). #395 reviewer동일30초 과업분할·cold504별도보존, #397 독립cold optimizer진단 착수. #393에소유자publishedhead만 validation-only통합후Linux확인예정; 원본PR먼저main병합·393원래3파일/최종4CI확인전merge금지. 운영실행없음.
 
 2026-11-13 · [#388/PR #393](https://github.com/taejunyun1/Tasted_it/pull/393) 최초확대CI 22PASS/2SKIP/2FAIL(smoke5m33)로 머지보류. #394 Linux모바일헤더 폭/hit·#395 reviewer전체흐름30초 초과를 별도 feature에서 원인조사/최소수정. 다른3jobPASS, 기대/timeout/retry완화0·최초실패보존. #360 운영사실 OPEN/운영실행없음.
