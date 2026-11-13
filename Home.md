@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-13 · [PR #372](https://github.com/taejunyun1/Tasted_it/pull/372) `b469063` 병합: guest 임시 저장·계정 선택 우선 원자 승계/실패 재시도, 장소 전환 P2 RED→GREEN·최종4CI/독립리뷰 통과. #359 backend/UI 진행; #373 legal smoke 재발은 #365 원인 진단 중, #374 기존 RSI unit timeout 재검증 중. 운영 배포·원격 D1·실제 메일 변경 없음.
+
 2026-11-13 후속 · [#368/PR #372](https://github.com/taejunyun1/Tasted_it/pull/372) guest 저장·승계 CI/독립리뷰 중(장소 전환 실패 상태 P2 수정 중), [#371/PR #373](https://github.com/taejunyun1/Tasted_it/pull/373) 인증 href hydration 수정·로컬2/2, [#370/PR #374](https://github.com/taejunyun1/Tasted_it/pull/374) 상세 정정 대상 유지·로컬2/2 검토 중. snapshot `a01e6e8`; #359 승인 백엔드/검수 UI 구현 중. 운영 배포·원격 D1·실제 메일 변경 없음.
 
 2026-11-13 후속 · [PR #366](https://github.com/taejunyun1/Tasted_it/pull/366) 정책 `8431113`, [#367/PR #369](https://github.com/taejunyun1/Tasted_it/pull/369) 공개 반응취소 `a01e6e8` 병합·각최종4CI/독립리뷰 성공. #359 backend/검수UI, #368 guest저장/승계 구현중. #370 상세정정 대상연결 준비. 운영 배포·원격D1/실제메일 변경 없음, #360 실제 사실 입력 OPEN.
