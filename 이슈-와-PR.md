@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-11-13 후속 · #359/#360 재개: [PR #366](https://github.com/taejunyun1/Tasted_it/pull/366) CST 승인·권리/출처·DEC 구현정책 검토/CI. backend(새0040)→reviewer/admin UI 순서, W03 [#367](https://github.com/taejunyun1/Tasted_it/issues/367) 추천취소·W04 guest 저장/승계 분리 구현 준비. 실제 개인정보/계약/실증 사실은 OPEN, 운영 배포/원격D1 변경 없음.
+
 2026-11-13 · #354/#355/#357/#358/#364 CLOSED, PR #356/#361/#362/#363 MERGED (`b1bc5b7`/`64898aa`/`2bf0f48`/`ce841c1`). 남은 #359 리뷰어공개계약·#360 정책결정·#365 legal smoke 재발증거 수집 OPEN. #328은 기존d690b3d 병합 유지.
 
 2026-11-13 · [PR #362](https://github.com/taejunyun1/Tasted_it/pull/362) 병합 `2bf0f48`: 원본 native image/pin 보존·앱/재현 fixture 분리, actual18.34초 두 세대 PROMOTED·실비0. 순서시험 입력 안정화 #364 포함·최종4CI·독립리뷰 통과. #328의 현재 회귀 해소, R5/실모델/운영 효과는 별도. PR363 SSOT 최종CI 진행, 운영 배포 없음.
