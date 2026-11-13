@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-14 · #401/PR #403 병합 `76dce1e`, 필수4CI·독립리뷰 PASS. 전면 점검 fence의 HTTP7경로503/no-store 확인, 백업·스키마 전환 준비 중. #402 문서CI 최초 실패 보존 후 최신main 통합, #404 guest 초기 준비 경계 보완 착수. 운영 전환 완료는 아직 PENDING.
+
 2026-11-14 · #401/PR #403 운영 스키마 전환 fence·동일 스키마 복구·필수 live 한도 검토/CI. #399/PR #402 ADMIN 전체 통제 별도 계획, #400 TEMP100은 관리자 검수·프리뷰로 확정. #397은 운영 영향 없으면 HOLD. snapshot `4ae8abf`, 실제 배포는 아직 PENDING.
 
 2026-11-14 · [PR #393](https://github.com/taejunyun1/Tasted_it/pull/393) 병합 `4ae8abf`: CST 핵심 회귀 CI·구현 정책·12/10 SSOT 동기화. 최종 필수4CI / Linux27 PASS·2 SKIP. #359·#388 닫힘, #360 실제 운영 사실·#397 cold504 UNKNOWN은 유지. 운영/live·실증 수용은 별도 미검증.

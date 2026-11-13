@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-11-14 · #401/PR #403 병합 `76dce1e`, 필수4CI·독립리뷰 PASS. 전면 점검 fence의 HTTP7경로503/no-store 확인, 백업·스키마 전환 준비 중. #402 문서CI 최초 실패 보존 후 최신main 통합, #404 guest 초기 준비 경계 보완 착수. 운영 전환 완료는 아직 PENDING.
+
 2026-11-14 · #401/PR #403 운영 스키마 전환 fence·동일 스키마 복구·필수 live 한도 검토/CI. #399/PR #402 ADMIN 전체 통제 별도 계획, #400 TEMP100은 관리자 검수·프리뷰로 확정. #397은 운영 영향 없으면 HOLD. snapshot `4ae8abf`, 실제 배포는 아직 PENDING.
 
 2026-11-14 · #359·#388 CLOSED 확인. PR #396/#398/#393 병합 완료, 최종 snapshot `4ae8abf`·필수4CI PASS. #360 실제 사실·운영 수용과 #397 cold 개발 bootstrap 원인 UNKNOWN은 OPEN 유지.
