@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-11-13 · #354/#355/#357/#358/#364 CLOSED, PR #356/#361/#362/#363 MERGED (`b1bc5b7`/`64898aa`/`2bf0f48`/`ce841c1`). 남은 #359 리뷰어공개계약·#360 정책결정·#365 legal smoke 재발증거 수집 OPEN. #328은 기존d690b3d 병합 유지.
+
 2026-11-13 · [PR #362](https://github.com/taejunyun1/Tasted_it/pull/362) 병합 `2bf0f48`: 원본 native image/pin 보존·앱/재현 fixture 분리, actual18.34초 두 세대 PROMOTED·실비0. 순서시험 입력 안정화 #364 포함·최종4CI·독립리뷰 통과. #328의 현재 회귀 해소, R5/실모델/운영 효과는 별도. PR363 SSOT 최종CI 진행, 운영 배포 없음.
 
 2026-11-13 · [PR #362](https://github.com/taejunyun1/Tasted_it/pull/362) R4 최종903b918 실제18.34초·두 세대 PROMOTED/실비0·증거 지속보관. 단위/빌드 CI 통과, 통합CI 실패 원인 조사·smoke 진행 중(미병합). [PR #363](https://github.com/taejunyun1/Tasted_it/pull/363) 12/10 SSOT·하위 검수/원장·R4 이력 정정 검토 중. 운영 배포 없음.

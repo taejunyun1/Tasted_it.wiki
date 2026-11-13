@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+현재(2026-11-13): snapshot `ce841c1`. [PR #363](https://github.com/taejunyun1/Tasted_it/pull/363) 병합으로 [12/10 내부검수·실증준비 SSOT](https://github.com/taejunyun1/Tasted_it/blob/main/docs/plans/2026-11-13-cst-service-ssot.md) 지정. R4 #362 `2bf0f48` 실제두세대 PROMOTED·필수4CI/병합mainCI 성공. 지도 #356·운영Zod #361 선행 병합. P0: 리뷰어 승인·권리/직접사진 gate #359와 정책결정 #360. 운영 배포·실제 실증은 별도.
+
 2026-11-13 · [PR #362](https://github.com/taejunyun1/Tasted_it/pull/362) 병합 `2bf0f48`: 원본 native image/pin 보존·앱/재현 fixture 분리, actual18.34초 두 세대 PROMOTED·실비0. 순서시험 입력 안정화 #364 포함·최종4CI·독립리뷰 통과. #328의 현재 회귀 해소, R5/실모델/운영 효과는 별도. PR363 SSOT 최종CI 진행, 운영 배포 없음.
 
 2026-11-13 · [PR #362](https://github.com/taejunyun1/Tasted_it/pull/362) R4 최종903b918 실제18.34초·두 세대 PROMOTED/실비0·증거 지속보관. 단위/빌드 CI 통과, 통합CI 실패 원인 조사·smoke 진행 중(미병합). [PR #363](https://github.com/taejunyun1/Tasted_it/pull/363) 12/10 SSOT·하위 검수/원장·R4 이력 정정 검토 중. 운영 배포 없음.
