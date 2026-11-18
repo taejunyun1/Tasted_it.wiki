@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-11-18 · #470 OPEN/DRAFT `7a705bd`: B17 준비 보완·SSOT/증거 반영, #472 포함 관계 유지. [CI44226373191](https://github.com/taejunyun1/Tasted_it/actions/runs/44226373191) 필수4개 작업 steps0·동일 결제/지출 한도 annotation 확인. 미병합·미배포, #397 HOLD.
+
 2026-11-18 · #471 진행 / #470 DRAFT `7a6a602`: 일반 장소 정보·반응 처리와 핵심 수용 경계 합류, SSOT/원장/증거 반영. 구성 PR #472 포함 관계 유지. 최신 [CI44225101866](https://github.com/taejunyun1/Tasted_it/actions/runs/44225101866)의4개 작업 시작 전 결제 차단 확인; 미병합·미배포. #397 HOLD.
 
 2026-11-18 · #471 진행 / PR #470 DRAFT `c3147a9`: S07·코스·Golden·비회원 저장·탈퇴 후속 및 증거 합류. PR #472는 기존 구성 변경으로 포함. [CI 44223474489](https://github.com/taejunyun1/Tasted_it/actions/runs/44223474489) 4개 작업의 시작 전 결제 차단 확인; 필수 검사 통과 전 병합 보류. #397 HOLD.
