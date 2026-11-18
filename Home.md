@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-18 · [#473](https://github.com/taejunyun1/Tasted_it/pull/473) `9d5cc81`에서 B17 원본 R2 보호·복사와 후보 D1·R2 대조 도구 준비. 로컬 8/8 통과, [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44251477127) 4개 결제 차단. 운영 변경 0, #397 HOLD.
+
 2026-11-18 · #470 `b0a94db`: 기존 HTTP·R2 전체 종료를 확인할 공개 API를 찾지 못했다. 원본 보호→후보 격리→단계 개방 검토안과 로컬 D1 1건 통과를 반영했다. [CI44247839884](https://github.com/taejunyun1/Tasted_it/actions/runs/44247839884) 결제 차단, 운영 변경 0, #397 HOLD.
 
 2026-11-18 · #470 `e6fe579`에 B17 후속 전환 도구와 이전 버전 종료 관측을 반영. 단위44·로컬 D1 5·독립 리뷰 통과. [CI44235481846](https://github.com/taejunyun1/Tasted_it/actions/runs/44235481846) 결제 차단과 이전 요청 전체 종료 UNKNOWN으로 병합·배포 보류. #397 HOLD.
