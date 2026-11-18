@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-18 · 통합 PR #470 `c3147a9`(코드 `df80fed`): 정정 확인·원자 처리, 코스·Golden·비회원 저장·탈퇴 복구를 합류. 로컬 통합 브라우저 24건·필수 집중 검증·독립 리뷰 PASS. [CI 44223474489](https://github.com/taejunyun1/Tasted_it/actions/runs/44223474489)는 필수 4개 작업이 결제/지출 한도로 시작 전 중단. 신규 병합·배포 0, 정책 확인 필요·#397 HOLD.
+
 2026-11-18 · 통합 PR #470 `288b92b`: 정정 대상1,000건 제한·초안 복구까지 구현/compiled6건 검증. 학습3폭·코스/주차의 한정 검증 추가. 최신 [CI44221890455](https://github.com/taejunyun1/Tasted_it/actions/runs/44221890455)는 필수4job 시작 전 결제/지출 한도로 중단. 신규 병합·배포0, 정책 확인 필요·#397 HOLD.
 
 2026-11-18 · #471 / 통합 PR #470 `25155ad`: UI #472와 ADMIN 결과·페이지·접근성 보완을 합류. 필요한 로컬 검증/독립 리뷰 PASS. 정확한 head의 [CI44220942904](https://github.com/taejunyun1/Tasted_it/actions/runs/44220942904)는 필수4job 시작 전 결제/지출 한도로 중단. 신규 병합·배포0, 정책 확인 필요·#397 HOLD.
