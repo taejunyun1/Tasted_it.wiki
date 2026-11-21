@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-11-21 · [PR #475](https://github.com/taejunyun1/Tasted_it/pull/475) OPEN/DRAFT `7006820` · 856건 보존과 LINK 21·CREATE 61 격리 D1 검증 통과. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44914845714) 필수 4개는 시작 전 결제·지출 한도로 차단.
+
 2026-11-21 · [PR #475](https://github.com/taejunyun1/Tasted_it/pull/475) OPEN/DRAFT `2d2044a` · 읽기 전용 운영 사전점검 반영. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44914562750) 필수 4개 작업은 결제·지출 한도로 실행 전 차단.
 
 2026-11-21 · [PR #475](https://github.com/taejunyun1/Tasted_it/pull/475) OPEN/DRAFT `13733a9` · 관련 로컬 통합 41개 통과. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44913874829) 필수 4개 작업은 결제·지출 한도로 시작 전 차단. 병합 대기.
