@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-11-22 · #448 MERGED `65485b7`. #473 READY `c2ab85f`에서 전용 시험 8/8 두 번과 필수 CI 4개 통과. #470 `f3c1c62`는 합성 검증 보완 뒤 새 CI 확인 중.
+
 2026-11-21 · PR 정리 착수. #306 CLOSED. #448·#470·#473의 재실행을 시작했고 #470에 포함된 구성 PR은 각 변경의 반영 경로를 대조했다.
 
 2026-11-21 · [PR #475](https://github.com/taejunyun1/Tasted_it/pull/475) OPEN/DRAFT `b5514c6` · 보류 2곳 후속 검토와 83곳 반입 계획 반영. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44915500949) 4개 통과.
