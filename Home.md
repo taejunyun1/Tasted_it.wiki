@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-22 · [#448](https://github.com/taejunyun1/Tasted_it/pull/448) B10 정상 배포·ADMIN 실운영 검증·RSI 6/6 완료. D1 0050–0052 적용과 기존 자료 보존 확인. [#473](https://github.com/taejunyun1/Tasted_it/pull/473) 도구만 `2732a4c`로 병합.
+
 2026-11-22 · [#448](https://github.com/taejunyun1/Tasted_it/pull/448) 필수 CI 4개 통과, `65485b7` 병합. B10 운영 전환 검증 진행. [#473](https://github.com/taejunyun1/Tasted_it/pull/473) 도구 전용 로컬 및 필수 CI 검증 통과.
 
 2026-11-21 · 열린 PR 17개 검토. #306 대체 완료로 닫음, #448 B10 선행 검증 중. #470은 구성 PR의 통합 경로, #473은 별도 격리 도구, #475는 필수 CI 4개 통과 후 B10 전환 대기.
