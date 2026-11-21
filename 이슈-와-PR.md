@@ -1,6 +1,6 @@
 # 이슈와 PR
 
-2026-11-22 · [#479](https://github.com/taejunyun1/Tasted_it/pull/479) OPEN `8dd9ffd`. #475 한 곳의 정정안을 SSOT에 연결했다. 필수 CI 진행 중.
+2026-11-22 · [#479](https://github.com/taejunyun1/Tasted_it/pull/479) MERGED `e409be3`, 필수 CI 4/4. #475 운영 결과와 서비스 SSOT를 연결했다.
 
 2026-11-22 · #478 MERGED `5804fe6`, 필수 CI 4/4. #475 누적 공개 69곳·보류 14곳을 SSOT와 운영 기록에 연결했다.
 
