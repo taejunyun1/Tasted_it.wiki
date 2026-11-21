@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-11-21 · [PR #475](https://github.com/taejunyun1/Tasted_it/pull/475) OPEN/DRAFT `13733a9` · 관련 로컬 통합 41개 통과. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44913874829) 필수 4개 작업은 결제·지출 한도로 시작 전 차단. 병합 대기.
+
 2026-11-21 · [PR #475](https://github.com/taejunyun1/Tasted_it/pull/475) OPEN/DRAFT `4c4f244`. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44913165371) 필수 4개가 결제·지출 한도로 시작 전에 차단. 병합과 운영 공개 검증 대기.
 
 2026-11-21 · #474 / [PR #475](https://github.com/taejunyun1/Tasted_it/pull/475) OPEN/DRAFT `5f5e7c4`. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44912267645) 4개 작업은 결제·지출 한도로 시작 전 차단. 병합·운영 반입·공개 대기.

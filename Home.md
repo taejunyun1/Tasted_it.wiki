@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-21 · [PR #475](https://github.com/taejunyun1/Tasted_it/pull/475) `13733a9`에서 기존 장소 검수 15곳 연결과 신규 70곳 초안을 로컬 검증. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44913874829) 4개 작업이 결제·지출 한도로 실행 전 차단되어 운영 반입은 대기.
+
 2026-11-21 · [PR #475](https://github.com/taejunyun1/Tasted_it/pull/475) 행별 293건 검수. 자료 검수 통과 85, 보류 204, 중복 3, 제외 1. 최신 [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44913165371) 결제 차단, 운영 미반입.
 
 2026-11-21 · [PR #475](https://github.com/taejunyun1/Tasted_it/pull/475)에서 장소 목록 856건을 로컬 D1로 검증. 광주·전남·전북 공개 검수 후보 267건, 지역 밖 440건은 전부 비노출 분류. 운영 미반입. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44912267645) 결제 차단.
