@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-22 · 밀린 PR 17건 처리, 열린 PR 0건. #475 운영 원장 856건·검수 연결 22건·초안 61건, 신규 공개 0건. #470 코드 병합 `d319b51`, 구성 PR 12건 통합 종료. B17 운영 전환·#397 HOLD.
+
 2026-11-22 · [#475](https://github.com/taejunyun1/Tasted_it/pull/475) 필수 CI 4개 통과, `494c07f` 병합. 0061·0062 적용과 기본 운영 스모크 통과. 반입 직전 기존 검수·신규 중복 변동 0건. #470 최종 CI 4개 통과.
 
 2026-11-22 · [#448](https://github.com/taejunyun1/Tasted_it/pull/448) B10 정상 배포·ADMIN 실운영 검증·RSI 6/6 완료. D1 0050–0052 적용과 기존 자료 보존 확인. [#473](https://github.com/taejunyun1/Tasted_it/pull/473) 도구만 `2732a4c`로 병합.
