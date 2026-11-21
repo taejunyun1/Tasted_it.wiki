@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-21 · [PR #475](https://github.com/taejunyun1/Tasted_it/pull/475) 운영 읽기 전용 점검에서 0050·0051 미적용, 기존 검수 15곳 변동 0, 신규 예정 70곳 중 인허가 중복 확인 필요 9곳. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44914562750) 결제·지출 한도 차단과 연결 계획 재확정으로 운영 반입 보류.
+
 2026-11-21 · [PR #475](https://github.com/taejunyun1/Tasted_it/pull/475) `13733a9`에서 기존 장소 검수 15곳 연결과 신규 70곳 초안을 로컬 검증. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44913874829) 4개 작업이 결제·지출 한도로 실행 전 차단되어 운영 반입은 대기.
 
 2026-11-21 · [PR #475](https://github.com/taejunyun1/Tasted_it/pull/475) 행별 293건 검수. 자료 검수 통과 85, 보류 204, 중복 3, 제외 1. 최신 [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44913165371) 결제 차단, 운영 미반입.
