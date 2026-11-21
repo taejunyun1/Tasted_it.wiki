@@ -1,6 +1,6 @@
 # Re:Taste (Tasted_it) 진행 현황
 
-2026-11-22 · #475 보류 15곳 후속 확인. 체인 7곳 비노출, 재검토 8곳 중 카페 1곳 재개 후보. [#478](https://github.com/taejunyun1/Tasted_it/pull/478) 필수 CI 진행. B17·#397 HOLD.
+2026-11-22 · [#475](https://github.com/taejunyun1/Tasted_it/pull/475) 보류 재검수로 카페 1곳 추가 공개. 누적 69곳(광주 32·전남 19·전북 18), 14곳 보류. [#478](https://github.com/taejunyun1/Tasted_it/pull/478) `5804fe6` 병합·비로그인 검증. B17·#397 HOLD.
 
 2026-11-22 · [#475](https://github.com/taejunyun1/Tasted_it/pull/475) B09 재검수 2곳 추가 공개. 누적 68곳(광주 31·전남 19·전북 18), 15곳 보류. [#477](https://github.com/taejunyun1/Tasted_it/pull/477) `9f392a6` 병합·비로그인 확인. B17·#397 HOLD.
 
