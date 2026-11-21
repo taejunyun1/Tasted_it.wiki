@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-11-21 · PR 정리 착수. #306 CLOSED. #448·#470·#473의 재실행을 시작했고 #470에 포함된 구성 PR은 각 변경의 반영 경로를 대조했다.
+
 2026-11-21 · [PR #475](https://github.com/taejunyun1/Tasted_it/pull/475) OPEN/DRAFT `b5514c6` · 보류 2곳 후속 검토와 83곳 반입 계획 반영. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44915500949) 4개 통과.
 
 2026-11-21 · [PR #475](https://github.com/taejunyun1/Tasted_it/pull/475) OPEN/DRAFT `7006820` · 856건 보존과 LINK 21·CREATE 61 격리 D1 검증 통과. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44914845714) 필수 4개는 시작 전 결제·지출 한도로 차단.
