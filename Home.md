@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-21 · [PR #475](https://github.com/taejunyun1/Tasted_it/pull/475) 행별 293건 검수. 자료 검수 통과 85, 보류 204, 중복 3, 제외 1. 최신 [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44913165371) 결제 차단, 운영 미반입.
+
 2026-11-21 · [PR #475](https://github.com/taejunyun1/Tasted_it/pull/475)에서 장소 목록 856건을 로컬 D1로 검증. 광주·전남·전북 공개 검수 후보 267건, 지역 밖 440건은 전부 비노출 분류. 운영 미반입. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44912267645) 결제 차단.
 
 2026-11-18 · [#473](https://github.com/taejunyun1/Tasted_it/pull/473) `9d5cc81`에서 B17 원본 R2 보호·복사와 후보 D1·R2 대조 도구 준비. 로컬 8/8 통과, [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44251477127) 4개 결제 차단. 운영 변경 0, #397 HOLD.
