@@ -1,6 +1,6 @@
 # Re:Taste (Tasted_it) 진행 현황
 
-2026-11-21 · [PR #475](https://github.com/taejunyun1/Tasted_it/pull/475) 현행 856곳 보존, 기존 검수 22곳·신규 초안 61곳. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44915500949) 실행 재개 확인. 병합·운영은 [#448](https://github.com/taejunyun1/Tasted_it/pull/448) B10 합동 전환 뒤 진행.
+2026-11-21 · [PR #475](https://github.com/taejunyun1/Tasted_it/pull/475) 현행 856곳 보존, 기존 검수 22곳·신규 초안 61곳. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44915500949) 4개 통과. 병합·운영은 [#448](https://github.com/taejunyun1/Tasted_it/pull/448) B10 합동 전환 뒤 진행.
 
 2026-11-21 · [PR #475](https://github.com/taejunyun1/Tasted_it/pull/475) 중복 9곳 재판정. 856곳 보존, 기존 검수 연계 21곳·신규 초안 61곳을 격리 D1에서 검증했다. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44914845714) 결제·지출 한도 차단으로 운영 반입 대기.
 
