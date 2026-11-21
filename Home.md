@@ -1,6 +1,6 @@
 # Re:Taste (Tasted_it) 진행 현황
 
-2026-11-22 · #475 보류 17곳 재검수. 근거 충족 2곳 재개 후보, 현재 신규 공개 0곳. [#477](https://github.com/taejunyun1/Tasted_it/pull/477) 필수 CI 진행. B17·#397 HOLD.
+2026-11-22 · [#475](https://github.com/taejunyun1/Tasted_it/pull/475) B09 재검수 2곳 추가 공개. 누적 68곳(광주 31·전남 19·전북 18), 15곳 보류. [#477](https://github.com/taejunyun1/Tasted_it/pull/477) `9f392a6` 병합·비로그인 확인. B17·#397 HOLD.
 
 2026-11-22 · [#475](https://github.com/taejunyun1/Tasted_it/pull/475) B09 66곳 공개(광주 30곳·전남 18곳·전북 18곳)·17곳 보류. 비로그인 목록·지도·상세 검증 완료. SSOT [#476](https://github.com/taejunyun1/Tasted_it/pull/476) 병합 `2f056ad`. B17·#397 HOLD.
 
