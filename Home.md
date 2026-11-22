@@ -1,5 +1,11 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-22 · [#492](https://github.com/taejunyun1/Tasted_it/pull/492) `296cb43` 병합. 비밀번호 재설정 뒤 원래 장소로 돌아가며 이전 세션 철회까지 함께 확정한다.
+
+2026-11-22 · [#491](https://github.com/taejunyun1/Tasted_it/pull/491) `ed195de` 병합. 회원 제안 검수의 경합을 차단하고 승인 결과를 대기열에 유지한다.
+
+2026-11-22 · [#490](https://github.com/taejunyun1/Tasted_it/pull/490) `0203547` 병합. 모바일 추천·비추천·저장과 320px 키보드 초점 복귀를 지원한다.
+
 2026-11-22 · [#489](https://github.com/taejunyun1/Tasted_it/pull/489) `d16b604` 병합. 주차 조회가 실패해도 음식 코스와 조건을 유지한다.
 
 2026-11-22 · [#488](https://github.com/taejunyun1/Tasted_it/pull/488) `31921c5` 병합. 전북 위치에서 내 주변 지도 결과를 탐색할 수 있다.

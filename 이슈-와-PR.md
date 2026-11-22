@@ -1,5 +1,11 @@
 # 이슈와 PR
 
+2026-11-22 · [#492](https://github.com/taejunyun1/Tasted_it/pull/492) `296cb43` 병합, 필수 CI 4/4. [S06 재설정 검증](https://github.com/taejunyun1/Tasted_it/blob/main/docs/evidence/cst-password-reset-continuation-20261122/summary.json).
+
+2026-11-22 · [#491](https://github.com/taejunyun1/Tasted_it/pull/491) `ed195de` 병합, 필수 CI 4/4. [T05 제안 판정 검증](https://github.com/taejunyun1/Tasted_it/blob/main/docs/evidence/cst-suggestion-decision-20261122/summary.json).
+
+2026-11-22 · [#490](https://github.com/taejunyun1/Tasted_it/pull/490) `0203547` 병합, 필수 CI 4/4. [T02/T07 모바일 평가 검증](https://github.com/taejunyun1/Tasted_it/blob/main/docs/evidence/cst-mobile-vote-20261122/summary.json).
+
 2026-11-22 · [#489](https://github.com/taejunyun1/Tasted_it/pull/489) MERGED `d16b604`, 필수 CI 4/4. [U08 검증](https://github.com/taejunyun1/Tasted_it/blob/main/docs/evidence/cst-course-parking-partial-20261122/summary.json).
 
 2026-11-22 · [#488](https://github.com/taejunyun1/Tasted_it/pull/488) MERGED `31921c5`, 필수 CI 4/4. [T01/T07 GPS 검증](https://github.com/taejunyun1/Tasted_it/blob/main/docs/evidence/cst-public-location-20261122/summary.json).
