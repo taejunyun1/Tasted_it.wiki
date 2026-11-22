@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-11-22 · [#493](https://github.com/taejunyun1/Tasted_it/pull/493) `1860860` 병합. 필수 CI 4/4. 첫 통합 시간 초과 뒤 같은 커밋의 실패한 작업만 다시 실행해 통과했다. [주차장별 검증](https://github.com/taejunyun1/Tasted_it/blob/main/docs/evidence/cst-separate-parking-evidence-20261122/summary.json).
+
 2026-11-22 · [#495](https://github.com/taejunyun1/Tasted_it/pull/495) `65559f5` 병합. 필수 CI 4/4. [분류 지도 페이지 검증](https://github.com/taejunyun1/Tasted_it/blob/main/docs/evidence/cst-category-pagination-20261122/summary.json).
 
 2026-11-22 · [#494](https://github.com/taejunyun1/Tasted_it/pull/494) `84ec24f` 병합. 필수 CI 4/4. [리뷰어 공개 링크 검증](https://github.com/taejunyun1/Tasted_it/blob/main/docs/evidence/cst-place-reviewers-20261122/summary.json).

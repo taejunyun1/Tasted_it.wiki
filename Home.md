@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-22 · [#493](https://github.com/taejunyun1/Tasted_it/pull/493) `1860860` 병합. 장소별 도보거리·요금·면수·충전기 설치 근거를 표시한다.
+
 2026-11-22 · [#495](https://github.com/taejunyun1/Tasted_it/pull/495) `65559f5` 병합. 분류 지도와 목록에서 같은 페이지를 탐색한다.
 
 2026-11-22 · [#494](https://github.com/taejunyun1/Tasted_it/pull/494) `84ec24f` 병합. 장소 상세와 승인 리뷰어 공개 프로필을 연결한다.
