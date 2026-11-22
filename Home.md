@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-22 · [#484](https://github.com/taejunyun1/Tasted_it/pull/484) `c43e0c7` 병합. 모바일 전체 상세의 배경 격리와 지도·목록 초점 복원을 적용했다. B17·#397 HOLD.
+
 2026-11-22 · [#483](https://github.com/taejunyun1/Tasted_it/pull/483) `d16881d` 병합. Google·NAVER 로그인 실패 후 원래 목적지와 재시도를 연결했다. B17·#397 HOLD.
 
 2026-11-22 · [#482](https://github.com/taejunyun1/Tasted_it/pull/482) `c8dbb3d` 병합. 검증된 폐업 신고를 B09 회수·영수증과 연결했다. B17·#397 HOLD.
