@@ -1,6 +1,10 @@
 # 이슈와 PR
 
-2026-11-22 · [#496](https://github.com/taejunyun1/Tasted_it/pull/496) `ed5d23d` 병합. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44982279984) 4/4 통과. [#497](https://github.com/taejunyun1/Tasted_it/pull/497) 분류 지도 키보드, [#498](https://github.com/taejunyun1/Tasted_it/pull/498) 주차 운영시간, [#499](https://github.com/taejunyun1/Tasted_it/pull/499) 리뷰어 신뢰도, [#500](https://github.com/taejunyun1/Tasted_it/pull/500) 회원 제안·리뷰어 표시의 로컬 회귀를 검증했고 필수 CI가 진행 중이다.
+2026-11-22 · [#498](https://github.com/taejunyun1/Tasted_it/pull/498) `af4ad05` 병합. [주차 시간 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44982652097) 4/4 통과. [로컬 확인](https://github.com/taejunyun1/Tasted_it/blob/main/docs/evidence/cst-parking-confirmed-hours-20261122/summary.json).
+
+2026-11-22 · [#497](https://github.com/taejunyun1/Tasted_it/pull/497) `d05b1d4` 병합. [분류 지도 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44982572606) 4/4 통과. [로컬 확인](https://github.com/taejunyun1/Tasted_it/blob/main/docs/evidence/cst-category-mobile-focus-20261122/summary.json).
+
+2026-11-22 · [#496](https://github.com/taejunyun1/Tasted_it/pull/496) `ed5d23d` 병합. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44982279984) 4/4 통과.
 
 2026-11-22 · [#493](https://github.com/taejunyun1/Tasted_it/pull/493) `1860860` 병합. 필수 CI 4/4. 첫 통합 시간 초과 뒤 같은 커밋의 실패한 작업만 다시 실행해 통과했다. [주차장별 검증](https://github.com/taejunyun1/Tasted_it/blob/main/docs/evidence/cst-separate-parking-evidence-20261122/summary.json).
 
