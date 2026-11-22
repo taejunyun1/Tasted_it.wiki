@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-22 · [#483](https://github.com/taejunyun1/Tasted_it/pull/483) `d16881d` 병합. Google·NAVER 로그인 실패 후 원래 목적지와 재시도를 연결했다. B17·#397 HOLD.
+
 2026-11-22 · [#482](https://github.com/taejunyun1/Tasted_it/pull/482) `c8dbb3d` 병합. 검증된 폐업 신고를 B09 회수·영수증과 연결했다. B17·#397 HOLD.
 
 2026-11-22 · #471 공개 탐색·코스 보완 병합. [#480](https://github.com/taejunyun1/Tasted_it/pull/480) 896bd80 · [#481](https://github.com/taejunyun1/Tasted_it/pull/481) d57ad19. B17·#397 HOLD.
