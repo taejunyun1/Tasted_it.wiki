@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-22 · [#505](https://github.com/taejunyun1/Tasted_it/pull/505) `bc7241d` 병합. 같은 합성 장소의 재반입·B09 공개·S07 정정을 이어서 검증하고 부분 실행 9건을 기록했다.
+
 2026-11-22 · [#504](https://github.com/taejunyun1/Tasted_it/pull/504) `3bbd14f` 병합. 합성 Google·NAVER 콜백에서 비회원 취향·저장 승계와 원래 상세 복귀를 검증했다.
 
 2026-11-22 · [#499](https://github.com/taejunyun1/Tasted_it/pull/499) `acb7cfd` 병합. 이전 합의가 돌아오면 해당 리뷰어 신뢰도가 다시 적용된다. 진행 중인 점수 계산은 최신 신뢰도를 확인한다.
