@@ -1,5 +1,11 @@
 # 이슈와 PR
 
+2026-11-22 · [#502](https://github.com/taejunyun1/Tasted_it/pull/502) `049b623` 병합. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44982820836) 4/4. [검증](https://github.com/taejunyun1/Tasted_it/blob/main/docs/evidence/cst-required-ev-candidate-20261122/summary.json).
+
+2026-11-22 · [#501](https://github.com/taejunyun1/Tasted_it/pull/501) `3c6cae0` 병합. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44982819805) 4/4. [검증](https://github.com/taejunyun1/Tasted_it/blob/main/docs/evidence/cst-password-session-consistency-20261122/summary.json).
+
+2026-11-22 · [#500](https://github.com/taejunyun1/Tasted_it/pull/500) `9613a78` 병합. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44982678818) 4/4. [검증](https://github.com/taejunyun1/Tasted_it/blob/main/docs/evidence/cst-owner-queue-visibility-20261122/summary.json).
+
 2026-11-22 · [#498](https://github.com/taejunyun1/Tasted_it/pull/498) `af4ad05` 병합. [주차 시간 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44982652097) 4/4 통과. [로컬 확인](https://github.com/taejunyun1/Tasted_it/blob/main/docs/evidence/cst-parking-confirmed-hours-20261122/summary.json).
 
 2026-11-22 · [#497](https://github.com/taejunyun1/Tasted_it/pull/497) `d05b1d4` 병합. [분류 지도 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44982572606) 4/4 통과. [로컬 확인](https://github.com/taejunyun1/Tasted_it/blob/main/docs/evidence/cst-category-mobile-focus-20261122/summary.json).

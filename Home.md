@@ -1,5 +1,11 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-22 · [#502](https://github.com/taejunyun1/Tasted_it/pull/502) `049b623` 병합. 충전 필수 코스의 장소별 주차 후보에 거리 기준을 충족한 현장 충전 주차장을 유지한다.
+
+2026-11-22 · [#501](https://github.com/taejunyun1/Tasted_it/pull/501) `3c6cae0` 병합. 비밀번호 재설정과 로그인이 겹칠 때 최신 자격 증명을 확인한 뒤 세션을 발급한다.
+
+2026-11-22 · [#500](https://github.com/taejunyun1/Tasted_it/pull/500) `9613a78` 병합. 회원 제안·리뷰어 화면 응답을 필요한 값으로 줄이고 공개 자격이 있는 리뷰어에게 프로필 링크를 표시한다.
+
 2026-11-22 · [#498](https://github.com/taejunyun1/Tasted_it/pull/498) `af4ad05` 병합. 확인된 주차 운영시간만 코스에 반영한다.
 
 2026-11-22 · [#497](https://github.com/taejunyun1/Tasted_it/pull/497) `d05b1d4` 병합. 좁은 분류 지도에서 표시 중인 화면을 키보드와 보조기기로 탐색한다.
