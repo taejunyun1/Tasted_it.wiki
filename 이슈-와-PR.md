@@ -1,5 +1,9 @@
 # 이슈와 PR
 
+2026-11-22 · [#487](https://github.com/taejunyun1/Tasted_it/pull/487) MERGED `e3f4af1`, 필수 CI 4/4. [#475 운영 기록](https://github.com/taejunyun1/Tasted_it/pull/475)의 최종 집계를 SSOT에 반영했다.
+
+2026-11-22 · [#486](https://github.com/taejunyun1/Tasted_it/pull/486) MERGED `ab3c395`, 필수 CI 4/4. [T06 추천 검증](https://github.com/taejunyun1/Tasted_it/blob/main/docs/evidence/cst-neutral-rating-fallback-20261122/summary.json).
+
 2026-11-22 · [#484](https://github.com/taejunyun1/Tasted_it/pull/484) MERGED `c43e0c7`, 필수 CI 4/4. [T07 검증](https://github.com/taejunyun1/Tasted_it/blob/main/docs/evidence/cst-detail-modal-20261122/summary.json).
 
 2026-11-22 · [#483](https://github.com/taejunyun1/Tasted_it/pull/483) MERGED `d16881d`, 필수 CI 4/4. [T03/S06 OAuth 실패 복구 검증](https://github.com/taejunyun1/Tasted_it/blob/main/docs/evidence/cst-oauth-recovery-20261122/summary.json).

@@ -1,5 +1,9 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-22 · [#487](https://github.com/taejunyun1/Tasted_it/pull/487) `e3f4af1` 병합. 델깜포 상세주소와 공개 70곳·보류 13곳을 서비스 SSOT에 직접 기록했다.
+
+2026-11-22 · [#486](https://github.com/taejunyun1/Tasted_it/pull/486) `ab3c395` 병합. 추천 점수 재계산 중 기존 가중치와 중립 보정을 적용한다. B17·#397 HOLD.
+
 2026-11-22 · [#484](https://github.com/taejunyun1/Tasted_it/pull/484) `c43e0c7` 병합. 모바일 전체 상세의 배경 격리와 지도·목록 초점 복원을 적용했다. B17·#397 HOLD.
 
 2026-11-22 · [#483](https://github.com/taejunyun1/Tasted_it/pull/483) `d16881d` 병합. Google·NAVER 로그인 실패 후 원래 목적지와 재시도를 연결했다. B17·#397 HOLD.
