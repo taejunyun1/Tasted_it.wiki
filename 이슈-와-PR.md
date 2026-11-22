@@ -1,6 +1,6 @@
 # 이슈와 PR
 
-2026-11-22 · #471 진행. [#480](https://github.com/taejunyun1/Tasted_it/pull/480) `41e1007` · [#481](https://github.com/taejunyun1/Tasted_it/pull/481) `0f7a032` OPEN. 각각 데스크톱·모바일 검증 증거를 첨부했다.
+2026-11-22 · #471 진행. [#480](https://github.com/taejunyun1/Tasted_it/pull/480) MERGED 896bd80 · [#481](https://github.com/taejunyun1/Tasted_it/pull/481) MERGED d57ad19. 각 필수 CI 네 항목 통과.
 
 2026-11-22 · [#479](https://github.com/taejunyun1/Tasted_it/pull/479) MERGED `e409be3`, 필수 CI 4/4. #475 운영 결과와 서비스 SSOT를 연결했다.
 

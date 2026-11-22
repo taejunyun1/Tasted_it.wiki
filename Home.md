@@ -1,6 +1,6 @@
 # Re:Taste (Tasted_it) 진행 현황
 
-2026-11-22 · #471 공개 목록·지도 왕복과 코스 영업시간의 로컬 검증 완료. [#480](https://github.com/taejunyun1/Tasted_it/pull/480) · [#481](https://github.com/taejunyun1/Tasted_it/pull/481) 필수 CI 진행. B17·#397 HOLD.
+2026-11-22 · #471 공개 탐색·코스 보완 병합. [#480](https://github.com/taejunyun1/Tasted_it/pull/480) 896bd80 · [#481](https://github.com/taejunyun1/Tasted_it/pull/481) d57ad19. B17·#397 HOLD.
 
 2026-11-22 · [#479](https://github.com/taejunyun1/Tasted_it/pull/479) `e409be3` 병합. #475 상세주소 정정 후 1곳 추가 공개. 누적 70곳(광주 32·전남 19·전북 19)·보류 13곳. B17·#397 HOLD.
 
