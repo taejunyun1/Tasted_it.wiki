@@ -1,5 +1,9 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-22 · [#495](https://github.com/taejunyun1/Tasted_it/pull/495) `65559f5` 병합. 분류 지도와 목록에서 같은 페이지를 탐색한다.
+
+2026-11-22 · [#494](https://github.com/taejunyun1/Tasted_it/pull/494) `84ec24f` 병합. 장소 상세와 승인 리뷰어 공개 프로필을 연결한다.
+
 2026-11-22 · [#492](https://github.com/taejunyun1/Tasted_it/pull/492) `296cb43` 병합. 비밀번호 재설정 뒤 원래 장소로 돌아가며 이전 세션 철회까지 함께 확정한다.
 
 2026-11-22 · [#491](https://github.com/taejunyun1/Tasted_it/pull/491) `ed195de` 병합. 회원 제안 검수의 경합을 차단하고 승인 결과를 대기열에 유지한다.
