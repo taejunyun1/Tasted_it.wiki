@@ -1,5 +1,9 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-22 · [#489](https://github.com/taejunyun1/Tasted_it/pull/489) `d16b604` 병합. 주차 조회가 실패해도 음식 코스와 조건을 유지한다.
+
+2026-11-22 · [#488](https://github.com/taejunyun1/Tasted_it/pull/488) `31921c5` 병합. 전북 위치에서 내 주변 지도 결과를 탐색할 수 있다.
+
 2026-11-22 · [#485](https://github.com/taejunyun1/Tasted_it/pull/485) `ea2c2c3` 병합. 목록·홈 지도·분류 지도에서 로그인한 뒤 같은 모바일 장소 상세로 돌아간다.
 
 2026-11-22 · [#487](https://github.com/taejunyun1/Tasted_it/pull/487) `e3f4af1` 병합. 델깜포 상세주소와 공개 70곳·보류 13곳을 서비스 SSOT에 직접 기록했다.
