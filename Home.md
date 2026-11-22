@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-22 · [#485](https://github.com/taejunyun1/Tasted_it/pull/485) `ea2c2c3` 병합. 목록·홈 지도·분류 지도에서 로그인한 뒤 같은 모바일 장소 상세로 돌아간다.
+
 2026-11-22 · [#487](https://github.com/taejunyun1/Tasted_it/pull/487) `e3f4af1` 병합. 델깜포 상세주소와 공개 70곳·보류 13곳을 서비스 SSOT에 직접 기록했다.
 
 2026-11-22 · [#486](https://github.com/taejunyun1/Tasted_it/pull/486) `ab3c395` 병합. 추천 점수 재계산 중 기존 가중치와 중립 보정을 적용한다. B17·#397 HOLD.
