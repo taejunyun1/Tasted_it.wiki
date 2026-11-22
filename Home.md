@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-22 · [#496](https://github.com/taejunyun1/Tasted_it/pull/496) `ed5d23d` 병합. 접힌 모바일 탐색 지도에 페이지 제목을 표시했고, 부분 검수 9건을 기록했다.
+
 2026-11-22 · [#493](https://github.com/taejunyun1/Tasted_it/pull/493) `1860860` 병합. 장소별 도보거리·요금·면수·충전기 설치 근거를 표시한다.
 
 2026-11-22 · [#495](https://github.com/taejunyun1/Tasted_it/pull/495) `65559f5` 병합. 분류 지도와 목록에서 같은 페이지를 탐색한다.
