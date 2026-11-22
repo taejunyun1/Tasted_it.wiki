@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-22 · #471 운영 migration 원장 56개를 읽기 전용으로 대조했다. 최신 main의 합성 복원은 통과했고, 현재 운영 schema에 대한 호환 증거를 [#507](https://github.com/taejunyun1/Tasted_it/pull/507)에 기록했다.
+
 2026-11-22 · [#505](https://github.com/taejunyun1/Tasted_it/pull/505) `bc7241d` 병합. 같은 합성 장소의 재반입·B09 공개·S07 정정을 이어서 검증하고 부분 실행 9건을 기록했다.
 
 2026-11-22 · [#504](https://github.com/taejunyun1/Tasted_it/pull/504) `3bbd14f` 병합. 합성 Google·NAVER 콜백에서 비회원 취향·저장 승계와 원래 상세 복귀를 검증했다.

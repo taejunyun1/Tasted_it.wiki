@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-11-22 · [#506](https://github.com/taejunyun1/Tasted_it/pull/506) · [#507](https://github.com/taejunyun1/Tasted_it/pull/507) · [#508](https://github.com/taejunyun1/Tasted_it/pull/508) · [#509](https://github.com/taejunyun1/Tasted_it/pull/509) · [#510](https://github.com/taejunyun1/Tasted_it/pull/510)의 로컬 검증을 마쳤으며 필수 CI가 진행 중이다. 자동 검수 복구, 운영 schema 대조, 빈 장소 목록, 평가·저장과 B09 사용량 조회를 다뤘다.
+
 2026-11-22 · [#505](https://github.com/taejunyun1/Tasted_it/pull/505) `bc7241d` 병합. 필수 CI 4/4 통과. 첫 실행의 Chromium 합성 사진 캡처 오류는 동일 커밋의 기존 반려 시나리오 로컬 1건과 실패한 작업 재실행으로 확인했다. [CI 재실행](https://github.com/taejunyun1/Tasted_it/actions/runs/44983258891/attempts/2) · [검수 실행 원장](https://github.com/taejunyun1/Tasted_it/blob/main/docs/evidence/cst-20261210/execution-log.csv)
 
 2026-11-22 · [#504](https://github.com/taejunyun1/Tasted_it/pull/504) `3bbd14f` 병합. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44983061035) 4/4. [검증](https://github.com/taejunyun1/Tasted_it/blob/main/docs/evidence/cst-oauth-success-20261122/summary.json).
