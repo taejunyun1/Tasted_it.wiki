@@ -1,5 +1,11 @@
 # 이슈와 PR
 
+2026-11-22 · [#504](https://github.com/taejunyun1/Tasted_it/pull/504) `3bbd14f` 병합. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44983061035) 4/4. [검증](https://github.com/taejunyun1/Tasted_it/blob/main/docs/evidence/cst-oauth-success-20261122/summary.json).
+
+2026-11-22 · [#499](https://github.com/taejunyun1/Tasted_it/pull/499) `acb7cfd` 병합. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44982998607) 4/4. [검증](https://github.com/taejunyun1/Tasted_it/blob/main/docs/evidence/cst-reviewer-trust-current-input-20261122/summary.json).
+
+2026-11-22 · [#503](https://github.com/taejunyun1/Tasted_it/pull/503) `805054f` 병합. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44982899546) 4/4. [검증](https://github.com/taejunyun1/Tasted_it/blob/main/docs/evidence/cst-map-location-intent-20261122/summary.json).
+
 2026-11-22 · [#502](https://github.com/taejunyun1/Tasted_it/pull/502) `049b623` 병합. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44982820836) 4/4. [검증](https://github.com/taejunyun1/Tasted_it/blob/main/docs/evidence/cst-required-ev-candidate-20261122/summary.json).
 
 2026-11-22 · [#501](https://github.com/taejunyun1/Tasted_it/pull/501) `3c6cae0` 병합. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44982819805) 4/4. [검증](https://github.com/taejunyun1/Tasted_it/blob/main/docs/evidence/cst-password-session-consistency-20261122/summary.json).

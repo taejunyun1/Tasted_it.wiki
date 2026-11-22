@@ -1,5 +1,11 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-22 · [#504](https://github.com/taejunyun1/Tasted_it/pull/504) `3bbd14f` 병합. 합성 Google·NAVER 콜백에서 비회원 취향·저장 승계와 원래 상세 복귀를 검증했다.
+
+2026-11-22 · [#499](https://github.com/taejunyun1/Tasted_it/pull/499) `acb7cfd` 병합. 이전 합의가 돌아오면 해당 리뷰어 신뢰도가 다시 적용된다. 진행 중인 점수 계산은 최신 신뢰도를 확인한다.
+
+2026-11-22 · [#503](https://github.com/taejunyun1/Tasted_it/pull/503) `805054f` 병합. 새 지도 탐색이 늦은 위치 응답에 덮이지 않는다. 펼치거나 접은 모바일 추천 화면에서 제목과 상태를 확인한다.
+
 2026-11-22 · [#502](https://github.com/taejunyun1/Tasted_it/pull/502) `049b623` 병합. 충전 필수 코스의 장소별 주차 후보에 거리 기준을 충족한 현장 충전 주차장을 유지한다.
 
 2026-11-22 · [#501](https://github.com/taejunyun1/Tasted_it/pull/501) `3c6cae0` 병합. 비밀번호 재설정과 로그인이 겹칠 때 최신 자격 증명을 확인한 뒤 세션을 발급한다.
