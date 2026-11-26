@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-26 · [#560](https://github.com/taejunyun1/Tasted_it/pull/560)에 공개 작성자 프로필의 직접인증 방문 사진을 연결했다. #533 운영 전환은 예약 점검 대기다.
+
 2026-11-26 · [#559](https://github.com/taejunyun1/Tasted_it/pull/559) `8605b4d`에 Re:Taste 자체 방문 콘텐츠의 직접인증 표기와 A·B 운영 접수 순서를 병합했다. 운영 전환은 선행 정기 점검 대기다.
 
 2026-11-26 · [#558](https://github.com/taejunyun1/Tasted_it/pull/558) `e28b95d`에서 검증한 원본 세 장의 운영 반입 범위를 병합했다. #556의 정확한 운영 버전·정기 점검과 첫 사진 공개가 선행한다.
