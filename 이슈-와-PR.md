@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-11-26 · [#559](https://github.com/taejunyun1/Tasted_it/pull/559) `b26b62a` 갱신 · A·B 직접인증 운영 절차와 공개 표기. 필수 CI 진행 중.
+
 2026-11-26 · [#558](https://github.com/taejunyun1/Tasted_it/pull/558)를 필수 CI 4/4 이후 `e28b95d`에 병합했다. 브라우저 검사는 같은 커밋에서 재실행해 통과했다.
 
 2026-11-26 · [#557](https://github.com/taejunyun1/Tasted_it/pull/557)를 필수 CI 4/4 이후 `e021071`에 병합했다. 데스크톱·모바일의 실제 반려와 재신청을 격리 검증했다.

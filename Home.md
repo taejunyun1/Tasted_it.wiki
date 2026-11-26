@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-26 · [#559](https://github.com/taejunyun1/Tasted_it/pull/559) 직접인증 A·B 운영 접수 계획에 공개 표기와 첫 공개 확인을 반영했다. 운영은 선행 정기 점검 대기다.
+
 2026-11-26 · [#558](https://github.com/taejunyun1/Tasted_it/pull/558) `e28b95d`에서 검증한 원본 세 장의 운영 반입 범위를 병합했다. #556의 정확한 운영 버전·정기 점검과 첫 사진 공개가 선행한다.
 
 2026-11-26 · [#557](https://github.com/taejunyun1/Tasted_it/pull/557) `e021071`에서 직접인증 신청 결과·재신청과 동시 제출 보호를 병합했다. 일반 장소 원본 3장은 격리 검증을 마쳤다. #533 운영 전환은 예약 점검 대기다.
