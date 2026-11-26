@@ -1,5 +1,9 @@
 # 이슈와 PR
 
+2026-11-26 · [#520](https://github.com/taejunyun1/Tasted_it/pull/520) `f4a4878` 병합. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/45766665994) 4/4. [#515](https://github.com/taejunyun1/Tasted_it/issues/515)의 운영 사진 활성화와 잔여 수집은 대기다.
+
+2026-11-26 · [#519](https://github.com/taejunyun1/Tasted_it/pull/519) `a2f7687` 병합. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/45766090071) 4/4. [#511](https://github.com/taejunyun1/Tasted_it/issues/511)의 클라우드 후보·운영 참여자는 대기다.
+
 2026-11-26 · [#518](https://github.com/taejunyun1/Tasted_it/pull/518) `eec5b66` 병합. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/45764551708) 4/4. 운영 전환과 실제 두 명의 참여는 [#511](https://github.com/taejunyun1/Tasted_it/issues/511)에 남았다.
 
 2026-11-26 · [#517](https://github.com/taejunyun1/Tasted_it/pull/517) `cbbbd56` 병합. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/45764356403) 4/4. [#515](https://github.com/taejunyun1/Tasted_it/issues/515) 운영 사진 등록과 기능 활성화는 대기다.
