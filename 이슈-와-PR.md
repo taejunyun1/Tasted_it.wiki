@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-11-26 · [#511](https://github.com/taejunyun1/Tasted_it/issues/511) 학생 리뷰어와 공개 장소 사진 실증 추적. [#512](https://github.com/taejunyun1/Tasted_it/pull/512) · [#513](https://github.com/taejunyun1/Tasted_it/pull/513) · [#514](https://github.com/taejunyun1/Tasted_it/pull/514) 필수 CI 진행 중.
+
 2026-11-26 · #506–#510을 모두 병합했다. 각 PR 최신 커밋의 필수 CI 4/4 통과. [#506](https://github.com/taejunyun1/Tasted_it/pull/506) `763927e` [CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44984403427) · [#507](https://github.com/taejunyun1/Tasted_it/pull/507) `96cbbec` [CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44984768315) · [#508](https://github.com/taejunyun1/Tasted_it/pull/508) `18e5243` [CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44984756316) · [#509](https://github.com/taejunyun1/Tasted_it/pull/509) `f5b2c09` [CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44984495724) · [#510](https://github.com/taejunyun1/Tasted_it/pull/510) `4f8bb3d` [CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44984623207)
 
 2026-11-22 · [#505](https://github.com/taejunyun1/Tasted_it/pull/505) `bc7241d` 병합. 필수 CI 4/4 통과. 첫 실행의 Chromium 합성 사진 캡처 오류는 동일 커밋의 기존 반려 시나리오 로컬 1건과 실패한 작업 재실행으로 확인했다. [CI 재실행](https://github.com/taejunyun1/Tasted_it/actions/runs/44983258891/attempts/2) · [검수 실행 원장](https://github.com/taejunyun1/Tasted_it/blob/main/docs/evidence/cst-20261210/execution-log.csv)
