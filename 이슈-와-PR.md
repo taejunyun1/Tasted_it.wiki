@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-11-26 · [#527](https://github.com/taejunyun1/Tasted_it/pull/527) `5f9c899` 병합. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/45772977898) 4/4. 운영 사진 26/78곳과 실제 A·B 좌석 결정을 SSOT에 반영했다. A·B 자격의 합성 로컬 제출·공개·철회도 확인했다. [#511](https://github.com/taejunyun1/Tasted_it/issues/511)
+
 2026-11-26 · [#525](https://github.com/taejunyun1/Tasted_it/pull/525) `bd8e66e`와 [#526](https://github.com/taejunyun1/Tasted_it/pull/526) `63db725` 병합. [#525 필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/45770915494) · [#526 필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/45771136968) 각각 4/4. 운영 Worker `6b8f3892` 100%, 장소 원장 856건과 적용 장부 56개를 대조했다.
 
 2026-11-26 · [#523](https://github.com/taejunyun1/Tasted_it/pull/523) `5ae1f68` 병합. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/45768987905/attempts/2) 4/4. 원격 합성 실증 결과를 [12월 10일 SSOT](https://github.com/taejunyun1/Tasted_it/blob/main/docs/plans/2026-11-13-cst-service-ssot.md)와 학생 운영 절차에 반영했다.
