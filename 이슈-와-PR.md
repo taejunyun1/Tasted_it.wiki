@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-11-26 · 직접인증 표기 후속 [#545](https://github.com/taejunyun1/Tasted_it/pull/545)를 `0dbbfd0`에 병합했다. 실제 두 참여자의 전환은 [#511 직접인증 참여](https://github.com/taejunyun1/Tasted_it/issues/511)에서 추적한다.
+
 2026-11-26 · 후속 일반 장소 사진 호환 경로 [#544](https://github.com/taejunyun1/Tasted_it/pull/544)를 `0459ae3`에 병합했다. 실제 사진 출처 확대와 운영 반입은 [#515](https://github.com/taejunyun1/Tasted_it/issues/515)에서 추적한다.
 
 2026-11-26 · 후속 장소 검색과 신청 안내를 [#543](https://github.com/taejunyun1/Tasted_it/pull/543)로 병합했다. [#511](https://github.com/taejunyun1/Tasted_it/issues/511)에서 운영 전환과 실제 활동을 추적한다. [#515](https://github.com/taejunyun1/Tasted_it/issues/515)의 일반 장소 사진용 0063·0064는 0065 이후 순서로 격리 D1에서 대조했다.
