@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-11-27 · [#585](https://github.com/taejunyun1/Tasted_it/pull/585) 개설. #515의 미완료 일반 사진을 #563 신청 전용 버전에서 이어가는 조건과 한도를 기록한다.
+
 2026-11-27 · [#584](https://github.com/taejunyun1/Tasted_it/pull/584) 필수 CI 4/4로 `dd4e982`에 병합. #556 운영과 Instagram 실표시·출처, Facebook·TikTok 후속 검색을 SSOT에 기록했다.
 
 2026-11-27 · [#583](https://github.com/taejunyun1/Tasted_it/pull/583)에서 실증 뒤의 미디어 전환 후보와 접수 상태별 복구를 고정했다. 두 설정의 모의 업로드와 격리 A·B/접수 종료 검증을 통과했다. 필수 CI 4/4로 `a1c7052`에 병합했다. 운영 선행 증거 대기.
