@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-11-26 · [#531](https://github.com/taejunyun1/Tasted_it/pull/531) `bca705d`, [#533](https://github.com/taejunyun1/Tasted_it/pull/533) `59f09e2`, [#532](https://github.com/taejunyun1/Tasted_it/pull/532) `4160652` 병합. 각 필수 CI 4개를 통과했다. 운영 사진 30곳은 [#529 영수증](https://github.com/taejunyun1/Tasted_it/pull/529)에서 추적하고 A·B 접수는 [#511](https://github.com/taejunyun1/Tasted_it/issues/511)에서 추적한다.
+
 2026-11-26 · [#528](https://github.com/taejunyun1/Tasted_it/pull/528) `c16fff1`와 [#529](https://github.com/taejunyun1/Tasted_it/pull/529) `425d9b9`를 병합했다. [#528 필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/45774278686)와 [#529 필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/45774466595) 각각 4/4이며, 운영 사진 30곳의 영수증을 #529에 기록했다. [#530](https://github.com/taejunyun1/Tasted_it/pull/530) `93dbe53`와 [필수 CI 4/4](https://github.com/taejunyun1/Tasted_it/actions/runs/45774924892).
 
 2026-11-26 · [#527](https://github.com/taejunyun1/Tasted_it/pull/527) `5f9c899` 병합. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/45772977898) 4/4. 운영 사진 26/78곳과 실제 A·B 좌석 결정을 SSOT에 반영했다. A·B 자격의 합성 로컬 제출·공개·철회도 확인했다. [#511](https://github.com/taejunyun1/Tasted_it/issues/511)
