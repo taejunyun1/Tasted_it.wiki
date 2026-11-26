@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-11-26 · [#524](https://github.com/taejunyun1/Tasted_it/pull/524) `9739d8b` 병합. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/45769327536) 4/4. [#515](https://github.com/taejunyun1/Tasted_it/issues/515) 누적 22곳과 운영 호환 검토를 기록했다.
+
 2026-11-26 · [#522](https://github.com/taejunyun1/Tasted_it/pull/522) `3133c87` 병합. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/45767927523) 4/4. [#515](https://github.com/taejunyun1/Tasted_it/issues/515) 일반 장소 59곳과 운영 활성화 대기.
 
 2026-11-26 · [#521 실행 영수증](https://github.com/taejunyun1/Tasted_it/pull/521) `d8aefa0` 병합. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/45767707113) 4/4. [#511](https://github.com/taejunyun1/Tasted_it/issues/511) 분리 클라우드 합성 실증 완료. 운영 계정 전환과 안내 메일은 대기다.
