@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-11-27 · [#593](https://github.com/taejunyun1/Tasted_it/pull/593) `ace397d` 병합. [#511](https://github.com/taejunyun1/Tasted_it/issues/511) 직접인증 사진 회수 보완을 실증 뒤 후보에 반영했다.
+
 2026-11-27 · [#592](https://github.com/taejunyun1/Tasted_it/pull/592) `2b2e828` 병합. [#511](https://github.com/taejunyun1/Tasted_it/issues/511)의 직접인증 사진 회수 경로를 보완했다.
 
 2026-11-27 · [#591](https://github.com/taejunyun1/Tasted_it/pull/591) `c0b0d48` 병합. [#515](https://github.com/taejunyun1/Tasted_it/issues/515) 운영 미디어 후보에 #590의 검증한 상세 배치를 반영했다.
