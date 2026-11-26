@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-11-26 · 로컬 접수 전환 준비 [#542](https://github.com/taejunyun1/Tasted_it/pull/542)를 `55b13f7`에 병합했다. 실제 참여자 신청·승인과 단계 전환은 [#511](https://github.com/taejunyun1/Tasted_it/issues/511), 일반 장소 사진은 [#515](https://github.com/taejunyun1/Tasted_it/issues/515)에서 추적한다.
+
 2026-11-26 · #541 `1275d4e` 병합. 직접인증 표기는 [#511](https://github.com/taejunyun1/Tasted_it/issues/511)의 실증에서 추적한다. [#541](https://github.com/taejunyun1/Tasted_it/pull/541)
 
 2026-11-26 · #539 `f4f84bd`, #540 `332da03` 병합. 공개 사진은 #515, 모바일 상세와 실제 지도는 #471에서 추적한다. [#539](https://github.com/taejunyun1/Tasted_it/pull/539) · [#540](https://github.com/taejunyun1/Tasted_it/pull/540) · [#515](https://github.com/taejunyun1/Tasted_it/issues/515) · [#471](https://github.com/taejunyun1/Tasted_it/issues/471)

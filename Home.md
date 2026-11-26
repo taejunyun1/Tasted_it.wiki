@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-26 · 직접인증 실증의 접수 종료·A만·A와 B 설정을 준비하고 main에 병합했다. 격리 환경에서 접수 범위와 종료 뒤 기존 승인 사진 조회를 확인했다. 운영 TEMP 사진 100장의 실제 디코딩도 확인했다. [#542](https://github.com/taejunyun1/Tasted_it/pull/542)
+
 2026-11-26 · 자체 방문 콘텐츠와 공개 작성자의 명칭을 **직접인증**으로 정했다. 데스크톱과 모바일에서 제목·사진 출처·프로필을 확인해 main `1275d4e`에 병합했다. 운영 적용은 대기다. [#541](https://github.com/taejunyun1/Tasted_it/pull/541)
 
 2026-11-26 · main `332da03`에서 홈·목록·분류 지도 모바일 상세에 바로 평가·저장하는 경로를 병합했다. 합성 A·B의 첫 리뷰·사진 공개·철회도 통합 빌드에서 확인했다. 일반 공개 사진은 운영 30곳, 저장소 38곳이다. 운영 적용은 대기다. [#540](https://github.com/taejunyun1/Tasted_it/pull/540) · [#539](https://github.com/taejunyun1/Tasted_it/pull/539)
