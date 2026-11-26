@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-11-27 · [#587](https://github.com/taejunyun1/Tasted_it/pull/587) 개설. 승인된 후속 전환 순서와 한도에 #586 후보를 고정한다.
+
 2026-11-27 · [#585](https://github.com/taejunyun1/Tasted_it/pull/585) `b931ad8`, [#586](https://github.com/taejunyun1/Tasted_it/pull/586) `074fa0b` 병합. 신청 전용 전환 이후 기존 사진 처리 범위와, 영상 네 곳의 단일 출처·네이버 대체 경로를 SSOT에 기록했다.
 
 2026-11-27 · [#584](https://github.com/taejunyun1/Tasted_it/pull/584) 필수 CI 4/4로 `dd4e982`에 병합. #556 운영과 Instagram 실표시·출처, Facebook·TikTok 후속 검색을 SSOT에 기록했다.
