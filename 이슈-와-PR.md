@@ -1,6 +1,8 @@
 # 이슈와 PR
 
-2026-11-26 · [#547](https://github.com/taejunyun1/Tasted_it/pull/547)를 열었다. TEMP 목록과 홈·분류 지도의 조건 보존, 모바일 장애 안내와 미니맵 분리를 검증했다. 100곳 상한과 분류별 전체 집계는 후속이다.
+2026-11-26 · 올더스캣 한 곳의 B09 공개 회수 실행 범위 [#548](https://github.com/taejunyun1/Tasted_it/pull/548)를 열었다. 기존 ADMIN 대상 화면을 확인했으며 운영 재인증·확정은 대기다.
+
+2026-11-26 · [#547](https://github.com/taejunyun1/Tasted_it/pull/547)를 필수 CI 4/4 통과 후 `4f1a3ad`에 병합했다. TEMP 목록·지도 조건 보존과 모바일 장애 안내를 격리 확인했다. 운영 적용은 대기다.
 
 2026-11-26 · 장소 정보 호환 [#546](https://github.com/taejunyun1/Tasted_it/pull/546)를 `3b97584`에 병합했다. TEMP 목록→지도 필터와 지도 장애 안내 겹침은 [#471](https://github.com/taejunyun1/Tasted_it/issues/471)에서 이어간다.
 
