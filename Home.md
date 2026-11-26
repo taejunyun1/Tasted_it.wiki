@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-27 · [#591](https://github.com/taejunyun1/Tasted_it/pull/591) `c0b0d48` 병합. #590 외부 원문 배치의 실증 후 후보를 고정했다. 현재 단계는 정기 점검 및 실증 확인 대기다.
+
 2026-11-27 · [#590](https://github.com/taejunyun1/Tasted_it/pull/590) `1bccb6e` 병합. 외부 원문의 버튼과 출처를 장소 제목 아래 한 열에 배치했다. 운영 반영은 기존 실증 뒤 전환 단계에서 진행한다.
 
 2026-11-27 · [#589](https://github.com/taejunyun1/Tasted_it/pull/589) 두 최신 미디어 후보를 필수 CI 4/4로 `7259806`에 병합했다. 상세 후보 68곳·원문 링크만 7곳·보류 3곳.

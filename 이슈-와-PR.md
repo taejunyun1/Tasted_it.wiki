@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-11-27 · [#591](https://github.com/taejunyun1/Tasted_it/pull/591) `c0b0d48` 병합. [#515](https://github.com/taejunyun1/Tasted_it/issues/515) 운영 미디어 후보에 #590의 검증한 상세 배치를 반영했다.
+
 2026-11-27 · [#590](https://github.com/taejunyun1/Tasted_it/pull/590) `1bccb6e` 병합. [#471](https://github.com/taejunyun1/Tasted_it/issues/471) 상세 UI와 [#515](https://github.com/taejunyun1/Tasted_it/issues/515) 공개 원문 연결 기준을 반영했다.
 
 2026-11-27 · [#589](https://github.com/taejunyun1/Tasted_it/pull/589) `7259806` 병합. #588의 소스를 고정했고 실행은 기존 승인 단계와 누적 한도를 따른다.
