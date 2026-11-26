@@ -1,6 +1,6 @@
 # Re:Taste (Tasted_it) 진행 현황
 
-2026-11-27 · [#587](https://github.com/taejunyun1/Tasted_it/pull/587) #586 병합 소스의 후속 미디어 후보 두 설정과 strict 모의 업로드를 확인했다. #583 미실행과 실증 증거가 운영 선행 조건이다.
+2026-11-27 · [#587](https://github.com/taejunyun1/Tasted_it/pull/587) 후속 미디어 후보를 CI 4/4로 `b1067ab`에 병합했다. #583 미실행·기존 사진 및 A·B 실증 결과 확인 뒤 한 후보를 사용한다.
 
 2026-11-27 · [#586](https://github.com/taejunyun1/Tasted_it/pull/586) 원본 영상 네 곳을 CI 4/4로 `074fa0b`에 병합했다. 일반 78곳 후보 상세 표시 66곳·원문 링크 9곳·보류 3곳. 운영 TEMP 카드 100곳의 이미지 경로를 확인했다. [#585](https://github.com/taejunyun1/Tasted_it/pull/585) 사진 실행 범위 병합 `b931ad8`.
 
