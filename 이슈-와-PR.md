@@ -1,6 +1,6 @@
 # 이슈와 PR
 
-2026-11-26 · [#556](https://github.com/taejunyun1/Tasted_it/pull/556)를 열었다. #552의 미실행 후속안을 대체하며 #533의 운영 실행 조건을 따른다.
+2026-11-26 · [#556](https://github.com/taejunyun1/Tasted_it/pull/556)을 필수 CI 4/4로 `6e1b2d0`에 병합했다. #552 미실행 후속안을 대체하며 #533의 운영 조건이 선행한다.
 
 2026-11-26 · 관리자 원본 첨부 [#555](https://github.com/taejunyun1/Tasted_it/pull/555)를 필수 CI 4/4 뒤 `2911bd4`에 병합했다. 검수 대기·비공개 저장과 감사 실패 복구를 데스크톱·모바일에서 확인했다.
 
