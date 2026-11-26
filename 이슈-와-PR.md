@@ -1,6 +1,6 @@
 # 이슈와 PR
 
-2026-11-26 · 직접인증 후보 접수 보호 [#549](https://github.com/taejunyun1/Tasted_it/pull/549)과 공개 장소 페이지 이동 [#550](https://github.com/taejunyun1/Tasted_it/pull/550)을 열었다. 두 변경의 로컬 검증을 통과했으며 필수 CI가 진행 중이다.
+2026-11-26 · 직접인증 접수 보호 [#549](https://github.com/taejunyun1/Tasted_it/pull/549), 관리자 검수 표기 [#551](https://github.com/taejunyun1/Tasted_it/pull/551), 공개 장소 페이지 이동 [#550](https://github.com/taejunyun1/Tasted_it/pull/550)을 필수 CI 각 4/4 뒤 병합했다.
 
 2026-11-26 · 올더스캣 한 곳의 B09 공개 회수 실행 범위 [#548](https://github.com/taejunyun1/Tasted_it/pull/548)를 `13be8bf`에 병합했다. 기존 ADMIN 대상 화면을 확인했고 운영 확정은 재인증 대기다.
 
