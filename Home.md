@@ -1,6 +1,6 @@
 # Re:Taste (Tasted_it) 진행 현황
 
-2026-11-27 · [#588](https://github.com/taejunyun1/Tasted_it/pull/588) 장소 원본 영상 두 곳을 데스크톱·320px에서 검증했다. 일반 78곳 소스 후보는 상세 표시 68곳, 원문 링크 7곳, 보류 3곳.
+2026-11-27 · [#588](https://github.com/taejunyun1/Tasted_it/pull/588) 원본 영상 두 곳과 출처를 확인하고 CI 4/4로 `3823308`에 병합했다. 일반 78곳 소스 후보는 상세 표시 68곳·원문 링크 7곳·보류 3곳.
 
 2026-11-27 · [#587](https://github.com/taejunyun1/Tasted_it/pull/587) 후속 미디어 후보를 CI 4/4로 `b1067ab`에 병합했다. #583 미실행·기존 사진 및 A·B 실증 결과 확인 뒤 한 후보를 사용한다.
 

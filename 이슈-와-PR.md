@@ -1,6 +1,6 @@
 # 이슈와 PR
 
-2026-11-27 · [#588](https://github.com/taejunyun1/Tasted_it/pull/588) 개설. 두 장소의 공개 영상과 기존 원문의 대체 경로를 기록했다. 필수 CI 진행 중.
+2026-11-27 · [#588](https://github.com/taejunyun1/Tasted_it/pull/588) 필수 CI 4/4로 `3823308` 병합. 데스크톱·모바일과 기존 원문 경로를 SSOT에 기록했다.
 
 2026-11-27 · [#587](https://github.com/taejunyun1/Tasted_it/pull/587) `b1067ab` 병합. #586 소스의 배포 후보를 고정했다. 운영 선행 증거 대기.
 
