@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-26 · A·B 운영 1단계의 고정 빌드와 운영 장부·원장·좌석을 대조했다. 저장 로그 접근이 제한되어 정확한 Worker 버전을 제공하는 실시간 로그 경로를 확인했다. 21:47 KST 예약 실행 대기다. [#511 사전점검](https://github.com/taejunyun1/Tasted_it/issues/511#issuecomment-7187468433)
+
 2026-11-26 · 직접인증 실증의 접수 종료·A만·A와 B 설정을 준비하고 main에 병합했다. 격리 환경에서 접수 범위와 종료 뒤 기존 승인 사진 조회를 확인했다. 운영 TEMP 사진 100장의 실제 디코딩도 확인했다. [#542](https://github.com/taejunyun1/Tasted_it/pull/542)
 
 2026-11-26 · 자체 방문 콘텐츠와 공개 작성자의 명칭을 **직접인증**으로 정했다. 데스크톱과 모바일에서 제목·사진 출처·프로필을 확인해 main `1275d4e`에 병합했다. 운영 적용은 대기다. [#541](https://github.com/taejunyun1/Tasted_it/pull/541)
