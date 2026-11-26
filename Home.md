@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-26 · 방문 리뷰의 장소 검색과 상세주소를 실증 호환 빌드에 연결하고, 신청 화면에 직접인증 소개 정보의 공개 범위를 표시했다. 현재 소스 `a18173e`. 운영 적용은 대기다. [#543](https://github.com/taejunyun1/Tasted_it/pull/543)
+
 2026-11-26 · A·B 운영 1단계의 고정 빌드와 운영 장부·원장·좌석을 대조했다. 저장 로그 접근이 제한되어 정확한 Worker 버전을 제공하는 실시간 로그 경로를 확인했다. 21:47 KST 예약 실행 대기다. [#511 사전점검](https://github.com/taejunyun1/Tasted_it/issues/511#issuecomment-7187468433)
 
 2026-11-26 · 직접인증 실증의 접수 종료·A만·A와 B 설정을 준비하고 main에 병합했다. 격리 환경에서 접수 범위와 종료 뒤 기존 승인 사진 조회를 확인했다. 운영 TEMP 사진 100장의 실제 디코딩도 확인했다. [#542](https://github.com/taejunyun1/Tasted_it/pull/542)
