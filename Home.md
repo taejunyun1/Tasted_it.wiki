@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-26 · 직접인증 참여 신청 결과·재신청과 동시 제출 보호를 [#557](https://github.com/taejunyun1/Tasted_it/pull/557)에서 로컬 검증했다. 일반 장소 사진 원본 3장도 첨부·공개를 격리 확인했다. 운영 전환은 #533 예약 점검부터 진행한다.
+
 2026-11-26 · 직접인증 표기·인증 복귀·일반 장소 원본 한 장의 통합 전환안 [#556](https://github.com/taejunyun1/Tasted_it/pull/556)을 필수 CI 4/4로 `6e1b2d0`에 병합했다. 운영 전환은 #533 정기 점검 이후다.
 
 2026-11-26 · 직접인증 접수 종료 운영안 [#552](https://github.com/taejunyun1/Tasted_it/pull/552)을 병합했다. 인증 복귀 [#553](https://github.com/taejunyun1/Tasted_it/pull/553)와 사진 원본·출처 [#554](https://github.com/taejunyun1/Tasted_it/pull/554)도 필수 CI 각 4/4 후 병합했다. 운영 1단계·실제 반입은 대기다.
