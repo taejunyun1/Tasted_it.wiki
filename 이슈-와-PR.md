@@ -1,6 +1,6 @@
 # 이슈와 PR
 
-2026-11-26 · 관리자 원본 첨부 [#555](https://github.com/taejunyun1/Tasted_it/pull/555)의 필수 CI가 진행 중이다. 검수 대기·비공개 저장과 감사 실패 복구를 데스크톱·모바일에서 확인했다.
+2026-11-26 · 관리자 원본 첨부 [#555](https://github.com/taejunyun1/Tasted_it/pull/555)를 필수 CI 4/4 뒤 `2911bd4`에 병합했다. 검수 대기·비공개 저장과 감사 실패 복구를 데스크톱·모바일에서 확인했다.
 
 2026-11-26 · 인증 뒤 원래 장소 복귀 [#553](https://github.com/taejunyun1/Tasted_it/pull/553) `52b844e`, 일반 장소 사진 전체 표시와 육모정 반입 준비 [#554](https://github.com/taejunyun1/Tasted_it/pull/554) `5491a5f`를 병합했다. 운영 반영은 대기다.
 
