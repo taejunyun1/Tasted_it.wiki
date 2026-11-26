@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-26 · 자체 방문 콘텐츠의 공개 명칭은 **직접인증**이다. 접수 전 표기를 확인하는 [#549](https://github.com/taejunyun1/Tasted_it/pull/549)과 목록·지도 페이지 이동 [#550](https://github.com/taejunyun1/Tasted_it/pull/550)의 필수 CI를 진행 중이다.
+
 2026-11-26 · [#547](https://github.com/taejunyun1/Tasted_it/pull/547)를 필수 CI 4/4 통과 후 `4f1a3ad`에 병합했다. TEMP 목록·지도 조건 보존과 모바일 장애 안내를 격리 확인했다. 운영 적용은 대기다.
 
 2026-11-26 · 장소 확인일·기록된 영업시간과 미확인 안내, 일반·TEMP 지도 표기를 후속 호환 후보에 연결했다. main `3b97584` 병합, 운영 적용 대기. [#546](https://github.com/taejunyun1/Tasted_it/pull/546)
