@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-26 · 공식 사진 30/78곳을 운영에서 확인했다. Worker `1343a5e8` 100%이며 D1 장부 56개·장소 원장 856건이 일치했다. [#530](https://github.com/taejunyun1/Tasted_it/pull/530) `93dbe53`에서 A·B 사진 제출·검수·철회를 병합했고 운영 접수는 대기다. [#529 운영 영수증](https://github.com/taejunyun1/Tasted_it/pull/529) · [12월 10일 SSOT](https://github.com/taejunyun1/Tasted_it/blob/main/docs/plans/2026-11-13-cst-service-ssot.md)
+
 2026-11-26 · `main` `63db725`. 일반 공개 장소 78곳 중 공식 사진 26곳을 운영에서 확인했다. 실제 학생 참여자는 기존 A·B 좌석으로 정했다. [#526](https://github.com/taejunyun1/Tasted_it/pull/526) · [#511](https://github.com/taejunyun1/Tasted_it/issues/511) · [12월 10일 SSOT](https://github.com/taejunyun1/Tasted_it/blob/main/docs/plans/2026-11-13-cst-service-ssot.md)
 
 2026-11-26 · `main` `9739d8b`. 코테·도리스하우스·홈댄스 공식 사진을 더해 일반 공개 장소 78곳 중 22곳을 연결했다. 운영 활성화와 나머지 56곳은 대기다. [#524](https://github.com/taejunyun1/Tasted_it/pull/524) · [12월 10일 SSOT](https://github.com/taejunyun1/Tasted_it/blob/main/docs/plans/2026-11-13-cst-service-ssot.md)
