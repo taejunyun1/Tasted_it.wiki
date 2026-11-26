@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-11-27 · [#576](https://github.com/taejunyun1/Tasted_it/pull/576)에서 영상 3곳과 사진 원문 6곳을 데스크톱·320px에서 검증했다. 미확인 후보 32곳의 Facebook·TikTok 정확 일치는 0건이다. 필수 CI와 운영 적용은 대기다.
+
 2026-11-27 · [#575](https://github.com/taejunyun1/Tasted_it/pull/575)의 서성식당 해남군 원본 영상 재생·출처·상세 재진입을 검증했다. 필수 CI 4/4를 통과해 `5e1b5a5`로 병합했다. 운영 적용은 대기다.
 
 2026-11-27 · [#574](https://github.com/taejunyun1/Tasted_it/pull/574)의 공식 Instagram 영상 두 건의 실제 재생과 사이트 링크를 검증했다. 필수 CI 4/4를 통과해 `78e0fa0`로 병합했다. 운영 적용은 대기다.
