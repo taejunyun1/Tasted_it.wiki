@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-11-26 · #541 `1275d4e` 병합. 직접인증 표기는 [#511](https://github.com/taejunyun1/Tasted_it/issues/511)의 실증에서 추적한다. [#541](https://github.com/taejunyun1/Tasted_it/pull/541)
+
 2026-11-26 · #539 `f4f84bd`, #540 `332da03` 병합. 공개 사진은 #515, 모바일 상세와 실제 지도는 #471에서 추적한다. [#539](https://github.com/taejunyun1/Tasted_it/pull/539) · [#540](https://github.com/taejunyun1/Tasted_it/pull/540) · [#515](https://github.com/taejunyun1/Tasted_it/issues/515) · [#471](https://github.com/taejunyun1/Tasted_it/issues/471)
 
 2026-11-26 · #538 최신 커밋의 필수 CI 4/4를 통과해 `64ad095`으로 병합했다. 모바일 장소 시트 안 직접 평가는 #471에서 추적한다. [#538](https://github.com/taejunyun1/Tasted_it/pull/538) · [#471](https://github.com/taejunyun1/Tasted_it/issues/471)
