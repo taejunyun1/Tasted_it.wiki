@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-11-26 · [#567](https://github.com/taejunyun1/Tasted_it/pull/567) 열림. #566 호환 선택 옵션, A·B 최종 설정의 strict dry-run과 격리 브라우저를 확인했다. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/45839144760) 실행 중.
+
 2026-11-26 · [#566](https://github.com/taejunyun1/Tasted_it/pull/566) `b64da40` 병합. #471의 골든픽 Tab·Enter·Escape를 합성 D1·Chromium에서 확인했고 [필수 CI 4/4](https://github.com/taejunyun1/Tasted_it/actions/runs/45836459714)를 통과했다.
 
 2026-11-26 · [#565](https://github.com/taejunyun1/Tasted_it/pull/565) `f279385` 병합. 필수 CI 4/4 뒤 부산집 대표 사진 보류와 새 원본을 SSOT·반입 절차에 반영했다.
