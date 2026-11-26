@@ -1,6 +1,8 @@
 # 이슈와 PR
 
-2026-11-27 · [#574](https://github.com/taejunyun1/Tasted_it/pull/574)의 공식 Instagram 영상 두 건의 실제 재생과 사이트 링크를 검증했다. 필수 CI와 운영 적용은 대기다.
+2026-11-27 · [#575](https://github.com/taejunyun1/Tasted_it/pull/575)의 서성식당 해남군 원본 영상 재생·출처·상세 재진입을 검증했다. 필수 CI와 운영 적용은 대기다.
+
+2026-11-27 · [#574](https://github.com/taejunyun1/Tasted_it/pull/574)의 공식 Instagram 영상 두 건의 실제 재생과 사이트 링크를 검증했다. 필수 CI 4/4를 통과해 `78e0fa0`로 병합했다. 운영 적용은 대기다.
 
 2026-11-27 · [#573](https://github.com/taejunyun1/Tasted_it/pull/573)의 업체 사진 원문 3곳과 옛날두부 실제 Threads 사진을 데스크톱·320px에서 확인했다. 필수 CI 4/4를 통과해 `410771b`로 병합했다. 운영 적용은 대기다.
 
