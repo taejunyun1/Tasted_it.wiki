@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-26 · 후속 호환 후보에서 TEMP 목록·지도 왕복과 장애 안내 간격을 데스크톱·320px로 검증했다. [#547](https://github.com/taejunyun1/Tasted_it/pull/547) 필수 CI 진행 중.
+
 2026-11-26 · 장소 확인일·기록된 영업시간과 미확인 안내, 일반·TEMP 지도 표기를 후속 호환 후보에 연결했다. main `3b97584` 병합, 운영 적용 대기. [#546](https://github.com/taejunyun1/Tasted_it/pull/546)
 
 2026-11-26 · 자체 방문은 **직접인증**으로 표시한다. 사진 게시와 별개로 승인된 작성자를 데스크톱 장소와 모바일 시트에 표시한다. main `0dbbfd0` 병합, 운영 적용 대기. [#545](https://github.com/taejunyun1/Tasted_it/pull/545)
