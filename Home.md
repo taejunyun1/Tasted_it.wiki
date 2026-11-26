@@ -1,6 +1,6 @@
 # Re:Taste (Tasted_it) 진행 현황
 
-2026-11-26 · [#511](https://github.com/taejunyun1/Tasted_it/issues/511) 학생 리뷰어 두 명과 POI 사진 출처 실증을 시작했다. 현재 운영의 사진 업로드는 비활성이고 일반 공개 장소 78곳에 대표·승인 리뷰 사진이 없다. 로컬 검증과 CI는 [#512](https://github.com/taejunyun1/Tasted_it/pull/512) · [#513](https://github.com/taejunyun1/Tasted_it/pull/513) · [#514](https://github.com/taejunyun1/Tasted_it/pull/514)에서 추적한다.
+2026-11-26 · main `72b27c5`. #512–#514와 #516의 필수 CI를 통과해 병합했다. 학생 리뷰어와 POI 사진 출처는 로컬 검증을 마쳤고 운영 활성화는 대기다. [#511](https://github.com/taejunyun1/Tasted_it/issues/511) · [#515](https://github.com/taejunyun1/Tasted_it/issues/515)
 
 2026-11-26 · main `96cbbec`에 #506–#510을 병합했다. 5개 PR 모두 필수 CI 4/4 통과. 운영 배포는 대기이며 B17·#397은 보류다. [검수 실행 원장](https://github.com/taejunyun1/Tasted_it/blob/main/docs/evidence/cst-20261210/execution-log.csv)
 
