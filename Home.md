@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-26 · 직접인증 후속 접수 종료 후보 `8b8000c`와 보존 번들을 검증했다. [#552](https://github.com/taejunyun1/Tasted_it/pull/552) CI와 #533 1단계 운영 결과를 기다린다.
+
 2026-11-26 · 자체 방문 콘텐츠와 관리자 검수를 **직접인증**으로 통일했다. 접수 후보 검증 [#549](https://github.com/taejunyun1/Tasted_it/pull/549)과 관리자 표기 [#551](https://github.com/taejunyun1/Tasted_it/pull/551)를 필수 CI 각 4/4 후 병합했다. 운영 적용은 대기다.
 
 2026-11-26 · [#547](https://github.com/taejunyun1/Tasted_it/pull/547)를 필수 CI 4/4 통과 후 `4f1a3ad`에 병합했다. TEMP 목록·지도 조건 보존과 모바일 장애 안내를 격리 확인했다. 운영 적용은 대기다.
