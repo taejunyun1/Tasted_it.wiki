@@ -1,8 +1,8 @@
 # 이슈와 PR
 
-2026-11-26 · 인증 뒤 원래 장소 복귀 [#553](https://github.com/taejunyun1/Tasted_it/pull/553), 일반 장소 원본 사진 전체 표시와 육모정 반입 준비 [#554](https://github.com/taejunyun1/Tasted_it/pull/554)의 필수 CI가 진행 중이다.
+2026-11-26 · 인증 뒤 원래 장소 복귀 [#553](https://github.com/taejunyun1/Tasted_it/pull/553) `52b844e`, 일반 장소 사진 전체 표시와 육모정 반입 준비 [#554](https://github.com/taejunyun1/Tasted_it/pull/554) `5491a5f`를 병합했다. 운영 반영은 대기다.
 
-2026-11-26 · 직접인증 후속 단일 Worker 전환 범위 [#552](https://github.com/taejunyun1/Tasted_it/pull/552)를 열었다. #533의 정확한 1단계 운영 버전·예약 점검이 선행한다.
+2026-11-26 · 직접인증 후속 단일 Worker 전환 범위 [#552](https://github.com/taejunyun1/Tasted_it/pull/552)를 `c058cce`에 병합했다. #533의 정확한 운영 버전·예약 점검이 선행한다.
 
 2026-11-26 · 직접인증 접수 보호 [#549](https://github.com/taejunyun1/Tasted_it/pull/549), 관리자 검수 표기 [#551](https://github.com/taejunyun1/Tasted_it/pull/551), 공개 장소 페이지 이동 [#550](https://github.com/taejunyun1/Tasted_it/pull/550)을 필수 CI 각 4/4 뒤 병합했다.
 
