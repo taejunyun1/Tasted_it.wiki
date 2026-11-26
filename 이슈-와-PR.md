@@ -1,6 +1,6 @@
 # 이슈와 PR
 
-2026-11-26 · [#565](https://github.com/taejunyun1/Tasted_it/pull/565) · 부산집 대표 사진의 개별 이용 조건이 확인되지 않아 보류했다. 제3유형이 개별 확인된 같은 업소 사진으로 후속 입력을 정정한다. 필수 CI 진행 중.
+2026-11-26 · [#565](https://github.com/taejunyun1/Tasted_it/pull/565) `f279385` 병합. 필수 CI 4/4 뒤 부산집 대표 사진 보류와 새 원본을 SSOT·반입 절차에 반영했다.
 
 2026-11-26 · [#564](https://github.com/taejunyun1/Tasted_it/pull/564) · #533 실제 배포와 검증을 SSOT에 연결했다. 필수 CI 4/4 뒤 `6eff767`에 병합했다.
 
