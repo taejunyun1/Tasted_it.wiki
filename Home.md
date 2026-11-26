@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-26 · [#563](https://github.com/taejunyun1/Tasted_it/pull/563)에 직접인증 장소 선택 안내를 포함한 A·B 배포 후보를 고정했다. #533 정기 점검 대기다.
+
 2026-11-26 · [#562](https://github.com/taejunyun1/Tasted_it/pull/562) `8da68cf`에 직접인증 장소 선택 안내를 병합했다. #533의 객체 목록 확인 경로를 검증했다.
 
 2026-11-26 · [#561](https://github.com/taejunyun1/Tasted_it/pull/561) `45fd925`에 공개 프로필 직접인증 사진을 포함한 A·B 전환 산출물을 병합했다. #533의 21:47 KST 정기 점검을 기다린다.
