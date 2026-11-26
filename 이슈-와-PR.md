@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-11-27 · [#584](https://github.com/taejunyun1/Tasted_it/pull/584) 개설. [#556](https://github.com/taejunyun1/Tasted_it/pull/556) 운영 전환, Instagram 실표시와 출처, Facebook·TikTok 후속 확인을 서비스 SSOT에 기록한다. 필수 CI 진행 중.
+
 2026-11-27 · [#583](https://github.com/taejunyun1/Tasted_it/pull/583)에서 실증 뒤의 미디어 전환 후보와 접수 상태별 복구를 고정했다. 두 설정의 모의 업로드와 격리 A·B/접수 종료 검증을 통과했다. 필수 CI 4/4로 `a1c7052`에 병합했다. 운영 선행 증거 대기.
 
 2026-11-27 · [#548](https://github.com/taejunyun1/Tasted_it/pull/548) 단일 장소 회수·복구를 현재 버전의 격리 Worker로 재검증했다. 운영 반영은 기존 관리자 재인증과 적용 대상 확인 대기.
