@@ -1,6 +1,6 @@
 # 이슈와 PR
 
-2026-11-27 · [#589](https://github.com/taejunyun1/Tasted_it/pull/589) 개설. 기존 접수 단계, 한도, 복구와 새 두 영상의 실운영 확인 범위를 기록했다. CI 진행 중.
+2026-11-27 · [#589](https://github.com/taejunyun1/Tasted_it/pull/589) `7259806` 병합. #588의 소스를 고정했고 실행은 기존 승인 단계와 누적 한도를 따른다.
 
 2026-11-27 · [#588](https://github.com/taejunyun1/Tasted_it/pull/588) 필수 CI 4/4로 `3823308` 병합. 데스크톱·모바일과 기존 원문 경로를 SSOT에 기록했다.
 
