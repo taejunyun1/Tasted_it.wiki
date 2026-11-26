@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-26 · #533 접수 종료 1단계는 21:55 KST부터 `d0b63f00` 100%다. 0065·장부 57개와 공식 사진 30곳을 검증했다. 새 버전의 11월 27일 03:47 KST 정기 점검이 남았다. [#564](https://github.com/taejunyun1/Tasted_it/pull/564)
+
 2026-11-26 · [#563](https://github.com/taejunyun1/Tasted_it/pull/563) `f46fce1`에 직접인증 A·B 후보를 병합했다. 운영 주소·두 예약 작업·미리보기 차단을 검증했고 #533의 21:47 KST 정기 점검을 기다린다.
 
 2026-11-26 · [#562](https://github.com/taejunyun1/Tasted_it/pull/562) `8da68cf`에 직접인증 장소 선택 안내를 병합했다. #533의 객체 목록 확인 경로를 검증했다.

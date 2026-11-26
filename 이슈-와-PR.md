@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-11-26 · [#564](https://github.com/taejunyun1/Tasted_it/pull/564) · #533 실제 배포와 검증을 SSOT에 연결한다. 필수 CI 진행 중.
+
 2026-11-26 · [#563](https://github.com/taejunyun1/Tasted_it/pull/563) `f46fce1`에 필수 CI 4/4 뒤 병합했다. #559·#561 미실행 시 사용할 A·B 후속 절차다.
 
 2026-11-26 · [#562](https://github.com/taejunyun1/Tasted_it/pull/562) 필수 CI 4/4 뒤 `8da68cf`에 병합했다. 59개 격리 장부에서 화면을 대조했다.
