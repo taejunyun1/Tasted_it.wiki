@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-26 · `main` `63db725`. 일반 공개 장소 78곳 중 공식 사진 26곳을 운영에서 확인했다. 실제 학생 참여자는 기존 A·B 좌석으로 정했다. [#526](https://github.com/taejunyun1/Tasted_it/pull/526) · [#511](https://github.com/taejunyun1/Tasted_it/issues/511) · [12월 10일 SSOT](https://github.com/taejunyun1/Tasted_it/blob/main/docs/plans/2026-11-13-cst-service-ssot.md)
+
 2026-11-26 · `main` `9739d8b`. 코테·도리스하우스·홈댄스 공식 사진을 더해 일반 공개 장소 78곳 중 22곳을 연결했다. 운영 활성화와 나머지 56곳은 대기다. [#524](https://github.com/taejunyun1/Tasted_it/pull/524) · [12월 10일 SSOT](https://github.com/taejunyun1/Tasted_it/blob/main/docs/plans/2026-11-13-cst-service-ssot.md)
 
 2026-11-26 · `main` `3133c87`. 분리 Cloudflare에서 합성 학생 두 명의 초대·사진 리뷰·공개·철회를 확인했다. 공식 사진 9곳을 추가해 일반 공개 장소 78곳 중 19곳을 연결했다. 사진의 운영 활성화와 실제 학생 참여는 대기다. [#521 실행 영수증](https://github.com/taejunyun1/Tasted_it/pull/521) · [#522](https://github.com/taejunyun1/Tasted_it/pull/522) · [12월 10일 SSOT](https://github.com/taejunyun1/Tasted_it/blob/main/docs/plans/2026-11-13-cst-service-ssot.md)
