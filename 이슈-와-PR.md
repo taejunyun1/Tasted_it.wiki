@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-11-26 · #536 `42980c0`과 #537 `460b843`의 최신 커밋에서 각각 필수 CI 4/4를 통과해 병합했다. 운영 위치 확인은 [#471](https://github.com/taejunyun1/Tasted_it/issues/471), 추가 사진과 실제 표시 확인은 [#515](https://github.com/taejunyun1/Tasted_it/issues/515)에서 추적한다. [#536](https://github.com/taejunyun1/Tasted_it/pull/536) · [#537](https://github.com/taejunyun1/Tasted_it/pull/537)
+
 2026-11-26 · [#534](https://github.com/taejunyun1/Tasted_it/pull/534) `8894e28`와 [#535](https://github.com/taejunyun1/Tasted_it/pull/535) `10e16c8`를 필수 CI 4/4로 병합했다. 학생 실증은 [#511](https://github.com/taejunyun1/Tasted_it/issues/511), 장소 사진은 [#515](https://github.com/taejunyun1/Tasted_it/issues/515)에서 추적한다.
 
 2026-11-26 · [#531](https://github.com/taejunyun1/Tasted_it/pull/531) `bca705d`, [#533](https://github.com/taejunyun1/Tasted_it/pull/533) `59f09e2`, [#532](https://github.com/taejunyun1/Tasted_it/pull/532) `4160652` 병합. 각 필수 CI 4개를 통과했다. 운영 사진 30곳은 [#529 영수증](https://github.com/taejunyun1/Tasted_it/pull/529)에서 추적하고 A·B 접수는 [#511](https://github.com/taejunyun1/Tasted_it/issues/511)에서 추적한다.
