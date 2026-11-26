@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-11-26 · 장소 사진 후속 운영 범위 [#558](https://github.com/taejunyun1/Tasted_it/pull/558)를 열었다. 필수 CI 확인 중이다.
+
 2026-11-26 · [#557](https://github.com/taejunyun1/Tasted_it/pull/557)를 필수 CI 4/4 이후 `e021071`에 병합했다. 데스크톱·모바일의 실제 반려와 재신청을 격리 검증했다.
 
 2026-11-26 · [#556](https://github.com/taejunyun1/Tasted_it/pull/556)을 필수 CI 4/4로 `6e1b2d0`에 병합했다. #552 미실행 후속안을 대체하며 #533의 운영 조건이 선행한다.
