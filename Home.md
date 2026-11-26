@@ -2,7 +2,7 @@
 
 2026-11-26 · #533 접수 종료 1단계는 21:55 KST부터 `d0b63f00` 100%다. 0065·장부 57개와 공식 사진 30곳을 검증했다. 새 버전의 11월 27일 03:47 KST 정기 점검이 남았다. [#564](https://github.com/taejunyun1/Tasted_it/pull/564) `6eff767`.
 
-2026-11-26 · [#568](https://github.com/taejunyun1/Tasted_it/pull/568) 골든픽 수정을 포함한 최종 A·B 번들과 한 번의 전환 범위를 고정했다. 필수 CI 실행 중이다.
+2026-11-26 · [#568](https://github.com/taejunyun1/Tasted_it/pull/568) `c939c70` 병합. 골든픽과 직접인증 최종 A·B 번들 및 한 번의 전환 범위를 고정했다. 선행 정기 점검과 실제 참여 증거가 남았다.
 
 2026-11-26 · [#567](https://github.com/taejunyun1/Tasted_it/pull/567) `6b95ce0` 병합. 골든픽 호환 빌드의 모바일 동작과 A·B 설정을 검증했다. 운영은 대기다.
 
