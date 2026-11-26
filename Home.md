@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-26 · 모바일 장소 상세에서 정식 평가 화면으로 이동하는 호환 경로를 main `64ad095`에 병합했다. 위치·모바일 평가 경로와 공식 사진 7곳은 운영 반영 대기다. 정식 상세 추천은 56개 및 57개 장부의 로컬 환경에서 재조회까지 확인했다. [#538](https://github.com/taejunyun1/Tasted_it/pull/538)
+
 2026-11-26 · 운영 일반 장소 30/78곳의 실제 이미지와 출처 링크를 데스크톱 비로그인 화면에서 확인했다. 저장소 사진은 37곳이다. 공개 지도 위치 호환 `42980c0`은 로컬 검증과 main 병합을 마쳤고 운영 반영은 대기다. A·B 운영 1단계는 #533의 동일 버전 예약 RSI 뒤에 진행한다. [#536](https://github.com/taejunyun1/Tasted_it/pull/536) · [#537](https://github.com/taejunyun1/Tasted_it/pull/537)
 
 2026-11-26 · 합성 A·B의 신청부터 첫 방문 리뷰, 사진 독립 검수·공개·철회를 확인했다. 운영 일반 장소 사진은 30/78곳, 저장소 등록은 36곳이다. 공개 TEMP100은 사진·출처 항목 100/100과 실제 사진 두 곳을 대조했다. [#534](https://github.com/taejunyun1/Tasted_it/pull/534) · [#535](https://github.com/taejunyun1/Tasted_it/pull/535)
