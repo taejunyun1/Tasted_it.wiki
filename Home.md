@@ -1,6 +1,6 @@
 # Re:Taste (Tasted_it) 진행 현황
 
-2026-11-27 · [#585](https://github.com/taejunyun1/Tasted_it/pull/585) 조건부 사진 실행 범위를 CI 4/4로 `b931ad8`에 병합했다. [#586](https://github.com/taejunyun1/Tasted_it/pull/586)에서 검증한 공개 영상 두 곳을 추가 중이다. 일반 78곳의 상세 표시 후보 64곳·원문 링크 11곳·보류 3곳.
+2026-11-27 · [#586](https://github.com/taejunyun1/Tasted_it/pull/586) 원본 영상 네 곳을 CI 4/4로 `074fa0b`에 병합했다. 일반 78곳 후보 상세 표시 66곳·원문 링크 9곳·보류 3곳. 운영 TEMP 카드 100곳의 이미지 경로를 확인했다. [#585](https://github.com/taejunyun1/Tasted_it/pull/585) 사진 실행 범위 병합 `b931ad8`.
 
 2026-11-27 · [#556](https://github.com/taejunyun1/Tasted_it/pull/556) 운영 `91e96d22` 단독 100%. 이전 정기 점검 6/6과 D1 감사, 장부 59개, 익명 확인 12개와 페이지 이동 4개를 검증했다. Instagram 실제 표시 38곳과 모바일 상세 1곳을 확인했다. 첫 원본 관리자 승인과 09:47 KST 점검 대기. [#584](https://github.com/taejunyun1/Tasted_it/pull/584) SSOT `dd4e982`.
 
