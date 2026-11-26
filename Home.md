@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-26 · main `eec5b66`. 관리자 장소 사진 미리보기·공개·회수와 합성 학생 두 명의 사진 리뷰 전 과정을 검증해 병합했다. 운영 Worker `ff51553c`에 트래픽 100%가 있으며 새 사진 기능은 대기다. [#517](https://github.com/taejunyun1/Tasted_it/pull/517) · [#518](https://github.com/taejunyun1/Tasted_it/pull/518) · [12월 10일 SSOT](https://github.com/taejunyun1/Tasted_it/blob/main/docs/plans/2026-11-13-cst-service-ssot.md)
+
 2026-11-26 · main `72b27c5`. #512–#514와 #516의 필수 CI를 통과해 병합했다. 학생 리뷰어와 POI 사진 출처는 로컬 검증을 마쳤고 운영 활성화는 대기다. [#511](https://github.com/taejunyun1/Tasted_it/issues/511) · [#515](https://github.com/taejunyun1/Tasted_it/issues/515)
 
 2026-11-26 · main `96cbbec`에 #506–#510을 병합했다. 5개 PR 모두 필수 CI 4/4 통과. 운영 배포는 대기이며 B17·#397은 보류다. [검수 실행 원장](https://github.com/taejunyun1/Tasted_it/blob/main/docs/evidence/cst-20261210/execution-log.csv)

@@ -1,5 +1,9 @@
 # 이슈와 PR
 
+2026-11-26 · [#518](https://github.com/taejunyun1/Tasted_it/pull/518) `eec5b66` 병합. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/45764551708) 4/4. 운영 전환과 실제 두 명의 참여는 [#511](https://github.com/taejunyun1/Tasted_it/issues/511)에 남았다.
+
+2026-11-26 · [#517](https://github.com/taejunyun1/Tasted_it/pull/517) `cbbbd56` 병합. [필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/45764356403) 4/4. [#515](https://github.com/taejunyun1/Tasted_it/issues/515) 운영 사진 등록과 기능 활성화는 대기다.
+
 2026-11-26 · [#512](https://github.com/taejunyun1/Tasted_it/pull/512) · [#513](https://github.com/taejunyun1/Tasted_it/pull/513) · [#514](https://github.com/taejunyun1/Tasted_it/pull/514) · [#516](https://github.com/taejunyun1/Tasted_it/pull/516) 최신 커밋의 필수 CI 4/4 통과 및 병합. 실제 학생 실증과 승인 원본의 운영 등록은 [#511](https://github.com/taejunyun1/Tasted_it/issues/511) · [#515](https://github.com/taejunyun1/Tasted_it/issues/515)에 남았다.
 
 2026-11-26 · #506–#510을 모두 병합했다. 각 PR 최신 커밋의 필수 CI 4/4 통과. [#506](https://github.com/taejunyun1/Tasted_it/pull/506) `763927e` [CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44984403427) · [#507](https://github.com/taejunyun1/Tasted_it/pull/507) `96cbbec` [CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44984768315) · [#508](https://github.com/taejunyun1/Tasted_it/pull/508) `18e5243` [CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44984756316) · [#509](https://github.com/taejunyun1/Tasted_it/pull/509) `f5b2c09` [CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44984495724) · [#510](https://github.com/taejunyun1/Tasted_it/pull/510) `4f8bb3d` [CI](https://github.com/taejunyun1/Tasted_it/actions/runs/44984623207)
