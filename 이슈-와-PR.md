@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-11-26 · 장소 정보 호환 [#546](https://github.com/taejunyun1/Tasted_it/pull/546)를 `3b97584`에 병합했다. TEMP 목록→지도 필터와 지도 장애 안내 겹침은 [#471](https://github.com/taejunyun1/Tasted_it/issues/471)에서 이어간다.
+
 2026-11-26 · 직접인증 표기 후속 [#545](https://github.com/taejunyun1/Tasted_it/pull/545)를 `0dbbfd0`에 병합했다. 실제 두 참여자의 전환은 [#511 직접인증 참여](https://github.com/taejunyun1/Tasted_it/issues/511)에서 추적한다.
 
 2026-11-26 · 후속 일반 장소 사진 호환 경로 [#544](https://github.com/taejunyun1/Tasted_it/pull/544)를 `0459ae3`에 병합했다. 실제 사진 출처 확대와 운영 반입은 [#515](https://github.com/taejunyun1/Tasted_it/issues/515)에서 추적한다.
