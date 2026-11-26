@@ -1,5 +1,9 @@
 # 이슈와 PR
 
+2026-11-27 · [#573](https://github.com/taejunyun1/Tasted_it/pull/573)의 업체 사진 원문 3곳과 옛날두부 실제 Threads 사진을 데스크톱·320px에서 확인했다. 필수 CI와 운영 적용은 대기다.
+
+2026-11-27 · [#572](https://github.com/taejunyun1/Tasted_it/pull/572) `0de6ee8`을 필수 CI 4/4로 병합했다. 직접인증 사진 촬영일 안내와 320px 입력을 검증했다. 운영 적용은 대기다.
+
 2026-11-27 · [#571](https://github.com/taejunyun1/Tasted_it/pull/571)의 후속 사진 출처 호환 빌드를 합성 59개 장부와 데스크톱·모바일로 검증했다. 필수 CI 4/4를 통과해 `04c0c7d`로 병합했다. 운영 적용은 대기다.
 
 2026-11-27 · [#570](https://github.com/taejunyun1/Tasted_it/pull/570)에서 공개 장소 7곳의 사진 게시자와 출처 링크를 데스크톱·모바일로 확인했다. 필수 CI 4/4를 통과해 `fcc0552`로 병합했다. 운영 적용은 대기다.
