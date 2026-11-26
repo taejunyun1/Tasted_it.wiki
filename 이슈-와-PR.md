@@ -1,6 +1,6 @@
 # 이슈와 PR
 
-2026-11-26 · [#562](https://github.com/taejunyun1/Tasted_it/pull/562) · TEMP 제한과 이전 초안 복귀. 필수 CI 진행 중.
+2026-11-26 · [#562](https://github.com/taejunyun1/Tasted_it/pull/562) 필수 CI 4/4 뒤 `8da68cf`에 병합했다. 59개 격리 장부에서 화면을 대조했다.
 
 2026-11-26 · [#561](https://github.com/taejunyun1/Tasted_it/pull/561) 필수 CI 4/4 뒤 `45fd925`에 병합. #559 미실행 시 적용하는 A·B 전환 후속이다.
 
