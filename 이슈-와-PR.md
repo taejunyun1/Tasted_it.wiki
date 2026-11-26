@@ -1,6 +1,6 @@
 # 이슈와 PR
 
-2026-11-27 · [#585](https://github.com/taejunyun1/Tasted_it/pull/585) 개설. #515의 미완료 일반 사진을 #563 신청 전용 버전에서 이어가는 조건과 한도를 기록한다.
+2026-11-27 · [#585](https://github.com/taejunyun1/Tasted_it/pull/585) 필수 CI 4/4로 `b931ad8` 병합. [#586](https://github.com/taejunyun1/Tasted_it/pull/586) 원본 영상과 기존 네이버 출처 동작 검증을 추가했다. CI 진행 중.
 
 2026-11-27 · [#584](https://github.com/taejunyun1/Tasted_it/pull/584) 필수 CI 4/4로 `dd4e982`에 병합. #556 운영과 Instagram 실표시·출처, Facebook·TikTok 후속 검색을 SSOT에 기록했다.
 
