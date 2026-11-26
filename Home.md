@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-26 · [#562](https://github.com/taejunyun1/Tasted_it/pull/562) 직접인증 사진 첨부가 불가능한 공개 TEMP를 장소 선택에서 안내한다. #533의 객체 목록 확인 경로를 확보했다.
+
 2026-11-26 · [#561](https://github.com/taejunyun1/Tasted_it/pull/561) `45fd925`에 공개 프로필 직접인증 사진을 포함한 A·B 전환 산출물을 병합했다. #533의 21:47 KST 정기 점검을 기다린다.
 
 2026-11-26 · [#560](https://github.com/taejunyun1/Tasted_it/pull/560) `3afc225`에 공개 작성자 프로필의 직접인증 방문 사진을 병합했다. #533 운영 전환은 예약 점검 대기다.
