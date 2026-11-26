@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-27 · [#592](https://github.com/taejunyun1/Tasted_it/pull/592) `2b2e828` 병합. 추천 제외 때 미리보기 제한을 유지하며 직접인증 사진 관리자 회수 경로를 보완했다. 운영 반영 대기.
+
 2026-11-27 · [#591](https://github.com/taejunyun1/Tasted_it/pull/591) `c0b0d48` 병합. #590 외부 원문 배치의 실증 후 후보를 고정했다. 현재 단계는 정기 점검 및 실증 확인 대기다.
 
 2026-11-27 · [#590](https://github.com/taejunyun1/Tasted_it/pull/590) `1bccb6e` 병합. 외부 원문의 버튼과 출처를 장소 제목 아래 한 열에 배치했다. 운영 반영은 기존 실증 뒤 전환 단계에서 진행한다.
