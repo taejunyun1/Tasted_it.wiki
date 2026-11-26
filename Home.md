@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-27 · [#569](https://github.com/taejunyun1/Tasted_it/pull/569)에서 장소 사진 **출처** 단일 링크와 사진 실패 안내를 로컬 데스크톱·모바일로 검증했다. 필수 CI와 운영 적용은 대기다.
+
 2026-11-26 · #533 접수 종료 1단계는 21:55 KST부터 `d0b63f00` 100%다. 0065·장부 57개와 공식 사진 30곳을 검증했다. 새 버전의 11월 27일 03:47 KST 정기 점검이 남았다. [#564](https://github.com/taejunyun1/Tasted_it/pull/564) `6eff767`.
 
 2026-11-26 · [#568](https://github.com/taejunyun1/Tasted_it/pull/568) `c939c70` 병합. 골든픽과 직접인증 최종 A·B 번들 및 한 번의 전환 범위를 고정했다. 선행 정기 점검과 실제 참여 증거가 남았다.

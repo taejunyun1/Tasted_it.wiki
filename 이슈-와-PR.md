@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-11-27 · [#569](https://github.com/taejunyun1/Tasted_it/pull/569)에서 장소 사진 **출처** 단일 링크와 사진 실패 안내를 로컬 데스크톱·모바일로 검증했다. 필수 CI와 운영 적용은 대기다.
+
 2026-11-26 · [#568](https://github.com/taejunyun1/Tasted_it/pull/568) `c939c70` 병합. #563 마지막 A·B 전환을 대체하는 정확한 빌드를 고정했다. [필수 CI 4/4](https://github.com/taejunyun1/Tasted_it/actions/runs/45840972075).
 
 2026-11-26 · [#567](https://github.com/taejunyun1/Tasted_it/pull/567) `6b95ce0` 병합. #566 호환 선택 옵션과 A·B 최종 설정을 확인하고 [필수 CI 4/4](https://github.com/taejunyun1/Tasted_it/actions/runs/45839144760)를 통과했다.
