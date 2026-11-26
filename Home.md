@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-26 · main `96cbbec`에 #506–#510을 병합했다. 5개 PR 모두 필수 CI 4/4 통과. 운영 배포는 대기이며 B17·#397은 보류다. [검수 실행 원장](https://github.com/taejunyun1/Tasted_it/blob/main/docs/evidence/cst-20261210/execution-log.csv)
+
 2026-11-22 · #471 운영 migration 원장 56개를 읽기 전용으로 대조했다. 최신 main의 합성 복원은 통과했고, 현재 운영 schema에 대한 호환 증거를 [#507](https://github.com/taejunyun1/Tasted_it/pull/507)에 기록했다.
 
 2026-11-22 · [#505](https://github.com/taejunyun1/Tasted_it/pull/505) `bc7241d` 병합. 같은 합성 장소의 재반입·B09 공개·S07 정정을 이어서 검증하고 부분 실행 9건을 기록했다.
