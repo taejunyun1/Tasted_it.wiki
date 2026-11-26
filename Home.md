@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-11-26 · 합성 A·B의 신청부터 첫 방문 리뷰, 사진 독립 검수·공개·철회를 확인했다. 운영 일반 장소 사진은 30/78곳, 저장소 등록은 36곳이다. 공개 TEMP100은 사진·출처 항목 100/100과 실제 사진 두 곳을 대조했다. [#534](https://github.com/taejunyun1/Tasted_it/pull/534) · [#535](https://github.com/taejunyun1/Tasted_it/pull/535)
+
 2026-11-26 · A·B 사진 실증의 운영 호환 빌드 [#531](https://github.com/taejunyun1/Tasted_it/pull/531) `bca705d`와 운영 1단계 실행 범위 [#533](https://github.com/taejunyun1/Tasted_it/pull/533) `59f09e2`를 반영했다. 운영 1단계는 21:47 KST 이후 사진 버전의 정기 RSI를 확인한 뒤 시작한다. [#532](https://github.com/taejunyun1/Tasted_it/pull/532)의 추가 다섯 곳은 저장소 등록을 마쳤고 운영 사진은 30곳이다.
 
 2026-11-26 · 공식 사진 30/78곳을 운영에서 확인했다. Worker `1343a5e8` 100%이며 D1 장부 56개·장소 원장 856건이 일치했다. [#530](https://github.com/taejunyun1/Tasted_it/pull/530) `93dbe53`에서 A·B 사진 제출·검수·철회를 병합했고 운영 접수는 대기다. [#529 운영 영수증](https://github.com/taejunyun1/Tasted_it/pull/529) · [12월 10일 SSOT](https://github.com/taejunyun1/Tasted_it/blob/main/docs/plans/2026-11-13-cst-service-ssot.md)

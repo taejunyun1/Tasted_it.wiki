@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-11-26 · [#534](https://github.com/taejunyun1/Tasted_it/pull/534) `8894e28`와 [#535](https://github.com/taejunyun1/Tasted_it/pull/535) `10e16c8`를 필수 CI 4/4로 병합했다. 학생 실증은 [#511](https://github.com/taejunyun1/Tasted_it/issues/511), 장소 사진은 [#515](https://github.com/taejunyun1/Tasted_it/issues/515)에서 추적한다.
+
 2026-11-26 · [#531](https://github.com/taejunyun1/Tasted_it/pull/531) `bca705d`, [#533](https://github.com/taejunyun1/Tasted_it/pull/533) `59f09e2`, [#532](https://github.com/taejunyun1/Tasted_it/pull/532) `4160652` 병합. 각 필수 CI 4개를 통과했다. 운영 사진 30곳은 [#529 영수증](https://github.com/taejunyun1/Tasted_it/pull/529)에서 추적하고 A·B 접수는 [#511](https://github.com/taejunyun1/Tasted_it/issues/511)에서 추적한다.
 
 2026-11-26 · [#528](https://github.com/taejunyun1/Tasted_it/pull/528) `c16fff1`와 [#529](https://github.com/taejunyun1/Tasted_it/pull/529) `425d9b9`를 병합했다. [#528 필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/45774278686)와 [#529 필수 CI](https://github.com/taejunyun1/Tasted_it/actions/runs/45774466595) 각각 4/4이며, 운영 사진 30곳의 영수증을 #529에 기록했다. [#530](https://github.com/taejunyun1/Tasted_it/pull/530) `93dbe53`와 [필수 CI 4/4](https://github.com/taejunyun1/Tasted_it/actions/runs/45774924892).
