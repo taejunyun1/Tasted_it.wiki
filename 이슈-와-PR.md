@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-11-27 · [#594](https://github.com/taejunyun1/Tasted_it/pull/594) 신청 전용 운영 결과 SSOT 기록 PR을 열었다. [#563](https://github.com/taejunyun1/Tasted_it/pull/563)는 운영 전환 완료, [#593](https://github.com/taejunyun1/Tasted_it/pull/593)는 실제 A·B 실증 뒤 적용한다.
+
 2026-11-27 · [#593](https://github.com/taejunyun1/Tasted_it/pull/593) `ace397d` 병합. [#511](https://github.com/taejunyun1/Tasted_it/issues/511) 직접인증 사진 회수 보완을 실증 뒤 후보에 반영했다.
 
 2026-11-27 · [#592](https://github.com/taejunyun1/Tasted_it/pull/592) `2b2e828` 병합. [#511](https://github.com/taejunyun1/Tasted_it/issues/511)의 직접인증 사진 회수 경로를 보완했다.
