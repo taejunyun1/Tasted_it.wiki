@@ -1,6 +1,6 @@
 # Re:Taste (Tasted_it) 진행 현황
 
-2026-11-27 19:26 KST · [#563](https://github.com/taejunyun1/Tasted_it/pull/563) 신청 전용 버전 `00f53349` 단독 100%. 비로그인 확인 10건 통과. 새 버전의 정기 점검과 A·B 실제 신청·실증이 남았다. [#594](https://github.com/taejunyun1/Tasted_it/pull/594)
+2026-11-27 19:26 KST · [#563](https://github.com/taejunyun1/Tasted_it/pull/563) 신청 전용 버전 `00f53349` 단독 100%. 비로그인 확인 10건 통과. 새 버전의 정기 점검과 A·B 실제 신청·실증이 남았다. [#594](https://github.com/taejunyun1/Tasted_it/pull/594) `35885a9` 병합.
 
 2026-11-27 · [#593](https://github.com/taejunyun1/Tasted_it/pull/593) `ace397d` 병합. 직접인증 실증 뒤 운영 후보에 #592 관리자 회수를 포함했다. 정기 점검·실증 확인 대기.
 
