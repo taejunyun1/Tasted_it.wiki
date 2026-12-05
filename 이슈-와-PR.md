@@ -641,3 +641,4 @@
 
 - 2026-11-14 · main94946e5 운영 배포7f7653a3·0042–0044 적용/백업/기존 핵심집계·역할·초대·좌석 보존 확인. TEMP 준비 중 공식주소 불일치1건(#421)을 확인해 공개0 유지, 정정된100개·좌표100근거 revision2와 PR#422 CI 진행. 사진23 put/get 실바이트 검증 완료. #397 HOLD.
 - 2026-12-05 · [#596](https://github.com/taejunyun1/Tasted_it/issues/596) 열림 / [PR #597](https://github.com/taejunyun1/Tasted_it/pull/597) 열림: Instagram 음식점 통합 목록의 비공개 반입 변환 파이프라인. 로컬 실데이터 배치 16개 검증 완료, 운영 검수 등록·초안 생성·공개는 별도 승인.
+- 2026-12-05 · [PR #597](https://github.com/taejunyun1/Tasted_it/pull/597) 병합 `c0f1c27`: 필수 CI 4잡 통과. #596은 비공개 staging과 후속 검수 등록이 남아 열린 상태로 유지.
