@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+
+2026-12-05 · Instagram 장소 반입 실행 완료. 비공개 배치 16개 4,807행 `READY`, LINK 590건, CREATE 668건, 신규 공개 0건. 라이브 홈 200과 새 초안 상세 404 확인. [#598](https://github.com/taejunyun1/Tasted_it/pull/598)
 2026-11-29 · 신청 전용 Worker `00f53349` 100%. 11월 27일 21:47 KST 정기 점검 6/6과 같은 실행의 D1 감사 확인. A·B 안내 메일 각 한 건 발송 및 보낸편지함 확인. [#595](https://github.com/taejunyun1/Tasted_it/pull/595)
 
 2026-11-27 19:26 KST · [#563](https://github.com/taejunyun1/Tasted_it/pull/563) 신청 전용 버전 `00f53349` 단독 100%. 비로그인 확인 10건 통과. 새 버전의 정기 점검과 A·B 실제 신청·실증이 남았다. [#594](https://github.com/taejunyun1/Tasted_it/pull/594) `35885a9` 병합.
