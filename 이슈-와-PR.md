@@ -1,5 +1,6 @@
 # 이슈와 PR
 
+2026-12-06 · #611 병합 `1257dc4`. strict identity를 통과한 LINK 486건을 NAVER 호출 없이 수동 증거 검수하는 한정 실행 범위를 승인했다.
 2026-12-06 · #610 병합 `1655cd0`. CREATE 공개 241곳의 exact identity에 Instagram 원문 embed를 연결하고 production 배포를 확인했다.
 
 2026-12-06 · #607·#608·#609 병합. CREATE 대체 증거 248건 중 241건을 `FINAL_APPROVAL`에서 감사된 운영 경로로 공개했고, 중복 후보 7건은 공개하지 않았다.
