@@ -669,3 +669,4 @@
 - 2026-12-05 · [PR #597](https://github.com/taejunyun1/Tasted_it/pull/597) 병합 `c0f1c27`: 필수 CI 4잡 통과. #596은 비공개 staging과 후속 검수 등록이 남아 열린 상태로 유지.
 - 2026-12-06 · [#632](https://github.com/taejunyun1/Tasted_it/issues/632) / [PR #633](https://github.com/taejunyun1/Tasted_it/pull/633): `빵빵식육식당` 제외·중복 충돌 복구 설계와 코드 전제 등록. 대상 1곳만, NAVER 호출·quota 변경·사진/R2 쓰기 없음.
 - 2026-12-06 · [#632](https://github.com/taejunyun1/Tasted_it/issues/632) 종료 / [PR #633](https://github.com/taejunyun1/Tasted_it/pull/633) 병합 `b005532`: `빵빵식육식당` 복구 실행 완료, 장소 공개·인허가 연결·임시 세션 만료 확인.
+- 2026-12-06 · [#634](https://github.com/taejunyun1/Tasted_it/issues/634) 열림: 공공데이터 REST_CAFE backlog의 controlled catch-up 설계. 외부 522 backoff와 처리량 한계 분리 필요, 아직 변경 없음.
