@@ -668,3 +668,4 @@
 - 2026-12-05 · [#596](https://github.com/taejunyun1/Tasted_it/issues/596) 열림 / [PR #597](https://github.com/taejunyun1/Tasted_it/pull/597) 열림: Instagram 음식점 통합 목록의 비공개 반입 변환 파이프라인. 로컬 실데이터 배치 16개 검증 완료, 운영 검수 등록·초안 생성·공개는 별도 승인.
 - 2026-12-05 · [PR #597](https://github.com/taejunyun1/Tasted_it/pull/597) 병합 `c0f1c27`: 필수 CI 4잡 통과. #596은 비공개 staging과 후속 검수 등록이 남아 열린 상태로 유지.
 - 2026-12-06 · [#632](https://github.com/taejunyun1/Tasted_it/issues/632) / [PR #633](https://github.com/taejunyun1/Tasted_it/pull/633): `빵빵식육식당` 제외·중복 충돌 복구 설계와 코드 전제 등록. 대상 1곳만, NAVER 호출·quota 변경·사진/R2 쓰기 없음.
+- 2026-12-06 · [#632](https://github.com/taejunyun1/Tasted_it/issues/632) 종료 / [PR #633](https://github.com/taejunyun1/Tasted_it/pull/633) 병합 `b005532`: `빵빵식육식당` 복구 실행 완료, 장소 공개·인허가 연결·임시 세션 만료 확인.
