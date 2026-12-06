@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-12-06 · CREATE exact-evidence 241건 최종 공개 실행 중. PR #625 병합 `920875f`, production `42cda9c5`, canary 1건 공개·라이브 200 확인. 남은 P0는 잔여 공개 완료 검증, duplicate 판단, B17 quota, 공공데이터 backlog다.
+
 2026-12-06 · LINK strict 486건 처리 완료. 공개 482·중복 2·제외 2, production `75ef2311`, 공개 장소 984곳. LINK Instagram embed도 라이브 확인. 남은 P0는 공공데이터 재개, 중복/잔여 검수, B17 quota, RSI 다음 회차다.
 
 2026-12-06 · LINK 순차 공개 실행 중. canary 25건 검증 후 450건을 단일 runner로 처리한다. #616은 공개 완료분 Instagram embed 연결 준비다.
@@ -443,7 +445,6 @@
 
 2026-10-20 · #313 / [PR #314](https://github.com/taejunyun1/Tasted_it/pull/314) 병합 `33bb068`: 로그인 후 초대 정보 누락 시 기존 링크 붙여넣기 복원. 필수 CI 4잡 PASS. 0039 및 사용자 승인 B 기존·신규 링크 유지 반영, 배정56건 보존. Worker `3063bc5c-134d-4a96-89c1-5b62056cf160` 배포·실제 복원 UI·운영 RSI 6/6 PASS. 실제 학생 수락·과제 열기는 별도 감시 중.
 
-
 ## 2026년 10월 19일 학생 과제 배정
 
 2026-10-19 18:07 KST · [#297](https://github.com/taejunyun1/Tasted_it/issues/297): 사용자 지시로 관리 화면에서 첫 과제 12건을 등록한 뒤 A·B 우선으로 총 56건까지 확대했다. A·B 각각 점포 25건+QA 1건, C·D QA 2건씩이며 각 짝이 교차 확인한다. 점포 50개 중복 0, 전부 OPEN. 기존 초대4개·좌석·원래 전달 파일은 동일하다. 실제 학생 수락·제출·확인은 아직 0이며 배정 완료를 참여 실적으로 보지 않는다. 코드·배포 변경 없음(main cf1f406).
@@ -494,30 +495,21 @@ RSI 명칭 보완과 후속 계획: [#304](https://github.com/taejunyun1/Tasted_
 
 10-07 진행 기록 정리: [#294](https://github.com/taejunyun1/Tasted_it/pull/294) 병합 [`a1398fb`](https://github.com/taejunyun1/Tasted_it/commit/a1398fba2e7779d3b0e0f9649ac4a1ba6faa8605). PR #291·#293 병합/CI와 [20:13 KST 재점검](https://github.com/taejunyun1/Tasted_it/issues/290#issuecomment-6036888845), 배포 차단·재개 조건을 저장소 문서에 반영했다. [최종 PR CI](https://github.com/taejunyun1/Tasted_it/actions/runs/37617556224) 및 [병합 main CI](https://github.com/taejunyun1/Tasted_it/actions/runs/37618122272) 각 네 잡 SUCCESS, 독립 문서 리뷰 APPROVED. 원격 feature 삭제·로컬 `Archive/codex/tj_progress_handoff_20261007` 보존. 제품 코드·운영 배포·원격 D1 변경 없음. 추가 OAuth 권한 연결 PENDING, 라이브 RSI·출시 GO 미확인, RSI stage 1–4 HOLD를 유지한다. 문서 PR 병합은 추가 권한 연결이나 새 운영 작업의 승인이 아니다.
 
-
 2026-10-20 · #307: 인증 성공 후 학생 초대 미연결 흐름 재현, 복귀/안내 수정 검증 중. 초대·56건 배정 보존. 과거 Worker 로그 API는 현재 권한으로 403.
-
 
 2026-10-20 · #307 / PR #308: 학생 초대 복구 수정 `ba8d464`, 로컬 962 unit + 409 integration + 데스크톱/모바일 6건 통과. 필수 CI 대기.
 
-
 2026-10-20 · #307 / PR #308 병합 `8c9baec` 및 운영 배포 완료. CI 4개·live 자검 6경로 통과. 초대 4·과제 56 보존, 실제 수락 0건.
-
 
 2026-10-20 · #309: 초대 수락 중 세션 소실 시 내부 .data 주소를 로그인 복귀 경로로 쓰는 결함을 운영 합성 POST와 브라우저로 재현. 수정 검증 중.
 
-
 2026-10-20 · #309 / PR #310 (`7dccb15`): 초대 수락 도중 세션 소실 시 화면 복귀 수정. unit 963 / integration 411 / Chromium·WebKit 4건 통과, CI 대기.
-
 
 2026-10-20 · #309 / PR #310 병합·배포 `a807688`. 세션 소실 수락 POST의 화면 복귀를 운영에서 확인, CI 4개·자검 6경로 통과. 원래 초대·56과제 보존.
 
-
 2026-10-20 · 학생 로그 조사: 기존 대시보드 세션에서 저장 로그 조회 확인. 샘플링 누락으로 특정 수락 POST 원인 미확정; 기존 초대·56과제 보존.
 
-
 2026-10-20 · #311 / PR #312: 학생 수락 실패의 제한된 감사 보존 구현, CI 검증 중. 기존 초대·배정은 보존.
-
 
 2026-10-20 · #311 / PR #312 병합·운영 배포 a7429d6. 제한된 수락 실패 감사 저장 및 운영 자검 확인. 기존 초대·56과제 보존.
 

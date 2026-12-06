@@ -1,5 +1,6 @@
 # 이슈와 PR
 
+2026-12-06 · #625 병합 `920875f` 및 production `42cda9c5` 배포. CREATE exact-evidence 최종 공개 canary 1건 성공, 잔여 240건 실행 중.
 2026-12-06 · #625 열림. CREATE exact-evidence FINAL 241건의 개별 확인 공개 운영 범위를 고정했다.
 2026-12-06 · #624 병합 `2b7ae755` 및 production 실행. CREATE exact-evidence 245건 검수 완료: FINAL 241, duplicate 4, NAVER 잔여 0, 공개 없음.
 2026-12-06 · #624 열림. CREATE 잔여 419건 중 인허가 상호·주소 exact 일치 245건의 검수 운영 범위를 고정했다.
