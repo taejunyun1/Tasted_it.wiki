@@ -1,3 +1,4 @@
+- 2026-12-06 · [#630](https://github.com/taejunyun1/Tasted_it/issues/630) / [PR #631](https://github.com/taejunyun1/Tasted_it/pull/631): residual CREATE duplicate 4건 판정·실행 계획과 비중복 2곳 Instagram embed registry. CI 대기.
 # 이슈와 PR
 
 2026-12-06 · #626 병합 `4aa4b00` 및 production `4971aec9` 배포. residual CREATE 241곳의 exact Instagram embed를 반영하고 대표 상세를 확인했다. #628 열림: duplicate 판정 실행 경로.
