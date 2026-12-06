@@ -1,5 +1,6 @@
 # 이슈와 PR
 
+2026-12-06 · #625 열림. CREATE exact-evidence FINAL 241건의 개별 확인 공개 운영 범위를 고정했다.
 2026-12-06 · #624 병합 `2b7ae755` 및 production 실행. CREATE exact-evidence 245건 검수 완료: FINAL 241, duplicate 4, NAVER 잔여 0, 공개 없음.
 2026-12-06 · #624 열림. CREATE 잔여 419건 중 인허가 상호·주소 exact 일치 245건의 검수 운영 범위를 고정했다.
 2026-12-06 · #623 병합 `d681d245` 및 production 실행. CREATE 7건 MERGE·LINK 2건 LINK_EXISTING 판정 9건을 기록하고 FINAL_APPROVAL로 이동했으며 병합·공개는 아직 실행하지 않았다.
