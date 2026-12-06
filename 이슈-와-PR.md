@@ -1,3 +1,4 @@
+- 2026-12-06 · [PR #636](https://github.com/taejunyun1/Tasted_it/pull/636) 병합 `8e4e3fc`: B17 cutover 승인 및 production 실행 완료. [PR #637](https://github.com/taejunyun1/Tasted_it/pull/637) 병합 `49577d5`: exhausted public sync 재시작 경로 배포. [#634](https://github.com/taejunyun1/Tasted_it/issues/634): LOTNO page 240 근처에서 upstream 522 중단, backoff 후 재개.
 - 2026-12-06 · [#630](https://github.com/taejunyun1/Tasted_it/issues/630) 종료 / [PR #631](https://github.com/taejunyun1/Tasted_it/pull/631) 병합 `8ea0fa2`: residual duplicate 4건 실행 완료. [#632](https://github.com/taejunyun1/Tasted_it/issues/632): 빵빵식육식당 복구 설계 필요.
 - 2026-12-06 · [#630](https://github.com/taejunyun1/Tasted_it/issues/630) / [PR #631](https://github.com/taejunyun1/Tasted_it/pull/631): residual CREATE duplicate 4건 판정·실행 계획과 비중복 2곳 Instagram embed registry. CI 대기.
 # 이슈와 PR

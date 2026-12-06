@@ -1,3 +1,4 @@
+- 2026-12-06: PR #636 병합 `8e4e3fc`로 B17 bounded cutover를 승인하고 production 실행 완료. anchor는 `ready_after_utc_day=2026-12-07`, RUNNING 0·잔존 trigger 0·감사 1건. PR #637 병합 `49577d5`와 production `61ebb770` 배포로 exhausted public sync restart 경로 추가. 공공데이터 LOTNO는 page 240 근처에서 upstream 522로 안전 중단, backoff 후 재개 필요.
 - 2026-12-06: PR #635 병합 `9c3fc81`, production `a44d90f8`. 공공데이터 controlled catch-up smoke 성공: REST_CAFE/LOTNO 100행 읽고 7건 신규·93건 갱신, backlog는 계속 진행 필요.
 - 2026-12-06: Issue #634 공공데이터 backlog controlled catch-up PR #635 진행 중. 인증 endpoint·직렬 batch·5xx backoff·실패 중단을 구현하고 CI 대기.
 - 2026-12-06: production `5479fbcb` 기준 on-demand RSI 통과(`ok=true`, 6/6 경로). `RSI_CHECK_TOKEN`은 값 비공개로 설정했고, `/places`·법적 문서·Instagram embed·`빵빵식육식당` 상세 라이브 확인 완료.
