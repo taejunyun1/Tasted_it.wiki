@@ -1,6 +1,8 @@
 # Re:Taste (Tasted_it) 진행 현황
 
 
+2026-12-06 · 정식 오픈 후보 배치 반영. PR #603 법적 문안·내부 검수 경로 `bdd353e`, PR #605 FINAL_APPROVAL 공개 승인 `0ba97c7`; intake 공개 83건 완료. NAVER 대량 검수는 B17 quota cutover HOLD.
+
 2026-12-05 · Instagram 장소 반입 실행 완료. 비공개 배치 16개 4,807행 `READY`, LINK 590건, CREATE 668건, 신규 공개 0건. 라이브 홈 200과 새 초안 상세 404 확인. [#598](https://github.com/taejunyun1/Tasted_it/pull/598)
 2026-11-29 · 신청 전용 Worker `00f53349` 100%. 11월 27일 21:47 KST 정기 점검 6/6과 같은 실행의 D1 감사 확인. A·B 안내 메일 각 한 건 발송 및 보낸편지함 확인. [#595](https://github.com/taejunyun1/Tasted_it/pull/595)
 

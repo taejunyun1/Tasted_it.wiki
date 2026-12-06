@@ -1,5 +1,6 @@
 # 이슈와 PR
 
+2026-12-06 · #602 진행, #603 병합 `bdd353e`; #604 종료, #605 병합 `0ba97c7`. intake FINAL_APPROVAL 83건 공개 완료.
 
 2026-12-05 · [#596](https://github.com/taejunyun1/Tasted_it/issues/596) 실행 완료. [#598](https://github.com/taejunyun1/Tasted_it/pull/598) `a2f9f82`의 고정 해시로 production D1에 비공개 배치 16개와 검수 연결 1,258건을 확인했다.
 2026-11-29 · [#595](https://github.com/taejunyun1/Tasted_it/pull/595) `a48c220` 병합, 정기 점검과 안내 발송 영수증 반영. [#593](https://github.com/taejunyun1/Tasted_it/pull/593)은 실제 A·B 실증과 일반 사진 선행 확인 뒤 운영 전환한다.
