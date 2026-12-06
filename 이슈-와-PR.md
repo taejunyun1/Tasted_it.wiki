@@ -1,5 +1,6 @@
 # 이슈와 PR
 
+2026-12-06 · #616 열림. LINK 공개 완료 장소의 exact identity와 Instagram 원문 embed 연결을 준비한다. 운영 데이터 write 없이 코드 배포만 진행한다.
 2026-12-06 · #611 병합 `1257dc4`. strict identity를 통과한 LINK 486건을 NAVER 호출 없이 수동 증거 검수하는 한정 실행 범위를 승인했다.
 2026-12-06 · #610 병합 `1655cd0`. CREATE 공개 241곳의 exact identity에 Instagram 원문 embed를 연결하고 production 배포를 확인했다.
 

@@ -1,5 +1,6 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-12-06 · LINK 순차 공개 실행 중. canary 25건 검증 후 450건을 단일 runner로 처리한다. #616은 공개 완료분 Instagram embed 연결 준비다.
 
 2026-12-06 · production `152ed90b`. 공개 장소 502곳, CREATE 공개 241곳의 Instagram embed 반영. 대표 상세 200과 CSP 확인. 남은 P0는 LINK/잔여 CREATE 검수, B17 quota, 중복 판단, 공공데이터 재개 확인이다.
 
