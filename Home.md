@@ -1,5 +1,7 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-12-06 · duplicate 판정 9건 production 실행 완료. PR #628 `4265e48`·#629 `7dfec7c`, MERGE 7·LINK 2 모두 감사 완료. 배포 빌드 누락을 발견해 재빌드 후 production `d4a5586b`; residual Instagram embed도 라이브 확인. 남은 P0는 신규 duplicate 4건·빵빵식육식당, 공공데이터 backlog, B17 quota다.
+
 2026-12-06 · CREATE exact-evidence 241건 공개와 PR #626 Instagram embed 반영 완료. production `4971aec9`, 대표 상세 보광옥 200과 exact Instagram embed·CSP 확인. 현재 P0는 duplicate 실행 PR #628, 공공데이터 backlog, B17 quota다.
 
 
