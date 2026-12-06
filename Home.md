@@ -549,3 +549,5 @@ RSI 명칭 보완과 후속 계획: [#304](https://github.com/taejunyun1/Tasted_
 - 2026-11-04 · #327 / [PR #328](https://github.com/taejunyun1/Tasted_it/pull/328): R4 두 세대 감독기·fresh open·승격/rollback 회계와 bounded 실패 telemetry를 `7d6133c`로 푸시(8커밋). 10-23 승인된 새 버전 actual 진단1회는 baseline 인증리다이렉트 회귀+`RSI_SANDBOX_CLEANUP`/`RM_TRANSPORT/TIMEOUT`으로 BLOCKED(호출2·합성정산4352·승격0·gen2 미시도). 첫 흐름(EVIDENCE_UNKNOWN)과 함께 두 실제 흐름 모두 BLOCKED라 actual 수용 HOLD. unit1561/52skip·타입/build·prod audit0이며 근본원인·재시도 범위는 #327 조율 선행. 최종 head CI·전체 리뷰 대기, 실모델·운영·학생 변경0.
 
 - 현재 production `aaecf123`: #606 Instagram 장소 사진 embed 반영, 신규 공개 장소 상세 정상. P0는 B17 quota cutover와 CREATE/LINK NAVER 검수.
+
+- 현재 production `7e0f417a`: #607 공공데이터 sync 재개 우선순위 반영. 다음 maintenance에서 REST_CAFE PENDING backlog 재개 확인 필요.
