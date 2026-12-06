@@ -1,3 +1,4 @@
+- 2026-12-06: PR #638 병합 `a2ccd84`, production `fab13a9f`. exhausted sync의 진행 위치 보존 재개가 가능해졌고, `REST_CAFE/LOTNO_ADDR` catch-up runner를 backoff 이후 재개했다.
 - 2026-12-06: PR #636 병합 `8e4e3fc`로 B17 bounded cutover를 승인하고 production 실행 완료. anchor는 `ready_after_utc_day=2026-12-07`, RUNNING 0·잔존 trigger 0·감사 1건. PR #637 병합 `49577d5`와 production `61ebb770` 배포로 exhausted public sync restart 경로 추가. 공공데이터 LOTNO는 page 240 근처에서 upstream 522로 안전 중단, backoff 후 재개 필요.
 - 2026-12-06: PR #635 병합 `9c3fc81`, production `a44d90f8`. 공공데이터 controlled catch-up smoke 성공: REST_CAFE/LOTNO 100행 읽고 7건 신규·93건 갱신, backlog는 계속 진행 필요.
 - 2026-12-06: Issue #634 공공데이터 backlog controlled catch-up PR #635 진행 중. 인증 endpoint·직렬 batch·5xx backoff·실패 중단을 구현하고 CI 대기.
