@@ -6,6 +6,8 @@
 - 2026-12-06: production `5479fbcb` 기준 on-demand RSI 통과(`ok=true`, 6/6 경로). `RSI_CHECK_TOKEN`은 값 비공개로 설정했고, `/places`·법적 문서·Instagram embed·`빵빵식육식당` 상세 라이브 확인 완료.
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-12-06 · 공공데이터 공개 실행 진행 중. PR #639 `d431d5c`; 초기 45건 공개 후 fresh-evidence subset 1,002건을 직렬 실행한다. LOTNO는 page 280에서 upstream 522 backoff, B17은 UTC 12-07 smoke 대기.
+
 2026-12-06 · duplicate 판정 9건 production 실행 완료. PR #628 `4265e48`·#629 `7dfec7c`, MERGE 7·LINK 2 모두 감사 완료. 배포 빌드 누락을 발견해 재빌드 후 production `d4a5586b`; residual Instagram embed도 라이브 확인. 남은 P0는 신규 duplicate 4건·빵빵식육식당, 공공데이터 backlog, B17 quota다.
 
 2026-12-06 · CREATE exact-evidence 241건 공개와 PR #626 Instagram embed 반영 완료. production `4971aec9`, 대표 상세 보광옥 200과 exact Instagram embed·CSP 확인. 현재 P0는 duplicate 실행 PR #628, 공공데이터 backlog, B17 quota다.
@@ -20,6 +22,7 @@
 2026-12-06 · production `152ed90b`. 공개 장소 502곳, CREATE 공개 241곳의 Instagram embed 반영. 대표 상세 200과 CSP 확인. 남은 P0는 LINK/잔여 CREATE 검수, B17 quota, 중복 판단, 공공데이터 재개 확인이다.
 
 2026-12-06 · CREATE 대체 증거 공개 실행 완료. 248건 중 241건 공개, 중복 검토 7건 비공개 유지. `/`·`/places`·법적 경로·대표 상세 200 확인. 남은 P0는 LINK 506건, 잔여 CREATE, B17 quota, 중복 판단이다.
+
 
 2026-12-06 · 정식 오픈 후보 배치 반영. PR #603 법적 문안·내부 검수 경로 `bdd353e`, PR #605 FINAL_APPROVAL 공개 승인 `0ba97c7`; intake 공개 83건 완료. NAVER 대량 검수는 B17 quota cutover HOLD.
 
