@@ -1,5 +1,8 @@
 # Re:Taste (Tasted_it) 진행 현황
 
+2026-12-06 · CREATE exact-evidence 241건 공개와 PR #626 Instagram embed 반영 완료. production `4971aec9`, 대표 상세 보광옥 200과 exact Instagram embed·CSP 확인. 현재 P0는 duplicate 실행 PR #628, 공공데이터 backlog, B17 quota다.
+
+
 2026-12-06 · CREATE exact-evidence 241건 최종 공개 실행 중. PR #625 병합 `920875f`, production `42cda9c5`, canary 1건 공개·라이브 200 확인. 남은 P0는 잔여 공개 완료 검증, duplicate 판단, B17 quota, 공공데이터 backlog다.
 
 2026-12-06 · LINK strict 486건 처리 완료. 공개 482·중복 2·제외 2, production `75ef2311`, 공개 장소 984곳. LINK Instagram embed도 라이브 확인. 남은 P0는 공공데이터 재개, 중복/잔여 검수, B17 quota, RSI 다음 회차다.
