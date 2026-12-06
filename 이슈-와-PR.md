@@ -1,5 +1,6 @@
 # 이슈와 PR
 
+2026-12-06 · #624 열림. CREATE 잔여 419건 중 인허가 상호·주소 exact 일치 245건의 검수 운영 범위를 고정했다.
 2026-12-06 · #623 병합 `d681d245` 및 production 실행. CREATE 7건 MERGE·LINK 2건 LINK_EXISTING 판정 9건을 기록하고 FINAL_APPROVAL로 이동했으며 병합·공개는 아직 실행하지 않았다.
 2026-12-06 · #623 열림. LINK 중복 2건과 CREATE 중복 7건의 판정 및 FINAL_APPROVAL 이동 운영 범위를 고정했다.
 2026-12-06 · #622 `13fc53d` 병합. 공개된 LINK 482곳의 Instagram 원문 embed registry를 production `75ef2311`에 반영했다.
