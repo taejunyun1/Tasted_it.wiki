@@ -1,3 +1,4 @@
+- 2026-12-06: production `5479fbcb` 기준 on-demand RSI 통과(`ok=true`, 6/6 경로). `RSI_CHECK_TOKEN`은 값 비공개로 설정했고, `/places`·법적 문서·Instagram embed·`빵빵식육식당` 상세 라이브 확인 완료.
 # Re:Taste (Tasted_it) 진행 현황
 
 2026-12-06 · duplicate 판정 9건 production 실행 완료. PR #628 `4265e48`·#629 `7dfec7c`, MERGE 7·LINK 2 모두 감사 완료. 배포 빌드 누락을 발견해 재빌드 후 production `d4a5586b`; residual Instagram embed도 라이브 확인. 남은 P0는 신규 duplicate 4건·빵빵식육식당, 공공데이터 backlog, B17 quota다.
