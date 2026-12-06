@@ -1,3 +1,4 @@
+- 2026-12-06: Issue #634 공공데이터 backlog controlled catch-up PR #635 진행 중. 인증 endpoint·직렬 batch·5xx backoff·실패 중단을 구현하고 CI 대기.
 - 2026-12-06: production `5479fbcb` 기준 on-demand RSI 통과(`ok=true`, 6/6 경로). `RSI_CHECK_TOKEN`은 값 비공개로 설정했고, `/places`·법적 문서·Instagram embed·`빵빵식육식당` 상세 라이브 확인 완료.
 # Re:Taste (Tasted_it) 진행 현황
 
