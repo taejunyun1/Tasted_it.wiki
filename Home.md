@@ -1,6 +1,8 @@
 # Re:Taste (Tasted_it) 진행 현황
 
 
+2026-12-06 · production `152ed90b`. 공개 장소 502곳, CREATE 공개 241곳의 Instagram embed 반영. 대표 상세 200과 CSP 확인. 남은 P0는 LINK/잔여 CREATE 검수, B17 quota, 중복 판단, 공공데이터 재개 확인이다.
+
 2026-12-06 · CREATE 대체 증거 공개 실행 완료. 248건 중 241건 공개, 중복 검토 7건 비공개 유지. `/`·`/places`·법적 경로·대표 상세 200 확인. 남은 P0는 LINK 506건, 잔여 CREATE, B17 quota, 중복 판단이다.
 
 2026-12-06 · 정식 오픈 후보 배치 반영. PR #603 법적 문안·내부 검수 경로 `bdd353e`, PR #605 FINAL_APPROVAL 공개 승인 `0ba97c7`; intake 공개 83건 완료. NAVER 대량 검수는 B17 quota cutover HOLD.

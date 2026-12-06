@@ -1,5 +1,7 @@
 # 이슈와 PR
 
+2026-12-06 · #610 병합 `1655cd0`. CREATE 공개 241곳의 exact identity에 Instagram 원문 embed를 연결하고 production 배포를 확인했다.
+
 2026-12-06 · #607·#608·#609 병합. CREATE 대체 증거 248건 중 241건을 `FINAL_APPROVAL`에서 감사된 운영 경로로 공개했고, 중복 후보 7건은 공개하지 않았다.
 
 2026-12-06 · #602 진행, #603 병합 `bdd353e`; #604 종료, #605 병합 `0ba97c7`. intake FINAL_APPROVAL 83건 공개 완료.
