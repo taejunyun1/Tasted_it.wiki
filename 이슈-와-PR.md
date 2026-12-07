@@ -678,3 +678,4 @@
 - 2026-12-06 · [#634](https://github.com/taejunyun1/Tasted_it/issues/634) 열림: 공공데이터 REST_CAFE backlog의 controlled catch-up 설계. 외부 522 backoff와 처리량 한계 분리 필요, 아직 변경 없음.
 - 2026-12-07 · PR #650 병합 `9199aed`, PR #651 병합 `07dc3ec`: Kakao visual-source discovery production 배포. registry 반영 전 evidence scan 단계.
 - 2026-12-07 · PR #652 병합 `e68a1a4`: Kakao visual source registry production 배포. PR #653은 category recall 3곳 최종 공개 승인 문서로 CI 중.
+- 2026-12-07 · [PR #654](https://github.com/taejunyun1/Tasted_it/pull/654) 열림: 1차 Kakao NO_MATCH 잔여 visual source의 bounded category recovery 구현. CI 대기, scan은 병합 후에만 실행.

@@ -1,3 +1,4 @@
+- 2026-12-07: PR #654에서 Kakao category visual recovery와 월 3,000회 상한 조정을 심사 중이다. exact/branch만 자동 매칭하고 containment는 검토 후보로만 남긴다. GENERAL ROAD sync는 page 330 이후 upstream 장애로 단일 runner backoff 중이다.
 - 2026-12-07: PR #641 `b9aaed6` 배포로 공개 snapshot cap와 법정동 `가` 판정을 수정했다. 공공데이터 첫 1,002건 cohort 공개·검증을 완료했고, 원래 승인 manifest의 잔여 449건은 두 번째 직렬 runner가 진행 중이다. LOTNO sync는 완료, ROAD는 page 122까지 복구 후 upstream backoff 중이다.
 - 2026-12-07: B17 유효 smoke 1건 성공. NAVER quota row와 provider attempt가 원자적으로 기록됐고 CREATE/LINK 검수를 요청당 5건 순차 실행 중이다. 공공데이터 fresh publication은 오류 0으로 계속 진행 중이며, interrupted LOTNO 복구 PR #640 CI 대기.
 - 2026-12-06: production `f5462337` 기준 on-demand RSI를 새 token으로 깨끗하게 재검증했다. HTTP 200, `ok=true`, 표준 6경로 모두 통과. 공개 경로와 대표 장소 상세도 200이다.
