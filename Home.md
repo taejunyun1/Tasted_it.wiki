@@ -566,3 +566,4 @@ RSI 명칭 보완과 후속 계획: [#304](https://github.com/taejunyun1/Tasted_
 - 현재 production `aaecf123`: #606 Instagram 장소 사진 embed 반영, 신규 공개 장소 상세 정상. P0는 B17 quota cutover와 CREATE/LINK NAVER 검수.
 
 - 현재 production `7e0f417a`: #607 공공데이터 sync 재개 우선순위 반영. 다음 maintenance에서 REST_CAFE PENDING backlog 재개 확인 필요.
+- 2026-12-07 · #647–#651: visual source discovery를 production에 배포. NAVER link 방식은 첫 241곳에서 usable place link 0건이라 중단하고, Kakao exact/branch+100m 단일 후보 방식으로 전환. 현재 bounded scan 진행 중, evidence만 수집.
