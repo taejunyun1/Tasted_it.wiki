@@ -569,3 +569,4 @@ RSI 명칭 보완과 후속 계획: [#304](https://github.com/taejunyun1/Tasted_
 - 현재 production `7e0f417a`: #607 공공데이터 sync 재개 우선순위 반영. 다음 maintenance에서 REST_CAFE PENDING backlog 재개 확인 필요.
 - 2026-12-07 · #647–#651: visual source discovery를 production에 배포. NAVER link 방식은 첫 241곳에서 usable place link 0건이라 중단하고, Kakao exact/branch+100m 단일 후보 방식으로 전환. 현재 bounded scan 진행 중, evidence만 수집.
 - 2026-12-07 · PR #652 `e68a1a4`: Kakao visual registry 812건 배포. 공개 2,770곳 중 visual coverage 2,081곳, non-intake uncovered 689곳으로 축소. intake uncovered 0 유지.
+- 2026-12-07 · PR #665–#668: Kakao Blog visual 267곳 추가 배포. strict/Tier B/link-only scan 완료, relaxed scan 250곳 재측정 완료(`LIKELY`29·`MATCHED`0). PR #669 `청매곰탕` 1곳 CI 중.

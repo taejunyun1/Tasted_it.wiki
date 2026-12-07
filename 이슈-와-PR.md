@@ -679,3 +679,4 @@
 - 2026-12-07 · PR #650 병합 `9199aed`, PR #651 병합 `07dc3ec`: Kakao visual-source discovery production 배포. registry 반영 전 evidence scan 단계.
 - 2026-12-07 · PR #652 병합 `e68a1a4`: Kakao visual source registry production 배포. PR #653은 category recall 3곳 최종 공개 승인 문서로 CI 중.
 - 2026-12-07 · [PR #654](https://github.com/taejunyun1/Tasted_it/pull/654) 열림: 1차 Kakao NO_MATCH 잔여 visual source의 bounded category recovery 구현. CI 대기, scan은 병합 후에만 실행.
+- 2026-12-07 · PR #667 병합 `768ae56` / PR #668 병합 `91e75eb`: Kakao Blog relaxed scan 구현과 link-only 4곳 visual 반영. PR #669 열림: relaxed scan 유일 수용 `청매곰탕` 1곳.
