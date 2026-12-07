@@ -677,3 +677,4 @@
 - 2026-12-06 · [#632](https://github.com/taejunyun1/Tasted_it/issues/632) 종료 / [PR #633](https://github.com/taejunyun1/Tasted_it/pull/633) 병합 `b005532`: `빵빵식육식당` 복구 실행 완료, 장소 공개·인허가 연결·임시 세션 만료 확인.
 - 2026-12-06 · [#634](https://github.com/taejunyun1/Tasted_it/issues/634) 열림: 공공데이터 REST_CAFE backlog의 controlled catch-up 설계. 외부 522 backoff와 처리량 한계 분리 필요, 아직 변경 없음.
 - 2026-12-07 · PR #650 병합 `9199aed`, PR #651 병합 `07dc3ec`: Kakao visual-source discovery production 배포. registry 반영 전 evidence scan 단계.
+- 2026-12-07 · PR #652 병합 `e68a1a4`: Kakao visual source registry production 배포. PR #653은 category recall 3곳 최종 공개 승인 문서로 CI 중.
