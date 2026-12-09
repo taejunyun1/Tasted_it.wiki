@@ -1,3 +1,4 @@
+- 2026-12-09 · [PR #750](https://github.com/taejunyun1/Tasted_it/pull/750) 병합 `9cbb849`, production `2b8c3e5b` 배포: placeholder 대비 AA.
 - 2026-12-09 · [PR #749](https://github.com/taejunyun1/Tasted_it/pull/749) 병합 `fa62b97`, production `fd2986a5` 배포: 서체 CDN 제거(보안·no-CDN 제약). 독립 보안 리뷰 이슈 없음.
 - 2026-12-09 · [PR #748](https://github.com/taejunyun1/Tasted_it/pull/748) 병합 `b1e31b5`: 색 리터럴 래칫 린트. 배포 불필요(런타임 변경 0).
 - 2026-12-09 · [PR #747](https://github.com/taejunyun1/Tasted_it/pull/747) 병합 `130e1c3`, production `9d508efe` 배포: 디자인 토큰 SSOT·레거시 alias. 후속 PR: 색 리터럴 래칫 린트.
