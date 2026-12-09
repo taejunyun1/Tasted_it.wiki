@@ -1,3 +1,4 @@
+- 2026-12-09: 디자인 토큰 SSOT 확정 — [PR #747](https://github.com/taejunyun1/Tasted_it/pull/747) 병합 `130e1c3`, production `9d508efe`. 레거시 색 토큰을 시맨틱 alias로 전환, 라이브 토큰 값 불변·선택 핀 글로우만 accent로 통합. 다음: 색 리터럴 래칫 린트 PR, 서체 외부 CDN 셀프호스트(P1).
 - 2026-12-07: PR #654에서 Kakao category visual recovery와 월 3,000회 상한 조정을 심사 중이다. exact/branch만 자동 매칭하고 containment는 검토 후보로만 남긴다. GENERAL ROAD sync는 page 330 이후 upstream 장애로 단일 runner backoff 중이다.
 - 2026-12-07: PR #641 `b9aaed6` 배포로 공개 snapshot cap와 법정동 `가` 판정을 수정했다. 공공데이터 첫 1,002건 cohort 공개·검증을 완료했고, 원래 승인 manifest의 잔여 449건은 두 번째 직렬 runner가 진행 중이다. LOTNO sync는 완료, ROAD는 page 122까지 복구 후 upstream backoff 중이다.
 - 2026-12-07: B17 유효 smoke 1건 성공. NAVER quota row와 provider attempt가 원자적으로 기록됐고 CREATE/LINK 검수를 요청당 5건 순차 실행 중이다. 공공데이터 fresh publication은 오류 0으로 계속 진행 중이며, interrupted LOTNO 복구 PR #640 CI 대기.

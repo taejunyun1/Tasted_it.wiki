@@ -1,3 +1,4 @@
+- 2026-12-09 · [PR #747](https://github.com/taejunyun1/Tasted_it/pull/747) 병합 `130e1c3`, production `9d508efe` 배포: 디자인 토큰 SSOT·레거시 alias. 후속 PR: 색 리터럴 래칫 린트.
 - 2026-12-07 · [#467](https://github.com/taejunyun1/Tasted_it/issues/467): 유효 NAVER smoke 1건 성공, 원자 계량 확인. [PR #640](https://github.com/taejunyun1/Tasted_it/pull/640) 열림: [#634](https://github.com/taejunyun1/Tasted_it/issues/634) interrupted LOTNO continuation 복구.
 - 2026-12-06 · [PR #638](https://github.com/taejunyun1/Tasted_it/pull/638) 병합 `a2ccd84`, production `fab13a9f` 배포. [#634](https://github.com/taejunyun1/Tasted_it/issues/634) LOTNO catch-up runner 재개.
 - 2026-12-06 · [PR #638](https://github.com/taejunyun1/Tasted_it/pull/638) 열림: exhausted public sync의 진행 위치를 보존하는 `continueExhausted` 추가. LOTNO가 retry limit에 도달하기 전 배포해 안전하게 이어갈지 CI 확인 중.
