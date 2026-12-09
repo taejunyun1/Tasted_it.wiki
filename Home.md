@@ -1,3 +1,4 @@
+- 2026-12-09: 12:47 UTC 정기 RSI self-check — production `2b8c3e5b`(#747·#749·#750 포함) `ok=true`, 실패 0, 표준 6경로 통과(wrangler tail 읽기 전용 관찰).
 - 2026-12-09: [PR #750](https://github.com/taejunyun1/Tasted_it/pull/750) 병합 `9cbb849`, production `2b8c3e5b` — 검색 placeholder 대비 AA(4.65–5.14:1). designsrc audit 바닥 fail 206→0 달성(#747–#750). 남은 것은 warn(터치 44px·hover 피드백 등)과 `/assets/*` 캐시.
 - 2026-12-09: [PR #749](https://github.com/taejunyun1/Tasted_it/pull/749) 병합 `fa62b97`, production `fd2986a5` — 서체 셀프호스트(SUIT·IBM Plex Mono). SUIT를 받던 jsdelivr `gh/sunn-us/SUIT` 저장소가 제3자 재등록(repojacking)이라 공급망 위험을 제거. 라이브 외부 서체 요청 0, 화면 변화 0. 다음 P1: 검색 placeholder 대비.
 - 2026-12-09: [PR #748](https://github.com/taejunyun1/Tasted_it/pull/748) 병합 `b1e31b5` — 디자인 토큰 밖 색 리터럴 래칫 린트(기존 662건 동결·감소만 허용). 런타임 변경 없어 배포 없음. designsrc audit 첫 실측: 바닥 fail의 93%가 서체 외부 CDN(P1), 다음은 검색 placeholder 대비.
