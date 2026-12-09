@@ -1,3 +1,4 @@
+- 2026-12-10 · [PR #755](https://github.com/taejunyun1/Tasted_it/pull/755) 열림: 코스·회원 간격 토큰 무변화 치환(CI 대기).
 - 2026-12-10 · [PR #754](https://github.com/taejunyun1/Tasted_it/pull/754) 병합 `878378c`, production `ffe5e399` 배포: 장소 목록·상세 간격 토큰 무변화 치환.
 - 2026-12-10 · [PR #753](https://github.com/taejunyun1/Tasted_it/pull/753) 병합 `61e36c4`, production `f3a6e673` 배포: 헤더·홈·지도 간격 토큰 무변화 치환.
 - 2026-12-09 · [PR #751](https://github.com/taejunyun1/Tasted_it/pull/751) 병합 `dc25774`, production `be3cd074` 배포: 해시 자산 장기 캐시.
