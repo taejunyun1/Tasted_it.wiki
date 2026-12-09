@@ -1,3 +1,4 @@
+- 2026-12-10: 18:47 UTC 정기 RSI self-check — production `ffd7a834`(#753·#754·#755 포함) `ok=true`, 실패 0, 표준 6경로 통과(wrangler tail 읽기 전용 관찰).
 - 2026-12-10: [PR #755](https://github.com/taejunyun1/Tasted_it/pull/755) 병합 `d0e0fbd`, production `ffd7a834` — 코스·회원 간격 82개를 값이 같은 토큰으로 무변화 치환(기준선 1,222→1,140). 로컬 16캡처·라이브 12상태 194쌍 계산값 차이 0. RSI 18:47 UTC 관찰 중.
 - 2026-12-10: [PR #754](https://github.com/taejunyun1/Tasted_it/pull/754) 병합 `878378c`, production `ffe5e399` — 장소 목록·상세 간격 35개를 값이 같은 토큰으로 무변화 치환(기준선 1,257→1,222). 로컬 18캡처·라이브 14상태 114쌍 계산값 차이 0.
 - 2026-12-10: [PR #753](https://github.com/taejunyun1/Tasted_it/pull/753) 병합 `61e36c4`, production `f3a6e673` — 헤더·홈·지도·시트 간격 47개를 값이 같은 토큰으로 무변화 치환, 간격·radius px 래칫 린트(1,304→1,257). 로컬 24캡처·라이브 24상태 250쌍 계산값 차이 0. RSI 18:47 UTC 관찰 예정.
