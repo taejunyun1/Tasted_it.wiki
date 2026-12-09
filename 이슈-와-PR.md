@@ -1,3 +1,4 @@
+- 2026-12-09 · [PR #753](https://github.com/taejunyun1/Tasted_it/pull/753) 열림: 헤더·홈·지도 간격 토큰 무변화 치환(CI 대기).
 - 2026-12-09 · [PR #751](https://github.com/taejunyun1/Tasted_it/pull/751) 병합 `dc25774`, production `be3cd074` 배포: 해시 자산 장기 캐시.
 - 2026-12-09 · [PR #750](https://github.com/taejunyun1/Tasted_it/pull/750) 병합 `9cbb849`, production `2b8c3e5b` 배포: placeholder 대비 AA.
 - 2026-12-09 · [PR #749](https://github.com/taejunyun1/Tasted_it/pull/749) 병합 `fa62b97`, production `fd2986a5` 배포: 서체 CDN 제거(보안·no-CDN 제약). 독립 보안 리뷰 이슈 없음.

@@ -1,3 +1,4 @@
+- 2026-12-09: [PR #753](https://github.com/taejunyun1/Tasted_it/pull/753) 열림(CI 대기) — 헤더·홈·지도·시트 간격 47개를 값이 같은 토큰으로 무변화 치환, 간격·radius px 래칫 린트(1,304→1,257). 로컬 24캡처 계산 스타일·픽셀 차이 0.
 - 2026-12-09: [PR #752](https://github.com/taejunyun1/Tasted_it/pull/752) 병합 `28edc7b`, production 배포 — 홈 지도 재검증 실패 시 스테일 데이터 잠금 해제 핫픽스. 실패 배너는 유지하되 추천 장소 선택은 항상 가능. 재검증 실패의 근본 트리거는 미확인(일시적 장애 추정) — 재현되면 추가 조사 필요.
 - 2026-12-09: [PR #751](https://github.com/taejunyun1/Tasted_it/pull/751) 병합 `dc25774`, production `be3cd074` — 해시 `/assets/*`에 1년 immutable 캐시. 재방문 시 자산 33건 전송 0(이전 매번 재검증). 디자인 시스템 백로그 남은 것: 스코프 팔레트 통합, 간격·radius 치환, audit warn.
 - 2026-12-09: 12:47 UTC 정기 RSI self-check — production `2b8c3e5b`(#747·#749·#750 포함) `ok=true`, 실패 0, 표준 6경로 통과(wrangler tail 읽기 전용 관찰).
