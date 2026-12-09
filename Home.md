@@ -1,3 +1,4 @@
+- 2026-12-09: [PR #751](https://github.com/taejunyun1/Tasted_it/pull/751) 병합 `dc25774`, production `be3cd074` — 해시 `/assets/*`에 1년 immutable 캐시. 재방문 시 자산 33건 전송 0(이전 매번 재검증). 디자인 시스템 백로그 남은 것: 스코프 팔레트 통합, 간격·radius 치환, audit warn.
 - 2026-12-09: 12:47 UTC 정기 RSI self-check — production `2b8c3e5b`(#747·#749·#750 포함) `ok=true`, 실패 0, 표준 6경로 통과(wrangler tail 읽기 전용 관찰).
 - 2026-12-09: [PR #750](https://github.com/taejunyun1/Tasted_it/pull/750) 병합 `9cbb849`, production `2b8c3e5b` — 검색 placeholder 대비 AA(4.65–5.14:1). designsrc audit 바닥 fail 206→0 달성(#747–#750). 남은 것은 warn(터치 44px·hover 피드백 등)과 `/assets/*` 캐시.
 - 2026-12-09: [PR #749](https://github.com/taejunyun1/Tasted_it/pull/749) 병합 `fa62b97`, production `fd2986a5` — 서체 셀프호스트(SUIT·IBM Plex Mono). SUIT를 받던 jsdelivr `gh/sunn-us/SUIT` 저장소가 제3자 재등록(repojacking)이라 공급망 위험을 제거. 라이브 외부 서체 요청 0, 화면 변화 0. 다음 P1: 검색 placeholder 대비.
