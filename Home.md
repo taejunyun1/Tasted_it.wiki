@@ -1,3 +1,4 @@
+- 2026-12-10: [PR #757](https://github.com/taejunyun1/Tasted_it/pull/757) 병합 `4e835c2c`, production 배포 — retaste.dev 커스텀 도메인 개통. canonical·sitemap·robots 정상. P0 막힘 1건: 네이버 지도 ncpKeyId 도메인 미등록으로 새 도메인의 지도 타일 인증 실패 — NCP 콘솔 서비스 URL 등록 필요(운영자 액션). workers.dev는 영향 없이 정상.
 - 2026-12-10: 00:47 UTC 정기 RSI self-check — production `9861a6a6`(#756 포함) `ok=true`, 실패 0, 표준 6경로 통과(wrangler tail 읽기 전용 관찰).
 - 2026-12-10: [PR #756](https://github.com/taejunyun1/Tasted_it/pull/756) 병합 `6cb8ff7`, production `9861a6a6` — 리뷰어·어드민·공용 잔여 간격 185개 무변화 치환으로 간격 무변화 치환 전체 완료(기준선 1,304→955, 이주 영역 = 전체 선택자). 로컬 82캡처·라이브 공용 18쌍 차이 0. RSI 00:47 UTC 관찰 예정.
 - 2026-12-10: 18:47 UTC 정기 RSI self-check — production `ffd7a834`(#753·#754·#755 포함) `ok=true`, 실패 0, 표준 6경로 통과(wrangler tail 읽기 전용 관찰).
