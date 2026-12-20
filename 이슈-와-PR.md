@@ -1,4 +1,5 @@
-- 2026-12-20 · [#765](https://github.com/taejunyun1/Tasted_it/issues/765) / [PR #767](https://github.com/taejunyun1/Tasted_it/pull/767) 열림: 공개 client metadata chunk 축소와 장소 카드 registry indexed lookup. CI 대기.
+- 2026-12-20 · [#765](https://github.com/taejunyun1/Tasted_it/issues/765) / [PR #767](https://github.com/taejunyun1/Tasted_it/pull/767) 병합 `0b9098ed`·배포 — 공개 번들 축소·장소 카드 indexed lookup.
+- 2026-12-20 · [PR #768](https://github.com/taejunyun1/Tasted_it/pull/768) 병합 `32fbeeaf`·배포 — TEMP 베타 소유 장소의 추천·상세·사진 유입 차단, 라이브 검증 완료.
 - 2026-12-10 · [PR #756](https://github.com/taejunyun1/Tasted_it/pull/756) 병합 `6cb8ff7`, production `9861a6a6` 배포: 리뷰어·어드민 간격 토큰 무변화 치환, 전체 완료.
 - 2026-12-10 · [PR #755](https://github.com/taejunyun1/Tasted_it/pull/755) 병합 `d0e0fbd`, production `ffd7a834` 배포: 코스·회원 간격 토큰 무변화 치환.
 - 2026-12-10 · [PR #754](https://github.com/taejunyun1/Tasted_it/pull/754) 병합 `878378c`, production `ffe5e399` 배포: 장소 목록·상세 간격 토큰 무변화 치환.
