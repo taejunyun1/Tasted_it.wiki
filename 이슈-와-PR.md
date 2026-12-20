@@ -1,3 +1,5 @@
+- 2026-12-20 · [PR #776](https://github.com/taejunyun1/Tasted_it/pull/776) 병합 `eeefd163` — 개발 체인 보안 갱신(audit 42→2).
+- 2026-12-20 · [PR #775](https://github.com/taejunyun1/Tasted_it/pull/775) 병합 `03e35cf9`·배포 — 죽은 CSS 222규칙 제거(−22.3 kB).
 - 2026-12-20 · [PR #774](https://github.com/taejunyun1/Tasted_it/pull/774) 병합 `9dae9abb`·배포 — /courses 모바일 필터 시트 모달 inert·sticky occlusion·터치 타겟 정비.
 - 2026-12-20 · [PR #773](https://github.com/taejunyun1/Tasted_it/pull/773) 병합 `e15bc997`·배포 — side-tab stripe → rank 칩 반전 대체.
 - 2026-12-20 · [PR #772](https://github.com/taejunyun1/Tasted_it/pull/772) 병합 `acbd9fe3`·배포 — og:image 공유 카드·소셜 메타 보강.
