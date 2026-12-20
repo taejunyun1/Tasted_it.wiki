@@ -1,3 +1,5 @@
+- 2026-12-20 · [PR #774](https://github.com/taejunyun1/Tasted_it/pull/774) 병합 `9dae9abb`·배포 — /courses 모바일 필터 시트 모달 inert·sticky occlusion·터치 타겟 정비.
+- 2026-12-20 · [PR #773](https://github.com/taejunyun1/Tasted_it/pull/773) 병합 `e15bc997`·배포 — side-tab stripe → rank 칩 반전 대체.
 - 2026-12-20 · [PR #772](https://github.com/taejunyun1/Tasted_it/pull/772) 병합 `acbd9fe3`·배포 — og:image 공유 카드·소셜 메타 보강.
 - 2026-12-20 · [PR #771](https://github.com/taejunyun1/Tasted_it/pull/771) 병합 `53c0bc27`·배포 — 터치 타겟 44px 승격 구간 1024px 확장.
 - 2026-12-20 · [PR #770](https://github.com/taejunyun1/Tasted_it/pull/770) 병합 `27011133`·배포 — 인터랙션 피드백 전면 정비·underline 계단 복구.
