@@ -1,3 +1,7 @@
+- 2026-12-20 · [PR #772](https://github.com/taejunyun1/Tasted_it/pull/772) 병합 `acbd9fe3`·배포 — og:image 공유 카드·소셜 메타 보강.
+- 2026-12-20 · [PR #771](https://github.com/taejunyun1/Tasted_it/pull/771) 병합 `53c0bc27`·배포 — 터치 타겟 44px 승격 구간 1024px 확장.
+- 2026-12-20 · [PR #770](https://github.com/taejunyun1/Tasted_it/pull/770) 병합 `27011133`·배포 — 인터랙션 피드백 전면 정비·underline 계단 복구.
+- 2026-12-20 · [PR #769](https://github.com/taejunyun1/Tasted_it/pull/769) 병합 `f2b56bff`·배포 — 공개 visibility 조건 사전계산 플래그화(rows_read 95.9% 절감).
 - 2026-12-20 · [#765](https://github.com/taejunyun1/Tasted_it/issues/765) / [PR #767](https://github.com/taejunyun1/Tasted_it/pull/767) 병합 `0b9098ed`·배포 — 공개 번들 축소·장소 카드 indexed lookup.
 - 2026-12-20 · [PR #768](https://github.com/taejunyun1/Tasted_it/pull/768) 병합 `32fbeeaf`·배포 — TEMP 베타 소유 장소의 추천·상세·사진 유입 차단, 라이브 검증 완료.
 - 2026-12-10 · [PR #756](https://github.com/taejunyun1/Tasted_it/pull/756) 병합 `6cb8ff7`, production `9861a6a6` 배포: 리뷰어·어드민 간격 토큰 무변화 치환, 전체 완료.
