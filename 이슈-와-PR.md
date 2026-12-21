@@ -1,3 +1,5 @@
+- 2026-12-21 · [PR #817](https://github.com/taejunyun1/Tasted_it/pull/817)·[#818](https://github.com/taejunyun1/Tasted_it/pull/818) 병합·배포 — 오픈 PR 0건. recommendations 브랜치 2배 개선(885→442ms).
+
 - 2026-12-21 · [PR #815](https://github.com/taejunyun1/Tasted_it/pull/815)·[#816](https://github.com/taejunyun1/Tasted_it/pull/816) 병합·배포 — 오픈 PR 0건. 다음: 추천 파이프라인 페이로드 최적화(설계는 잔여-작업) + 18:17 UTC cron 5종 검증.
 
 - 2026-12-21 · [PR #814](https://github.com/taejunyun1/Tasted_it/pull/814) 병합 `9fae658e`·배포 `0923ddbd` — 읽기 복제 플래그 on. 오픈 PR 0건. 다음: 레플리카 프로비저닝 후 BEFORE 대비 gap 측정 판정.
