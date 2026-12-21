@@ -1,3 +1,5 @@
+- 2026-12-21 · [PR #814](https://github.com/taejunyun1/Tasted_it/pull/814) 병합 `9fae658e`·배포 `0923ddbd` — 읽기 복제 플래그 on. 오픈 PR 0건. 다음: 레플리카 프로비저닝 후 BEFORE 대비 gap 측정 판정.
+
 - 2026-12-21 · [PR #813](https://github.com/taejunyun1/Tasted_it/pull/813) 인증 ADR 병합 `b9d283ec` — 오픈 PR 0건. 다음: D1 읽기 복제 활성화(오너 액션) 후 플래그 전환 실험.
 
 - 2026-12-21 · 오픈: [PR #813](https://github.com/taejunyun1/Tasted_it/pull/813) 인증 아키텍처 ADR(거버넌스 P0 잔여). 병합: #811 읽기 복제 결선 · #812 cron 격리.

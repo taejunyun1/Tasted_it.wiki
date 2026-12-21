@@ -1,3 +1,4 @@
+- 2026-12-21: [PR #814](https://github.com/taejunyun1/Tasted_it/pull/814) 병합·배포(`0923ddbd`) — D1 읽기 복제 활성화 완결(계정 auto + 플래그 on). T+0 세션 경로 안정·레플리카 프로비저닝 대기, 시간차 측정으로 채택 판정 예정. 스냅샷 `9fae658e`, 오픈 PR 0건, P0 막힘 0건.
 - 2026-12-21: [PR #803](https://github.com/taejunyun1/Tasted_it/pull/803) 병합·배포 완료(`ea8e4716`) — 업체 카드 이미지 음식 주체 중앙정렬. 1,561건 오프라인 Vision 분석 → 328건 object-position 정적 데이터 + object-fit 무력화 잠복 CSS 결함 수정. 라이브 검증 완료.
 - 2026-12-21: 분해 행진 완결 — PR #777–#802 전량 병합·배포(버전 `ce1d0598`, 라이브 3경로 200). 장황 함수 20+건을 단계 함수·훅·전략으로 분해(오케스트레이터화), 범용명 8건 개명, 불변식 why 주석 2건. 컴포넌트 70줄 초과 0건, 80줄+ 잔여는 응집 코어로 처분 기록. 전 PR 토큰 verbatim·통합 178파일/1009·단위 238파일 검증.
 - 2026-12-20: [PR #775](https://github.com/taejunyun1/Tasted_it/pull/775)·[#776](https://github.com/taejunyun1/Tasted_it/pull/776) 병합·#775 배포 완료(`ef44bc6c` 100%, 사후 오류 0) — 죽은 CSS 222규칙 제거(−22.3 kB), 개발 체인 보안 갱신(pnpm audit 42→2). 최종 측정 스코어보드: designsrc measure 4경로×3폭 **fail 0**, warn은 폰트 스왑 CLS 1건(백로그)뿐.
