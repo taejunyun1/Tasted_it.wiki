@@ -1,3 +1,5 @@
+- 2026-12-21 · [PR #813](https://github.com/taejunyun1/Tasted_it/pull/813) 인증 ADR 병합 `b9d283ec` — 오픈 PR 0건. 다음: D1 읽기 복제 활성화(오너 액션) 후 플래그 전환 실험.
+
 - 2026-12-21 · 오픈: [PR #813](https://github.com/taejunyun1/Tasted_it/pull/813) 인증 아키텍처 ADR(거버넌스 P0 잔여). 병합: #811 읽기 복제 결선 · #812 cron 격리.
 
 - 2026-12-21 · 오픈: [PR #811](https://github.com/taejunyun1/Tasted_it/pull/811) D1 읽기 복제 세션(킬 스위치 기본 off, 활성화 오너 액션 필요) · [PR #812](https://github.com/taejunyun1/Tasted_it/pull/812) 유지보수 cron 태스크 격리·계측. 병합: #806 죽은 export · #807 Node 핀 · #808 Smart Placement · #809 카탈로그 병렬화 · #810 공급자 레지스터.
