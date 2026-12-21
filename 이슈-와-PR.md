@@ -1,3 +1,5 @@
+- 2026-12-21 · 분해 행진 2차 [PR #794](https://github.com/taejunyun1/Tasted_it/pull/794)–[#802](https://github.com/taejunyun1/Tasted_it/pull/802) — 카운터 객체 패턴으로 보류 판정이던 상태기계 해체(naver verify·liveness·syncPublicDataBatch 리스 프로토콜), visual·reverification·activity-detail 분해, 개명 4+1건, 불변식 why 주석 2건, 무의미 삼항 제거.
+- 2026-12-21 · 분해 행진 1차 [PR #777](https://github.com/taejunyun1/Tasted_it/pull/777)–[#793](https://github.com/taejunyun1/Tasted_it/pull/793) 병합 — 대형 함수 15건 분해(컴포넌트 5·서버 로직 10)·범용명 3건 개명. 전 구간 토큰 verbatim·통합 1009·단위 238파일 검증 체계.
 - 2026-12-20 · [PR #776](https://github.com/taejunyun1/Tasted_it/pull/776) 병합 `eeefd163` — 개발 체인 보안 갱신(audit 42→2).
 - 2026-12-20 · [PR #775](https://github.com/taejunyun1/Tasted_it/pull/775) 병합 `03e35cf9`·배포 — 죽은 CSS 222규칙 제거(−22.3 kB).
 - 2026-12-20 · [PR #774](https://github.com/taejunyun1/Tasted_it/pull/774) 병합 `9dae9abb`·배포 — /courses 모바일 필터 시트 모달 inert·sticky occlusion·터치 타겟 정비.
