@@ -1,3 +1,5 @@
+- 2026-12-21 · 오픈: [PR #813](https://github.com/taejunyun1/Tasted_it/pull/813) 인증 아키텍처 ADR(거버넌스 P0 잔여). 병합: #811 읽기 복제 결선 · #812 cron 격리.
+
 - 2026-12-21 · 오픈: [PR #811](https://github.com/taejunyun1/Tasted_it/pull/811) D1 읽기 복제 세션(킬 스위치 기본 off, 활성화 오너 액션 필요) · [PR #812](https://github.com/taejunyun1/Tasted_it/pull/812) 유지보수 cron 태스크 격리·계측. 병합: #806 죽은 export · #807 Node 핀 · #808 Smart Placement · #809 카탈로그 병렬화 · #810 공급자 레지스터.
 
 - 2026-12-21 · [PR #804](https://github.com/taejunyun1/Tasted_it/pull/804) 병합 `29493397`·배포 — 상세·시트 히어로 object-fit 잠복 결함 수정 + 음식 초점 결선(상세/시트/지도).
