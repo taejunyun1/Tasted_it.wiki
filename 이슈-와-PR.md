@@ -1,3 +1,5 @@
+- 2026-12-21 · 오픈: [PR #811](https://github.com/taejunyun1/Tasted_it/pull/811) D1 읽기 복제 세션(킬 스위치 기본 off, 활성화 오너 액션 필요) · [PR #812](https://github.com/taejunyun1/Tasted_it/pull/812) 유지보수 cron 태스크 격리·계측. 병합: #806 죽은 export · #807 Node 핀 · #808 Smart Placement · #809 카탈로그 병렬화 · #810 공급자 레지스터.
+
 - 2026-12-21 · [PR #804](https://github.com/taejunyun1/Tasted_it/pull/804) 병합 `29493397`·배포 — 상세·시트 히어로 object-fit 잠복 결함 수정 + 음식 초점 결선(상세/시트/지도).
 - 2026-12-21 · [PR #805](https://github.com/taejunyun1/Tasted_it/pull/805) 오픈 — Workers AI 음식 초점 배치 파이프라인(llama-vision 게이트+detr 탐지) + 커버리지 328→709건. macOS 의존 제거, 비용 $2.77, 오프라인 정적 맵(런타임 AI 0).
 - 2026-12-21 · [PR #803](https://github.com/taejunyun1/Tasted_it/pull/803) 병합 `699bd2dd`·배포 — 업체 카드 이미지 음식 주체 중앙정렬(Vision 오프라인 분석 328건 + object-fit 잠복 결함 수정).
